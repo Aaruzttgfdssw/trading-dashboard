@@ -1,55 +1,83 @@
 {
- "erzeugt": "2026-11-28T13:38:37+00:00",
+ "erzeugt": "2026-11-28T21:22:38+00:00",
  "kurse": {
-  "stand": "2026-11-28T13:38:38+00:00",
+  "stand": "2026-11-28T21:22:38+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 54056,
-    "aend24": -3.62679,
-    "aend7": 1.8493,
-    "aend1y": -35.2525,
-    "marktkap": 1087497248238,
-    "volumen": 22083340922
+    "preis": 54142,
+    "aend24": -1.00609,
+    "aend7": -1.6189,
+    "aend1y": -34.9042,
+    "marktkap": 1089215649047,
+    "volumen": 13827247605
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1501.64,
-    "aend24": -4.35242,
-    "aend7": -0.2128,
-    "aend1y": -45.7244,
-    "marktkap": 183590081959,
-    "volumen": 9128770897
+    "preis": 1502.15,
+    "aend24": -1.43765,
+    "aend7": -2.3132,
+    "aend1y": -46.0035,
+    "marktkap": 183651666254,
+    "volumen": 6588822019
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 64.42,
-    "aend24": -3.7598,
-    "aend7": 3.1158,
-    "aend1y": -49.7082,
-    "marktkap": 38164665739,
-    "volumen": 2034379387
+    "preis": 64.17,
+    "aend24": -2.40328,
+    "aend7": -0.095,
+    "aend1y": -48.807,
+    "marktkap": 38016224769,
+    "volumen": 1314462991
    }
   ]
  },
  "news": {
-  "stand": "2026-11-28T13:38:40+00:00",
+  "stand": "2026-11-28T21:22:41+00:00",
   "quelle": "CoinDesk, Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
+   {
+    "titel": "U.S. Deep-Sea Mining Plans Spark an Environmental and Legal Battle",
+    "link": "https://oilprice.com/Energy/Energy-General/US-Deep-Sea-Mining-Plans-Spark-an-Environmental-and-Legal-Battle.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-11-28T20:00:00+00:00",
+    "text": "Since coming into office, President Trump has pushed to develop the world’s first deep-sea mining project, despite pressure from the international community to hold off on seabed mining until there is a better understanding of the environm…",
+    "tags": [
+     "Prominente"
+    ],
+    "wichtig": 1,
+    "kurz": "Since coming into office, President Trump has pushed to develop the world’s first deep-sea mining project, despite pressure from the international community to hold off on seabed mining until there i…"
+   },
+   {
+    "titel": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+    "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+    "quelle": "CoinDesk",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-11-28T19:06:11+00:00",
+    "text": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
+    "tags": [
+     "Regulierung"
+    ],
+    "wichtig": 1,
+    "kurz": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high."
+   },
    {
     "titel": "Argentina's bid to stop Falklands oil drilling rejected",
     "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
     "bereich": "Welt",
     "sprache": "en",
-    "zeit": "2026-11-28T13:36:36+00:00",
+    "zeit": "2026-11-28T18:01:05+00:00",
     "text": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
     "tags": [
      "Krieg/Konflikt",
@@ -59,6 +87,212 @@
     "kurz": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
     "titel_de": "Argentiniens Versuch, die Ölbohrungen auf den Falklandinseln zu stoppen, wurde abgelehnt",
     "kurz_de": "Ein Joint Venture zwischen britischen und israelischen Unternehmen soll mit der Exploration von Öl und Gas beginnen, aber Argentinien hat versucht, dies im Rahmen seines Anspruchs auf Souveränität zu verhindern."
+   },
+   {
+    "titel": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
+    "link": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
+    "quelle": "Decrypt",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-11-28T18:01:02+00:00",
+    "text": "Paid AI token usage on OpenRouter has soared this year as prices plunged, but spending has barely grown since October, challenging a key assumption behind the AI infrastructure investment boom.",
+    "tags": [
+     "KI/Chips"
+    ],
+    "wichtig": 2,
+    "kurz": "Paid AI token usage on OpenRouter has soared this year as prices plunged, but spending has barely grown since October, challenging a key assumption behind the AI infrastructure investment boom.",
+    "titel_de": "Die Nutzung von KI nimmt rasant zu, aber die Ausgaben stagnieren. Das bedeutet es",
+    "kurz_de": "Die Nutzung von bezahlten KI-Token auf OpenRouter ist in diesem Jahr sprunghaft angestiegen, während die Preise eingebrochen sind. Die Ausgaben sind jedoch seit Oktober kaum gestiegen, was eine zentrale Annahme hinter dem Investitionsboom in die KI-Infrastruktur in Frage stellt."
+   },
+   {
+    "titel": "Energy Fuels Shelves Rare Earths to Run a Million-Pound Uranium Campaign",
+    "link": "https://oilprice.com/Energy/Energy-General/Energy-Fuels-Shelves-Rare-Earths-to-Run-a-Million-Pound-Uranium-Campaign.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-11-28T18:00:00+00:00",
+    "text": "The United States just got one step closer to its long-term goal of becoming completely independent when it comes to nuclear fuel. The largest conventional uranium mill in the country is gearing up to launch a major uranium processing camp…",
+    "tags": [
+     "Rohstoffe"
+    ],
+    "wichtig": 1,
+    "kurz": "The United States just got one step closer to its long-term goal of becoming completely independent when it comes to nuclear fuel."
+   },
+   {
+    "titel": "Chainlink im Check: Kommt der Erfolg je beim Token an?",
+    "link": "https://www.btc-echo.de/news/chainlink-im-check-kommt-der-erfolg-je-beim-token-an-241424/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-11-28T18:00:00+00:00",
+    "text": "Hinter den Kulissen arbeitet Chainlink an einem Mechanismus, der die eigenen Einnahmen beim Token ankommen lassen soll. Ein Blick auf die Zahlen zeigt, wie weit das trägt. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Hinter den Kulissen arbeitet Chainlink an einem Mechanismus, der die eigenen Einnahmen beim Token ankommen lassen soll.",
+    "titel_de": "Chainlink im Check: Kommt der Erfolg je beim Token an?",
+    "kurz_de": "Hinter den Kulissen arbeitet Chainlink an einem Mechanismus, der die eigenen Einnahmen beim Token ankommen lassen soll."
+   },
+   {
+    "titel": "Warum die Preise wieder stärker steigen könnten",
+    "link": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-preisanstieg-ausblick-2027-100.html",
+    "quelle": "tagesschau Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "de",
+    "zeit": "2026-11-28T17:46:10+00:00",
+    "text": "Zwar steigen die Preise aktuell nicht mehr so rasant wie 2022 und 2023. Doch Preiserwartungen der Unternehmen und höhere Erzeugerpreise geben Anlass zur Sorge. Was kommt im neuen Jahr auf Verbraucher zu? Von Steffen Clement.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "Zwar steigen die Preise aktuell nicht mehr so rasant wie 2022 und 2023.",
+    "titel_de": "Warum die Preise wieder stärker steigen könnten",
+    "kurz_de": "Zwar steigen die Preise aktuell nicht mehr so rasant wie 2022 und 2023."
+   },
+   {
+    "titel": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+    "link": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+    "quelle": "Decrypt",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-11-28T17:01:02+00:00",
+    "text": "Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins and the potential benefits of faster settlement between banks.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins and the potential benefits of faster settlement…"
+   },
+   {
+    "titel": "Dozens killed in Myanmar military strikes on wedding venue and school",
+    "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-11-28T16:53:20+00:00",
+    "text": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days."
+   },
+   {
+    "titel": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+    "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-11-28T16:18:58+00:00",
+    "text": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them."
+   },
+   {
+    "titel": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+    "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+    "quelle": "CoinDesk",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-11-28T16:01:54+00:00",
+    "text": "The purchase increased Tether's total holdings by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilution.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The purchase increased Tether's total holdings by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilution."
+   },
+   {
+    "titel": "New York Bets $228 Million on the Future of Offshore Wind",
+    "link": "https://oilprice.com/Alternative-Energy/Wind-Power/New-York-Bets-228-Million-on-the-Future-of-Offshore-Wind.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-11-28T16:00:00+00:00",
+    "text": "New York plans to invest in its port infrastructure as part of long-term plans to develop offshore wind. Preparing the region’s ports will help facilitate offshore wind activities in the future. In November, New York’s Governor Kathy Hochu…",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "New York plans to invest in its port infrastructure as part of long-term plans to develop offshore wind."
+   },
+   {
+    "titel": "Vom “Blockchain-Pionier” zum Bitcoin-Kritiker: Was bleibt von Julian Hosp?",
+    "link": "https://www.btc-echo.de/news/vom-blockchain-pionier-zum-bitcoin-kritiker-was-bleibt-von-julian-hosp-241481/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-11-28T16:00:00+00:00",
+    "text": "Für Julian Hosp waren TenX und Cake zwei Erfolgsgeschichten, für Anleger nicht. Was die neue Amazon-Doku über den einstigen Bitcoin-Pionier erzählt – und was sie auslässt. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Für Julian Hosp waren TenX und Cake zwei Erfolgsgeschichten, für Anleger nicht.",
+    "titel_de": "Vom “Blockchain-Pionier” zum Bitcoin-Kritiker: Was bleibt von Julian Hosp?",
+    "kurz_de": "Für Julian Hosp waren TenX und Cake zwei Erfolgsgeschichten, für Anleger nicht."
+   },
+   {
+    "titel": "Trumps World Liberty Financial 52 Prozent abgestürzt: Was hinter dem WLFI-Crash steckt",
+    "link": "https://www.btc-echo.de/news/trumps-world-liberty-financial-52-prozent-abgestuerzt-was-hinter-dem-wlfi-crash-steckt-241737/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-11-28T14:25:00+00:00",
+    "text": "WLFI stürzt um 52 Prozent ab, USD1 verliert seine Dollar-Bindung und Justin Sun erhebt schwere Vorwürfe. Das müssen Anleger jetzt wissen. Source: BTC-ECHO BTC-ECHO",
+    "tags": [
+     "Prominente"
+    ],
+    "wichtig": 2,
+    "kurz": "WLFI stürzt um 52 Prozent ab, USD1 verliert seine Dollar-Bindung und Justin Sun erhebt schwere Vorwürfe.",
+    "titel_de": "Trumps World Liberty Financial 52 Prozent abgestürzt: Was hinter dem WLFI-Crash steckt",
+    "kurz_de": "WLFI stürzt um 52 Prozent ab, USD1 verliert seine Dollar-Bindung und Justin Sun erhebt schwere Vorwürfe."
+   },
+   {
+    "titel": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+    "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-11-28T14:10:01+00:00",
+    "text": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby."
+   },
+   {
+    "titel": "Russia Is Turning Pigeons Into Cyborg Drones—and You Can Now Hire Them",
+    "link": "https://decrypt.co/384126/russia-pigeons-icyborg-drones-you-can-now-hire-them",
+    "quelle": "Decrypt",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-11-28T14:01:02+00:00",
+    "text": "A Russian neurotechnology company is taking commercial orders for brain-implanted pigeons that it says can follow remote commands and fly for more than 10 hours.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "A Russian neurotechnology company is taking commercial orders for brain-implanted pigeons that it says can follow remote commands and fly for more than 10 hours."
+   },
+   {
+    "titel": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+    "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+    "quelle": "CoinDesk",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-11-28T14:00:00+00:00",
+    "text": "Bybit’s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers like those who hit Binance.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "Bybit’s public account still rests on preliminary 2025 forensic reports."
+   },
+   {
+    "titel": "Here’s what happened in crypto today",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-11-28T13:55:00+00:00",
+    "text": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "tags": [
+     "Regulierung"
+    ],
+    "wichtig": 1,
+    "kurz": "Need to know what happened in crypto today?"
    },
    {
     "titel": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
@@ -101,18 +335,6 @@
     "kurz": "XRP-Halter fordern, dass Ripple seine 31,1 Milliarden XRP im Escrow verbrennt.",
     "titel_de": "Verkauft Ripple jetzt 31 Milliarden XRP? Das erwartet den Kurs",
     "kurz_de": "XRP-Halter fordern, dass Ripple seine 31,1 Milliarden XRP im Escrow verbrennt."
-   },
-   {
-    "titel": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-    "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-11-28T12:49:44+00:00",
-    "text": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby."
    },
    {
     "titel": "OpenAI counter-sues Apple over alleged theft of trade secrets",
@@ -325,16 +547,18 @@
     "kurz_de": "Auch Analysten irren sich, das musste Alex Thorn jüngst zugeben."
    },
    {
-    "titel": "Nigeria's acting legend who was loved across Africa and beyond",
-    "link": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
+    "titel": "Two American Airlines planes clip wings before takeoff at Reagan airport",
+    "link": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
     "bereich": "Welt",
     "sprache": "en",
-    "zeit": "2026-11-28T01:20:35+00:00",
-    "text": "Before becoming a household name in the Nigerian film industry, Edochie built a career in broadcasting.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Before becoming a household name in the Nigerian film industry, Edochie built a career in broadcasting."
+    "zeit": "2026-11-28T01:31:28+00:00",
+    "text": "No injuries were reported, and the FAA plans to investigate the incident, which occurred during taxiing.",
+    "tags": [
+     "Regulierung"
+    ],
+    "wichtig": 1,
+    "kurz": "No injuries were reported, and the FAA plans to investigate the incident, which occurred during taxiing."
    },
    {
     "titel": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
@@ -363,18 +587,6 @@
     "kurz": "A new Bollywood flim spotlights the remarkable life of dancer and singer Vithabhai Narayangaonkar."
    },
    {
-    "titel": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
-    "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-11-28T00:05:17+00:00",
-    "text": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them."
-   },
-   {
     "titel": "Wasted Wind and Solar Power Could Run Factories and Data Centers",
     "link": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Wasted-Wind-and-Solar-Power-Could-Run-Factories-and-Data-Centers.html",
     "quelle": "OilPrice",
@@ -397,20 +609,6 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "China's immense clout now also has the flex of soft power."
-   },
-   {
-    "titel": "Here’s what happened in crypto today",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-11-27T22:12:51+00:00",
-    "text": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 1,
-    "kurz": "Need to know what happened in crypto today?"
    },
    {
     "titel": "Spanish PM and rivals rally supporters in final pitch for votes",
@@ -1060,20 +1258,6 @@
     "kurz": "The approach to the Bab el-Mandeb, the chokepoint at the southern end of the Red Sea, is fast becoming the next Hormuz or Yemen, with Turkey and the UAE building rival military positions along Somali…"
    },
    {
-    "titel": "Stockpiling Will Support Oil Prices in 2027, Energy Aspects Says",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Stockpiling-Will-Support-Oil-Prices-in-2027-Energy-Aspects-Says.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-11-27T12:30:00+00:00",
-    "text": "Depleted inventories are setting the stage for a major stockpiling push next year, which will support oil prices despite an expected market surplus, Energy Aspect’s founder and director Amrita Sen told Bloomberg TV in an interview on Frida…",
-    "tags": [
-     "Rohstoffe"
-    ],
-    "wichtig": 1,
-    "kurz": "Depleted inventories are setting the stage for a major stockpiling push next year, which will support oil prices despite an expected market surplus, Energy Aspect’s founder and director Amrita Sen to…"
-   },
-   {
     "titel": "Austria-supervised crypto firms report 20.4B euros in H1 trading volume",
     "link": "https://cointelegraph.com/news/austria-supervised-crypto-firms-report-204b-h1-volume?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "quelle": "Cointelegraph",
@@ -1108,188 +1292,11 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "Bitcoin (BTC) has risen 1.8% since midnight UTC to around $61,600 and is on course to end seven straight weekly losses."
-   },
-   {
-    "titel": "Live updates: Bitcoin's Thanksgiving gains prove fleeting",
-    "link": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains",
-    "quelle": "CoinDesk",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-11-27T11:34:37+00:00",
-    "text": "Stocks are broadly higher, but bitcoin has slipped back near $60,000, reversing a turkey day advance.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Stocks are broadly higher, but bitcoin has slipped back near $60,000, reversing a turkey day advance."
-   },
-   {
-    "titel": "Iraq Boosts Oil Exports to 3.6 Million Barrels per Day",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Boosts-Oil-Exports-to-36-Million-Barrels-per-Day.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-11-27T11:30:00+00:00",
-    "text": "Iraq has raised its oil exports to 3.6 million barrels per day (bpd), its oil minister said as OPEC’s second-largest producer seeks a much higher production capacity and quota baselines from the cartel. Iraq’s oil exports increased to 3.6…",
-    "tags": [
-     "Rohstoffe"
-    ],
-    "wichtig": 1,
-    "kurz": "Iraq has raised its oil exports to 3.6 million barrels per day (bpd), its oil minister said as OPEC’s second-largest producer seeks a much higher production capacity and quota baselines from the cart…"
-   },
-   {
-    "titel": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-    "link": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
-    "quelle": "CoinDesk",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-11-27T11:22:42+00:00",
-    "text": "Pablo Hernández de Cos, chosen to succeed Christine Lagarde, favors blockchain-based banking and has warned against private digital currencies and banks holding bitcoin.",
-    "tags": [
-     "Prominente",
-     "Zinsen/Wirtschaft"
-    ],
-    "wichtig": 3,
-    "kurz": "Pablo Hernández de Cos, chosen to succeed Christine Lagarde, favors blockchain-based banking and has warned against private digital currencies and banks holding bitcoin.",
-    "titel_de": "Der nächste EZB-Präsident bevorzugt tokenisierte Bankeinlagen gegenüber Stablecoins und Bitcoin",
-    "kurz_de": "Pablo Hernández de Cos, der als Nachfolger von Christine Lagarde ausgewählt wurde, befürwortet Blockchain-basiertes Banking und hat vor privaten digitalen Währungen und Banken, die Bitcoin halten, gewarnt."
-   },
-   {
-    "titel": "Kalshi Courts Small Businesses With 'Microinsurance' as State Crackdowns Bite",
-    "link": "https://decrypt.co/384118/kalshi-courts-small-businesses-with-microinsurance-as-state-crackdowns-bite",
-    "quelle": "Decrypt",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-11-27T11:19:47+00:00",
-    "text": "Kalshi says about 500 businesses have used it to hedge risks such as tariffs and bad weather, as legal fights weigh on its sports markets.",
-    "tags": [
-     "Zinsen/Wirtschaft"
-    ],
-    "wichtig": 1,
-    "kurz": "Kalshi says about 500 businesses have used it to hedge risks such as tariffs and bad weather, as legal fights weigh on its sports markets."
-   },
-   {
-    "titel": "Bitcoin supply metric hits 11-year low as new ‘capitulation’ signal arrives",
-    "link": "https://cointelegraph.com/markets/bitcoin-supply-metric-new-capitulation-signal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-11-27T11:14:28+00:00",
-    "text": "The seven-day moving average of Bitcoin’s supply profit/loss ratio hit an 11-year low as BTC price losses month-to-date remain near 20%.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The seven-day moving average of Bitcoin’s supply profit/loss ratio hit an 11-year low as BTC price losses month-to-date remain near 20%."
-   },
-   {
-    "titel": "SAP erwägt offenbar Abbau von Tausenden Stellen",
-    "link": "https://www.tagesschau.de/wirtschaft/unternehmen/sap-stellenabbau-geplant-100.html",
-    "quelle": "tagesschau Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "de",
-    "zeit": "2026-11-27T11:09:46+00:00",
-    "text": "Der Software-Konzern SAP will Medienberichten zufolge Tausende Stellen streichen. Hintergrund soll auch die Automatisierung durch Künstliche Intelligenz sein.",
-    "tags": [
-     "KI/Chips"
-    ],
-    "wichtig": 1,
-    "kurz": "Der Software-Konzern SAP will Medienberichten zufolge Tausende Stellen streichen.",
-    "titel_de": "SAP erwägt offenbar Abbau von Tausenden Stellen",
-    "kurz_de": "Der Software-Konzern SAP will Medienberichten zufolge Tausende Stellen streichen."
-   },
-   {
-    "titel": "Injective asks SEC to allow order books for tokenized stock trading",
-    "link": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading",
-    "quelle": "CoinDesk",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-11-27T11:07:17+00:00",
-    "text": "The regulator's rules favor one type of blockchain trading system, leaving platforms built on Injective out, the developer said. It wants the SEC to open stock trading to order-book systems.",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 2,
-    "kurz": "The regulator's rules favor one type of blockchain trading system, leaving platforms built on Injective out, the developer said.",
-    "titel_de": "Injective bittet die SEC um die Genehmigung von Orderbüchern für den Handel mit tokenisierten Aktien",
-    "kurz_de": "Die Vorschriften der Aufsichtsbehörde begünstigen eine bestimmte Art von Blockchain-Handelssystem und lassen Plattformen, die auf Injective basieren, außen vor, so der Entwickler."
-   },
-   {
-    "titel": "Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin",
-    "link": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin",
-    "quelle": "CoinDesk",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-11-27T10:51:27+00:00",
-    "text": "Banco B3 will issue the token, backed one-to-one by reais, and other financial institutions can join from launch.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Banco B3 will issue the token, backed one-to-one by reais, and other financial institutions can join from launch."
-   },
-   {
-    "titel": "Bluefin to shut down perps, refocus on spot trading and tokenized RWAs",
-    "link": "https://cointelegraph.com/news/bluefin-shut-down-perps-refocus-spot-trading-tokenized-rwas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-11-27T10:26:06+00:00",
-    "text": "Bluefin will close its perps platform on Dec. 4, exiting a shrinking Sui market where it once handled over $500 million in daily trades.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Bluefin will close its perps platform on Dec."
-   },
-   {
-    "titel": "China Has More Than Enough Energy to Weather the Winter",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/China-Has-More-Than-Enough-Energy-to-Weather-the-Winter.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-11-27T10:20:00+00:00",
-    "text": "China has enough thermal coal, natural gas, and enough reliable power backup to meet peaks in winter demand, Chinese state-owned news agency Xinhua reports. The State Grid Corporation of China anticipates a peak load of 1.24 billion kilowa…",
-    "tags": [
-     "Rohstoffe"
-    ],
-    "wichtig": 1,
-    "kurz": "China has enough thermal coal, natural gas, and enough reliable power backup to meet peaks in winter demand, Chinese state-owned news agency Xinhua reports."
-   },
-   {
-    "titel": "Ethereum Sets December 15 Date for Delayed Glamsterdam Testnet Upgrade",
-    "link": "https://decrypt.co/384104/ethereum-sets-december-15-date-for-delayed-glamsterdam-testnet-upgrade",
-    "quelle": "Decrypt",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-11-27T10:15:51+00:00",
-    "text": "Core developers will ship Glamsterdam's contested gas changes unaltered, after security concerns halted the Hoodi fork in October.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Core developers will ship Glamsterdam's contested gas changes unaltered, after security concerns halted the Hoodi fork in October."
-   },
-   {
-    "titel": "My self-care ritual is a meal at a fancy restaurant - on my own",
-    "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "en",
-    "zeit": "2026-11-27T10:10:36+00:00",
-    "text": "Solo-dining is being embraced as a self-care trend and it's reshaping the restaurant industry.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Solo-dining is being embraced as a self-care trend and it's reshaping the restaurant industry."
-   },
-   {
-    "titel": "Tether can freeze stolen crypto in minutes. Getting it back can take years.",
-    "link": "https://www.coindesk.com/business/2026/11/27/tether-can-freeze-stolen-crypto-in-minutes-getting-it-back-can-take-years",
-    "quelle": "CoinDesk",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-11-27T10:00:00+00:00",
-    "text": "Tether says it has returned $1.28 billion in frozen USDT, but victims can wait years to recover their money and face fees of up to 20%.",
-    "tags": [
-     "Hack/Betrug"
-    ],
-    "wichtig": 2,
-    "kurz": "Tether says it has returned $1.28 billion in frozen USDT, but victims can wait years to recover their money and face fees of up to 20%."
    }
   ]
  },
  "etfs": {
-  "stand": "2026-11-28T13:38:53+00:00",
+  "stand": "2026-11-28T21:22:52+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
