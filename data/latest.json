@@ -1,48 +1,277 @@
 {
- "erzeugt": "2026-11-29T02:27:50+00:00",
+ "erzeugt": "2026-11-29T10:53:05+00:00",
  "kurse": {
-  "stand": "2026-11-29T02:27:50+00:00",
+  "stand": "2026-11-29T10:53:05+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 54168,
-    "aend24": -1.37089,
-    "aend7": -1.4967,
-    "aend1y": -34.8848,
-    "marktkap": 1089753023522,
-    "volumen": 12736648680
+    "preis": 53311,
+    "aend24": -1.34799,
+    "aend7": -1.9088,
+    "aend1y": -35.3808,
+    "marktkap": 1072498362989,
+    "volumen": 12294846230
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1501.33,
-    "aend24": -1.487,
-    "aend7": -2.3909,
-    "aend1y": -45.9751,
-    "marktkap": 183551884446,
-    "volumen": 6141021575
+    "preis": 1472.29,
+    "aend24": -2.05463,
+    "aend7": -3.8422,
+    "aend1y": -46.1742,
+    "marktkap": 180005494045,
+    "volumen": 5408912182
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 64.3,
-    "aend24": -2.2184,
-    "aend7": 0.2608,
-    "aend1y": -48.838,
-    "marktkap": 38094999912,
-    "volumen": 1271762365
+    "preis": 63.32,
+    "aend24": -1.93413,
+    "aend7": -0.3464,
+    "aend1y": -49.2229,
+    "marktkap": 37514656152,
+    "volumen": 1288313475
    }
   ]
  },
  "news": {
-  "stand": "2026-11-29T02:27:53+00:00",
+  "stand": "2026-11-29T10:53:07+00:00",
   "quelle": "CoinDesk, Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
+   {
+    "titel": "Table for one: Why my self-care treat is a fancy meal on my own",
+    "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "en",
+    "zeit": "2026-11-29T10:42:17+00:00",
+    "text": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?"
+   },
+   {
+    "titel": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+    "link": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-11-29T10:38:00+00:00",
+    "text": "PeckShieldAlert said the stolen funds remained in an identified wallet while IBS had dropped 100%.",
+    "tags": [
+     "Hack/Betrug"
+    ],
+    "wichtig": 2,
+    "kurz": "PeckShieldAlert said the stolen funds remained in an identified wallet while IBS had dropped 100%.",
+    "titel_de": "Pots-Money-IBS-Exploit führt zum Abfluss von 5,71 Mio. USD in USDT auf der BNB-Chain",
+    "kurz_de": "PeckShieldAlert gab an, dass sich die gestohlenen Gelder weiterhin in einer identifizierten Wallet befänden, während IBS um 100 % gefallen sei."
+   },
+   {
+    "titel": "Ein internationales Betrugsnetzwerk – aufgedeckt durch ein deutsches Ehepaar",
+    "link": "https://www.btc-echo.de/news/ein-deutsches-ehepaar-und-europol-241700/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-11-29T10:00:00+00:00",
+    "text": "Drei internationale Razzien in vier Jahren brachten die Ermittler ans Ziel. Ob die Geschädigten ihr Geld wiedersehen, ist aber fraglich. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Drei internationale Razzien in vier Jahren brachten die Ermittler ans Ziel.",
+    "titel_de": "Ein internationales Betrugsnetzwerk – aufgedeckt durch ein deutsches Ehepaar",
+    "kurz_de": "Drei internationale Razzien in vier Jahren brachten die Ermittler ans Ziel."
+   },
+   {
+    "titel": "Israeli leadership rivals hold talks to break election deadlock",
+    "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-11-29T09:15:55+00:00",
+    "text": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government."
+   },
+   {
+    "titel": "Darum warnt jetzt auch Japans Zentralbank bei Stablecoins",
+    "link": "https://www.btc-echo.de/news/darum-warnt-jetzt-auch-japans-zentralbank-bei-stablecoins-241739/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-11-29T09:08:13+00:00",
+    "text": "Stablecoins wachsen rasant, doch Japans Notenbank tritt auf die Bremse. Warum sie strenge Regeln für die Reserven verlangt. Source: BTC-ECHO BTC-ECHO",
+    "tags": [
+     "Zinsen/Wirtschaft"
+    ],
+    "wichtig": 1,
+    "kurz": "Stablecoins wachsen rasant, doch Japans Notenbank tritt auf die Bremse.",
+    "titel_de": "Darum warnt jetzt auch Japans Zentralbank bei Stablecoins",
+    "kurz_de": "Stablecoins wachsen rasant, doch Japans Notenbank tritt auf die Bremse."
+   },
+   {
+    "titel": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+    "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "en",
+    "zeit": "2026-11-29T08:54:20+00:00",
+    "text": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war."
+   },
+   {
+    "titel": "Why Spain's election is so important",
+    "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-11-29T08:41:47+00:00",
+    "text": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power."
+   },
+   {
+    "titel": "Spaniards vote in general election with PM Sanchez in tight race",
+    "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-11-29T08:04:28+00:00",
+    "text": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws."
+   },
+   {
+    "titel": "Musk says Google is interested in renting more computing capacity from SpaceX",
+    "link": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-11-29T07:55:00+00:00",
+    "text": "Demand has ​increased with the growth of AI companies, spurring massive investment in data centers.",
+    "tags": [
+     "Prominente",
+     "KI/Chips"
+    ],
+    "wichtig": 2,
+    "kurz": "Demand has ​increased with the growth of AI companies, spurring massive investment in data centers.",
+    "titel_de": "Musk sagt, Google sei daran interessiert, mehr Rechenkapazität von SpaceX zu mieten",
+    "kurz_de": "Die Nachfrage ist mit dem Wachstum der KI-Unternehmen gestiegen und hat massive Investitionen in Rechenzentren ausgelöst."
+   },
+   {
+    "titel": "KI soll Bitcoin knacken: “Wird der Kurs unweigerlich auf null fallen?”",
+    "link": "https://www.btc-echo.de/news/ki-soll-bitcoin-knacken-wird-der-kurs-unweigerlich-auf-null-fallen-241730/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-11-29T03:30:00+00:00",
+    "text": "Ein Investor und Unternehmer fragt sich, ob Bitcoin gegen KI-Angriffe geschützt ist. Michael Saylor und Adam geben Antwort. Source: BTC-ECHO BTC-ECHO",
+    "tags": [
+     "Krieg/Konflikt",
+     "KI/Chips"
+    ],
+    "wichtig": 2,
+    "kurz": "Ein Investor und Unternehmer fragt sich, ob Bitcoin gegen KI-Angriffe geschützt ist.",
+    "titel_de": "KI soll Bitcoin knacken: “Wird der Kurs unweigerlich auf null fallen?”",
+    "kurz_de": "Ein Investor und Unternehmer fragt sich, ob Bitcoin gegen KI-Angriffe geschützt ist."
+   },
+   {
+    "titel": "Bitcoin vor historischem Minus – ETF-Premiere in der Schweiz",
+    "link": "https://www.btc-echo.de/news/bitcoin-vor-historischem-minus-etf-premiere-in-der-schweiz-241696/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-11-29T03:00:00+00:00",
+    "text": "Bitcoin steuert auf eines seiner schwächsten Schlussquartale zu, Strategy sitzt auf Milliardenverlusten und die Schweiz startet ihren ersten echten Bitcoin ETF. Das sind die fünf wichtigsten Krypto-News der Woche. Source: BTC-ECHO BTC-ECHO",
+    "tags": [
+     "ETF",
+     "Regulierung"
+    ],
+    "wichtig": 3,
+    "kurz": "Bitcoin steuert auf eines seiner schwächsten Schlussquartale zu, Strategy sitzt auf Milliardenverlusten und die Schweiz startet ihren ersten echten Bitcoin ETF.",
+    "titel_de": "Bitcoin vor historischem Minus – ETF-Premiere in der Schweiz",
+    "kurz_de": "Bitcoin steuert auf eines seiner schwächsten Schlussquartale zu, Strategy sitzt auf Milliardenverlusten und die Schweiz startet ihren ersten echten Bitcoin ETF."
+   },
+   {
+    "titel": "Google halts 'illegal construction' of Belgian AI data centre",
+    "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-11-29T02:28:05+00:00",
+    "text": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+    "tags": [
+     "KI/Chips"
+    ],
+    "wichtig": 2,
+    "kurz": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+    "titel_de": "Google stoppt „illegalen Bau“ des belgischen KI-Rechenzentrums",
+    "kurz_de": "Der Rechtsstreit kommt zu einem Zeitpunkt, da weltweit immer mehr Widerstand gegen Rechenzentren aufgrund von Umweltbedenken aufkommt."
+   },
+   {
+    "titel": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+    "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-11-29T02:17:31+00:00",
+    "text": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition."
+   },
+   {
+    "titel": "Can Kenya's rising political star turn popularity into a presidential bid?",
+    "link": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-11-29T00:58:01+00:00",
+    "text": "The 44-year-old politician has gained a youthful following for his fierce criticism of President William Ruto.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The 44-year-old politician has gained a youthful following for his fierce criticism of President William Ruto."
+   },
+   {
+    "titel": "Watch: Flight aborts landing at LAX due to earthquake",
+    "link": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-11-29T00:15:37+00:00",
+    "text": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing."
+   },
+   {
+    "titel": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+    "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-11-28T23:14:55+00:00",
+    "text": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began."
+   },
    {
     "titel": "U.S. Builds Just 10% of Power Lines Needed to Meet Demand",
     "link": "https://oilprice.com/Energy/Energy-General/US-Builds-Just-10-of-Power-Lines-Needed-to-Meet-Demand.html",
@@ -58,6 +287,20 @@
     "kurz": "The U.S. power grids fail to keep up with surging electricity demand from AI and data centers, industry, and electrification."
    },
    {
+    "titel": "Costa Rica bars UN Special Rapporteur from entering country for award",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-11-28T20:57:51+00:00",
+    "text": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport."
+   },
+   {
     "titel": "U.S. Deep-Sea Mining Plans Spark an Environmental and Legal Battle",
     "link": "https://oilprice.com/Energy/Energy-General/US-Deep-Sea-Mining-Plans-Spark-an-Environmental-and-Legal-Battle.html",
     "quelle": "OilPrice",
@@ -70,6 +313,18 @@
     ],
     "wichtig": 1,
     "kurz": "Since coming into office, President Trump has pushed to develop the world’s first deep-sea mining project, despite pressure from the international community to hold off on seabed mining until there i…"
+   },
+   {
+    "titel": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+    "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-11-28T19:54:16+00:00",
+    "text": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers."
    },
    {
     "titel": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
@@ -505,34 +760,6 @@
     "kurz_de": "Autos, die ohne Schlüssel starten, haben eine Sicherheitslücke."
    },
    {
-    "titel": "Eight killed in Peruvian military helicopter crash",
-    "link": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-11-28T04:19:16+00:00",
-    "text": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 2,
-    "kurz": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
-    "titel_de": "Acht Tote bei Absturz eines peruanischen Militärhubschraubers",
-    "kurz_de": "Der Pilot war der einzige Überlebende des Absturzes während einer Rettungsmission in einem abgelegenen Gebiet, das für Drogenschmuggel bekannt ist."
-   },
-   {
-    "titel": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-    "link": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-11-28T04:13:45+00:00",
-    "text": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government."
-   },
-   {
     "titel": "Nach 87 Prozent Kursverlust: Tether investiert Millionen in Bitcoin-Miner",
     "link": "https://www.btc-echo.de/news/tether-investiert-millionen-in-bitcoin-miner-241727/",
     "quelle": "BTC-ECHO",
@@ -561,32 +788,16 @@
     "kurz_de": "Auch Analysten irren sich, das musste Alex Thorn jüngst zugeben."
    },
    {
-    "titel": "Two American Airlines planes clip wings before takeoff at Reagan airport",
-    "link": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo?at_medium=RSS&at_campaign=rss",
+    "titel": "Nigeria's acting legend who was loved across Africa and beyond",
+    "link": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
     "bereich": "Welt",
     "sprache": "en",
-    "zeit": "2026-11-28T01:31:28+00:00",
-    "text": "No injuries were reported, and the FAA plans to investigate the incident, which occurred during taxiing.",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 1,
-    "kurz": "No injuries were reported, and the FAA plans to investigate the incident, which occurred during taxiing."
-   },
-   {
-    "titel": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-    "link": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-11-28T00:56:55+00:00",
-    "text": "The Canadian man, who pleaded guilty to 14 counts of aiding and abetting suicide earlier this year, said he was remorseful for his actions.",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 1,
-    "kurz": "The Canadian man, who pleaded guilty to 14 counts of aiding and abetting suicide earlier this year, said he was remorseful for his actions."
+    "zeit": "2026-11-28T01:20:35+00:00",
+    "text": "Before becoming a household name in the Nigerian film industry, Edochie built a career in broadcasting.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Before becoming a household name in the Nigerian film industry, Edochie built a career in broadcasting."
    },
    {
     "titel": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
@@ -611,30 +822,6 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "As the scale and reach of variable renewable energies expand around the world, more and more clean energy is being produced."
-   },
-   {
-    "titel": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
-    "link": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-11-27T23:02:35+00:00",
-    "text": "China's immense clout now also has the flex of soft power. Critics and dissidents say their voices are being drowned out.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "China's immense clout now also has the flex of soft power."
-   },
-   {
-    "titel": "Spanish PM and rivals rally supporters in final pitch for votes",
-    "link": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-11-27T21:55:53+00:00",
-    "text": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\"."
    },
    {
     "titel": "OpenAI Turns the Tables on Apple With Its Own Trade-Secret Theft Claims",
@@ -679,18 +866,6 @@
     ],
     "wichtig": 1,
     "kurz": "A draft AI-assisted proof of the Riemann Hypothesis renewed worries about the math securing Bitcoin, but K33 says no cryptographic compromise has been demonstrated."
-   },
-   {
-    "titel": "'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged",
-    "link": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-11-27T20:06:31+00:00",
-    "text": "Stormy weather in New York City prompted organisers to push back the Macy's parade by two days - leaving some musicians stuck.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Stormy weather in New York City prompted organisers to push back the Macy's parade by two days - leaving some musicians stuck."
    },
    {
     "titel": "4 Scary Bitcoin Charts That Suggest This Bear Market Is Different",
@@ -767,23 +942,6 @@
     "kurz": "Schon ab rund 13 US-Dollar lässt sich mit dem Stablecoin in einen Fonds investieren.",
     "titel_de": "100.000 Nutzer in einem Monat: HSBC feiert Erfolg mit eigenem Stablecoin",
     "kurz_de": "Schon ab rund 13 US-Dollar lässt sich mit dem Stablecoin in einen Fonds investieren."
-   },
-   {
-    "titel": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-    "link": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-11-27T18:00:40+00:00",
-    "text": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-    "tags": [
-     "Prominente",
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 2,
-    "kurz": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-    "titel_de": "Die USA konzentrieren sich zu sehr auf den Nahen Osten und üben nicht genug Druck auf Russland aus, sagt Selenskyj der BBC",
-    "kurz_de": "Der ukrainische Präsident äußert seine Enttäuschung über die USA und sagt, es sei „seltsam“, dass Trump Wladimir Putin als Freund bezeichnet hat."
    },
    {
     "titel": "Cardano-Prognose: Geht es weiter abwärts?",
@@ -872,18 +1030,6 @@
     "kurz_de": "In der Vergangenheit folgten auf das Signal teils Verluste von über 60 Prozent."
    },
    {
-    "titel": "Kenyan doomsday cult leader convicted over further 123 deaths",
-    "link": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-11-27T17:19:31+00:00",
-    "text": "Paul Mackenzie is found guilty of killing his followers, weeks after being jailed for the mass murder of children.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Paul Mackenzie is found guilty of killing his followers, weeks after being jailed for the mass murder of children."
-   },
-   {
     "titel": "Nvidia's Blackwell Chips Turn Up in China as Trump Floats Government Stake",
     "link": "https://decrypt.co/384153/nvidias-blackwell-chips-turn-up-in-china-as-trump-floats-government-stake",
     "quelle": "Decrypt",
@@ -928,22 +1074,6 @@
     "tags": [],
     "wichtig": 1,
     "kurz": "More airlines could soon collapse, the boss of Easyjet has warned, as soaring fuel costs push carriers to the brink."
-   },
-   {
-    "titel": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
-    "link": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-11-27T16:53:46+00:00",
-    "text": "The law faced legal challenges from a range of groups, including female Muslim, Sikh and Catholic teachers, who argued it violated their fundamental rights.",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 2,
-    "kurz": "The law faced legal challenges from a range of groups, including female Muslim, Sikh and Catholic teachers, who argued it violated their fundamental rights.",
-    "titel_de": "Kanadas höchstes Gericht bestätigt weitgehend das Verbot religiöser Symbole für Beamte in Quebec",
-    "kurz_de": "Das Gesetz sah sich mit rechtlichen Herausforderungen durch eine Reihe von Gruppen konfrontiert, darunter muslimische, sikhische und katholische Lehrerinnen, die argumentierten, es verletze ihre Grundrechte."
    },
    {
     "titel": "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
@@ -1171,132 +1301,11 @@
     ],
     "wichtig": 1,
     "kurz": "South Sudan plans to launch a licensing round for five blocks as it looks to boost its oil production in the coming years, caretaker Petroleum Minister Awow Daniel Chuang said at an industry event in…"
-   },
-   {
-    "titel": "Binance Fully Lifts Withdrawal Suspension Four Weeks After $6.4B Hack",
-    "link": "https://decrypt.co/384121/binance-fully-lifts-withdrawal-suspension-four-weeks-after-6-4b-hack",
-    "quelle": "Decrypt",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-11-27T13:24:17+00:00",
-    "text": "Binance has restored all withdrawals after October's hack, as the U.S. says it has helped freeze, seize or return $2.9 billion of the funds.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Binance has restored all withdrawals after October's hack, as the U.S."
-   },
-   {
-    "titel": "Kommentar: Hernández de Cos - ein EZB-Chef im Sinne Frankreichs",
-    "link": "https://www.tagesschau.de/wirtschaft/finanzen/neuer-ezb-chef-de-cos-geldpolitik-100.html",
-    "quelle": "tagesschau Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "de",
-    "zeit": "2026-11-27T13:20:03+00:00",
-    "text": "Der neue EZB-Rat steht fest - eingefädelt durch Emmanuel Macron. Der künftige EZB-Präsident Pablo Hernández de Cos steht eher für eine lockere Geldpolitik. In Zeiten hoher Inflation sind Konflikte programmiert. Von Klaus-Rainer Jackisch.",
-    "tags": [
-     "Krieg/Konflikt",
-     "Zinsen/Wirtschaft"
-    ],
-    "wichtig": 0,
-    "kurz": "Der neue EZB-Rat steht fest - eingefädelt durch Emmanuel Macron.",
-    "titel_de": "Kommentar: Hernández de Cos - ein EZB-Chef im Sinne Frankreichs",
-    "kurz_de": "Der neue EZB-Rat steht fest - eingefädelt durch Emmanuel Macron."
-   },
-   {
-    "titel": "Kalshi turns to small businesses as legal battles threaten forecasts on sports",
-    "link": "https://www.coindesk.com/business/2026/11/27/kalshi-turns-to-small-businesses-as-legal-battles-threaten-forecasts-on-sports",
-    "quelle": "CoinDesk",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-11-27T13:19:10+00:00",
-    "text": "The prediction market is pitching protection against tariffs, weather and other business risks as courts challenge its ability to offer sports wagers.",
-    "tags": [
-     "Zinsen/Wirtschaft"
-    ],
-    "wichtig": 1,
-    "kurz": "The prediction market is pitching protection against tariffs, weather and other business risks as courts challenge its ability to offer sports wagers."
-   },
-   {
-    "titel": "Monero-Delisting bei KuCoin: Darum ist das für Anleger ein herber Verlust",
-    "link": "https://www.btc-echo.de/news/monero-delisting-bei-kucoin-darum-ist-das-fuer-anleger-ein-herber-verlust-241663/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-11-27T13:00:00+00:00",
-    "text": "Die Entscheidung von KuCoin trifft Monero-Anleger hart. Ob sich die Kryptowährung von den Verlusten erholen kann, dürfte auch vom Verhalten anderer Handelsplattformen abhängen. Source: BTC-ECHO BTC-ECHO",
-    "tags": [],
-    "wichtig": 1,
-    "kurz": "Die Entscheidung von KuCoin trifft Monero-Anleger hart.",
-    "titel_de": "Monero-Delisting bei KuCoin: Darum ist das für Anleger ein herber Verlust",
-    "kurz_de": "Die Entscheidung von KuCoin trifft Monero-Anleger hart."
-   },
-   {
-    "titel": "Brazil’s stock exchange pushes stablecoin launch back to 2027",
-    "link": "https://cointelegraph.com/news/brazil-b3-stablecoin-tokenization-launch-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-11-27T12:39:54+00:00",
-    "text": "Brazil’s stock exchange is working with six major financial institutions on a real-backed stablecoin that could launch as early as the first quarter of 2027.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Brazil’s stock exchange is working with six major financial institutions on a real-backed stablecoin that could launch as early as the first quarter of 2027."
-   },
-   {
-    "titel": "Baghdad Moves to Seize Control of Kurdish Oil and Borders",
-    "link": "https://oilprice.com/Energy/Energy-General/Baghdad-Moves-to-Seize-Control-of-Kurdish-Oil-and-Borders.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-11-27T12:30:00+00:00",
-    "text": "Politics, Geopolitics & Conflict Baghdad has ordered a federal takeover of Kurdish oil exports, border crossings and the oilfields under Kurdish security control, and Iraq's Federal Supreme Court has ruled that borders, customs and oversig…",
-    "tags": [
-     "Rohstoffe"
-    ],
-    "wichtig": 2,
-    "kurz": "Politics, Geopolitics & Conflict Baghdad has ordered a federal takeover of Kurdish oil exports, border crossings and the oilfields under Kurdish security control, and Iraq's Federal Supreme Court has…",
-    "titel_de": "Bagdad will die Kontrolle über kurdisches Öl und die Grenzen übernehmen",
-    "kurz_de": "Politik, Geopolitik und Konflikte Bagdad hat die Übernahme der kurdischen Ölexporte, der Grenzübergänge und der Ölfelder, die unter kurdischer Sicherheitskontrolle stehen, durch den Bund angeordnet, und der irakische Bundesoberste Gerichtshof hat …"
-   },
-   {
-    "titel": "Austria-supervised crypto firms report 20.4B euros in H1 trading volume",
-    "link": "https://cointelegraph.com/news/austria-supervised-crypto-firms-report-204b-h1-volume?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-11-27T12:20:00+00:00",
-    "text": "About 74% of accounts were based in other EEA countries, highlighting the market’s cross-border nature and putting Europe’s supervisory framework in focus, FMA said.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "About 74% of accounts were based in other EEA countries, highlighting the market’s cross-border nature and putting Europe’s supervisory framework in focus, FMA said."
-   },
-   {
-    "titel": "Bitcoin 'death cross' is coming. Here's what happened after previous 13.",
-    "link": "https://www.coindesk.com/daybook-us/2026/11/27/bitcoin-death-cross-is-coming-here-s-what-happened-after-previous-13",
-    "quelle": "CoinDesk",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-11-27T12:16:07+00:00",
-    "text": "Your day-ahead look for Nov. 27, 2026",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Your day-ahead look for Nov. 27, 2026"
-   },
-   {
-    "titel": "Bitcoin on course to end seven-week losing streak while trailing stock rebound",
-    "link": "https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound",
-    "quelle": "CoinDesk",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-11-27T11:45:47+00:00",
-    "text": "Bitcoin (BTC) has risen 1.8% since midnight UTC to around $61,600 and is on course to end seven straight weekly losses.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Bitcoin (BTC) has risen 1.8% since midnight UTC to around $61,600 and is on course to end seven straight weekly losses."
    }
   ]
  },
  "etfs": {
-  "stand": "2026-11-29T02:28:07+00:00",
+  "stand": "2026-11-29T10:53:17+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
