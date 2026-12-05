@@ -1,63 +1,329 @@
 {
- "erzeugt": "2026-12-05T15:40:31+00:00",
+ "erzeugt": "2026-12-05T22:28:51+00:00",
  "kurse": {
-  "stand": "2026-12-05T15:40:31+00:00",
+  "stand": "2026-12-05T22:28:51+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 39160,
-    "aend24": -16.84251,
-    "aend7": -27.4714,
-    "aend1y": -52.6662,
-    "marktkap": 788421274392,
-    "volumen": 102038959962
+    "preis": 40293,
+    "aend24": -9.12495,
+    "aend7": -26.4561,
+    "aend1y": -51.2099,
+    "marktkap": 810698186645,
+    "volumen": 98440097629
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1199.72,
-    "aend24": -16.59909,
-    "aend7": -20.2735,
-    "aend1y": -57.8254,
-    "marktkap": 146854019918,
-    "volumen": 39705296327
+    "preis": 1237.74,
+    "aend24": -10.47324,
+    "aend7": -18.7762,
+    "aend1y": -55.8513,
+    "marktkap": 151347355858,
+    "volumen": 40443482296
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 50.58,
-    "aend24": -14.74626,
-    "aend7": -21.3581,
-    "aend1y": -59.4079,
-    "marktkap": 29983354819,
-    "volumen": 9759427123
+    "preis": 52.62,
+    "aend24": -5.72909,
+    "aend7": -18.8348,
+    "aend1y": -56.9061,
+    "marktkap": 31204524171,
+    "volumen": 8837661828
    }
   ]
  },
  "news": {
-  "stand": "2026-12-05T15:40:34+00:00",
+  "stand": "2026-12-05T22:28:54+00:00",
   "quelle": "CoinDesk, Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
    {
-    "titel": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+    "titel": "Three foreigners among eight killed in militant attack on Pakistan mine",
     "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
     "bereich": "Welt",
     "sprache": "en",
-    "zeit": "2026-12-05T15:39:33+00:00",
-    "text": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+    "zeit": "2026-12-05T22:02:07+00:00",
+    "text": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
     "tags": [
      "Krieg/Konflikt"
     ],
     "wichtig": 2,
-    "kurz": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+    "kurz": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
     "titel_de": "Fünf Tote und ausländische Geiseln bei Angriff von militanten Gruppen auf eine Mine in Pakistan",
     "kurz_de": "Unter den Geiseln im Bergbauprojekt Reko Diq in Belutschistan sollen sich Berichten zufolge Australier und Südafrikaner befinden."
+   },
+   {
+    "titel": "Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal",
+    "link": "https://oilprice.com/Energy/Energy-General/Trump-Officials-Claim-US-Could-Get-35B-from-Bizarre-Lukoil-Deal.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-05T22:00:00+00:00",
+    "text": "The recently announced deal in which a U.S.-led consortium proposes to buy the international assets of Russia’s sanctioned oil giant Lukoil could yield over $3.5 billion for the United States if it goes through, The Associated Press report…",
+    "tags": [
+     "Prominente",
+     "Regulierung",
+     "Krieg/Konflikt",
+     "Rohstoffe"
+    ],
+    "wichtig": 3,
+    "kurz": "The recently announced deal in which a U.S.-led consortium proposes to buy the international assets of Russia’s sanctioned oil giant Lukoil could yield over $3.5 billion for the United States if it g…",
+    "titel_de": "Trump-Beamte behaupten, die USA könnten 3,5 Mrd. USD aus einem bizarren Lukoil-Deal erhalten",
+    "kurz_de": "Die kürzlich bekannt gegebene Vereinbarung, in der ein von den USA angeführtes Konsortium vorschlägt, die internationalen Vermögenswerte des sanktionierten russischen Ölkonzerns Lukoil zu kaufen, könnte den Vereinigten Staaten über 3,5 Milliarden US-Dollar einbringen, wenn sie …"
+   },
+   {
+    "titel": "US military executes Fort Hood attacker by firing squad",
+    "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-05T21:48:29+00:00",
+    "text": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 2,
+    "kurz": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+    "titel_de": "US-Militär richtet Attentäter von Fort Hood durch Erschießungskommando hin",
+    "kurz_de": "Die Hinrichtung, die erste, die seit 1961 vom US-Militär vollstreckt wurde, war Gegenstand eines jahrelangen Rechtsstreits gewesen."
+   },
+   {
+    "titel": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+    "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-05T20:46:13+00:00",
+    "text": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
+   },
+   {
+    "titel": "Greece tax site temporarily taken offline over cyber-attack",
+    "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-05T20:16:36+00:00",
+    "text": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+    "tags": [
+     "Regulierung",
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 3,
+    "kurz": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+    "titel_de": "Griechische Steuerwebsite vorübergehend aufgrund eines Cyberangriffs offline geschaltet",
+    "kurz_de": "Die griechischen Behörden untersuchen das Ausmaß und die Ursprünge des Hackerangriffs, der auf Regierungssysteme abzielte."
+   },
+   {
+    "titel": "Iran Braces for a Winter of Blackouts and Gas Shortages",
+    "link": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-05T20:00:00+00:00",
+    "text": "Iran is facing an energy crisis in the lead-up to the winter months following over half a year of United States naval blockade at Iranian ports and strict sanctions on Iranian energy. The U.S. moves have hit Iran’s economy hard and left th…",
+    "tags": [
+     "Regulierung",
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 2,
+    "kurz": "Iran is facing an energy crisis in the lead-up to the winter months following over half a year of United States naval blockade at Iranian ports and strict sanctions on Iranian energy.",
+    "titel_de": "Iran bereitet sich auf einen Winter mit Stromausfällen und Gasengpässen vor",
+    "kurz_de": "Der Iran steht vor einer Energiekrise im Vorfeld der Wintermonate, nachdem die Vereinigten Staaten über ein halbes Jahr lang eine Seeblockade iranischer Häfen und strenge Sanktionen gegen die iranische Energiebranche verhängt haben."
+   },
+   {
+    "titel": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-05T19:04:15+00:00",
+    "text": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+    "tags": [
+     "Prominente",
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 3,
+    "kurz": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+    "titel_de": "Pilot nach Absturz eines US-Kampfjets in der Straße von Hormus gerettet",
+    "kurz_de": "Donald Trump sagt, der Pilot „sei in bester Verfassung“ und „niemand wisse genau, was mit dem Flugzeug passiert sei“."
+   },
+   {
+    "titel": "Hezbollah says it is launching political movement to defend its existence",
+    "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-05T18:55:01+00:00",
+    "text": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+    "tags": [
+     "Zinsen/Wirtschaft"
+    ],
+    "wichtig": 1,
+    "kurz": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon."
+   },
+   {
+    "titel": "Can an Underwater Kite Finally Make Tidal Power Commercially Viable?",
+    "link": "https://oilprice.com/Energy/Energy-General/Can-an-Underwater-Kite-Finally-Make-Tidal-Power-Commercially-Viable.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-05T18:00:00+00:00",
+    "text": "The world’s oceans hold an unfathomably vast amount of energy potential. At a time when the world’s energy assets and planetary boundaries are being stretched to their limit by the artificial intelligence boom and continued economic develo…",
+    "tags": [
+     "KI/Chips"
+    ],
+    "wichtig": 1,
+    "kurz": "The world’s oceans hold an unfathomably vast amount of energy potential."
+   },
+   {
+    "titel": "Die große Tokenisierungs-Illusion: Was Anleger über RWA wissen müssen",
+    "link": "https://www.btc-echo.de/news/die-grosse-tokenisierungs-illusion-was-anleger-ueber-rwa-wissen-muessen-241917/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-05T18:00:00+00:00",
+    "text": "Auf der Blockchain kostet die Apple-Aktie mal 298 und mal 1.764 US-Dollar. Der Grund dafür bleibt im Krypto-Hype meist unerwähnt. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Auf der Blockchain kostet die Apple-Aktie mal 298 und mal 1.764 US-Dollar.",
+    "titel_de": "Die große Tokenisierungs-Illusion: Was Anleger über RWA wissen müssen",
+    "kurz_de": "Auf der Blockchain kostet die Apple-Aktie mal 298 und mal 1.764 US-Dollar."
+   },
+   {
+    "titel": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+    "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+    "quelle": "CoinDesk",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-05T17:56:00+00:00",
+    "text": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
+    "tags": [
+     "KI/Chips"
+    ],
+    "wichtig": 1,
+    "kurz": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new."
+   },
+   {
+    "titel": "Mercedes-Benz will alle deutschen Werke erhalten",
+    "link": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html",
+    "quelle": "tagesschau Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "de",
+    "zeit": "2026-12-05T17:24:38+00:00",
+    "text": "Seit Wochen gibt es Streit bei Mercedes-Benz: Das Unternehmen will sparen, die Arbeitnehmer sind besorgt. Auch Werksschließungen standen zuletzt im Raum. Die sind nun vom Tisch. Beide Seiten einigten sich auf einen Kompromiss. Wie sieht er…",
+    "tags": [],
+    "wichtig": 1,
+    "kurz": "Seit Wochen gibt es Streit bei Mercedes-Benz: Das Unternehmen will sparen, die Arbeitnehmer sind besorgt.",
+    "titel_de": "Mercedes-Benz will alle deutschen Werke erhalten",
+    "kurz_de": "Seit Wochen gibt es Streit bei Mercedes-Benz: Das Unternehmen will sparen, die Arbeitnehmer sind besorgt."
+   },
+   {
+    "titel": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+    "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+    "quelle": "Decrypt",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-05T17:01:02+00:00",
+    "text": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027."
+   },
+   {
+    "titel": "Trump renames California forest after film star John Wayne",
+    "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-05T16:59:38+00:00",
+    "text": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+    "tags": [
+     "Prominente"
+    ],
+    "wichtig": 1,
+    "kurz": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport."
+   },
+   {
+    "titel": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+    "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+    "quelle": "CoinDesk",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-05T16:10:48+00:00",
+    "text": "The crackdown comes as annual inflation reaches 80% and the rial weakens past 3 million per dollar.",
+    "tags": [
+     "Krieg/Konflikt",
+     "Zinsen/Wirtschaft"
+    ],
+    "wichtig": 2,
+    "kurz": "The crackdown comes as annual inflation reaches 80% and the rial weakens past 3 million per dollar."
+   },
+   {
+    "titel": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+    "link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+    "quelle": "Decrypt",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-05T16:01:02+00:00",
+    "text": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause.",
+    "tags": [
+     "Krieg/Konflikt",
+     "KI/Chips"
+    ],
+    "wichtig": 2,
+    "kurz": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help…"
+   },
+   {
+    "titel": "Trump’s Solar Crackdown Sparks Growing Republican Opposition",
+    "link": "https://oilprice.com/Alternative-Energy/Solar-Energy/Trumps-Solar-Crackdown-Sparks-Growing-Republican-Opposition.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-05T16:00:00+00:00",
+    "text": "President Trump has favoured fossil fuels and nuclear power since coming into power last year, while criticising renewable energy development. Over the last two years, Trump has tried to restrict the deployment of green energy through vari…",
+    "tags": [
+     "Prominente"
+    ],
+    "wichtig": 1,
+    "kurz": "President Trump has favoured fossil fuels and nuclear power since coming into power last year, while criticising renewable energy development."
+   },
+   {
+    "titel": "Krypto versus Quantencomputer: Diese Coins sind Bitcoin einen Schritt voraus",
+    "link": "https://www.btc-echo.de/news/krypto-versus-quantencomputer-diese-coins-sind-bitcoin-einen-schritt-voraus-242082/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-05T16:00:00+00:00",
+    "text": "Quantenresistente Signaturen sind bei manchen Kryptowährungen bereits Realität. Das bedeutet jedoch nicht, dass die gesamten Netzwerke vor möglichen Quantenangriffen geschützt sind. Source: BTC-ECHO BTC-ECHO",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "Quantenresistente Signaturen sind bei manchen Kryptowährungen bereits Realität.",
+    "titel_de": "Krypto versus Quantencomputer: Diese Coins sind Bitcoin einen Schritt voraus",
+    "kurz_de": "Quantenresistente Signaturen sind bei manchen Kryptowährungen bereits Realität."
+   },
+   {
+    "titel": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+    "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-05T15:55:50+00:00",
+    "text": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\"."
    },
    {
     "titel": "Falscher Alarm: Satoshi Nakamoto hat seine Bitcoin nicht verkauft",
@@ -74,22 +340,6 @@
     "kurz": "Eine Wallet aus den frühen Bitcoin-Tagen ist wieder aktiv geworden.",
     "titel_de": "Falscher Alarm: Satoshi Nakamoto hat seine Bitcoin nicht verkauft",
     "kurz_de": "Eine Wallet aus den frühen Bitcoin-Tagen ist wieder aktiv geworden."
-   },
-   {
-    "titel": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-    "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-05T15:11:37+00:00",
-    "text": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 2,
-    "kurz": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
-    "titel_de": "Der Oberste Gerichtshof der USA wird die Hinrichtung des Täters von Fort Hood nicht stoppen",
-    "kurz_de": "Die Hinrichtung von Nidal Hasan, der 2009 13 unbewaffnete Soldaten auf einem Stützpunkt in Texas tötete, war mehrfach verschoben worden."
    },
    {
     "titel": "Hintergrund: Irrtümer beim Stromsparen - und wie es richtig geht",
@@ -200,23 +450,6 @@
     "kurz_de": "Der Kurssturz hat Ethereum den zweiten Platz im Krypto-Ranking gekostet."
    },
    {
-    "titel": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-05T12:28:39+00:00",
-    "text": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-    "tags": [
-     "Prominente",
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 3,
-    "kurz": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-    "titel_de": "Pilot nach Absturz eines US-Kampfjets in der Straße von Hormus gerettet",
-    "kurz_de": "Donald Trump sagt, der Pilot „sei in bester Verfassung“ und „niemand wisse genau, was mit dem Flugzeug passiert sei“."
-   },
-   {
     "titel": "Bitcoin-Absturz: Trump Media muss 25 Millionen Dollar nachschießen",
     "link": "https://www.btc-echo.de/news/bitcoin-absturz-trump-media-muss-25-millionen-dollar-nachschiessen-242110/",
     "quelle": "BTC-ECHO",
@@ -231,20 +464,6 @@
     "kurz": "Trump Media hat einen Margin Call für einen mit Bitcoin besicherten Kredit erhalten.",
     "titel_de": "Bitcoin-Absturz: Trump Media muss 25 Millionen Dollar nachschießen",
     "kurz_de": "Trump Media hat einen Margin Call für einen mit Bitcoin besicherten Kredit erhalten."
-   },
-   {
-    "titel": "Keep AI under human control or risk extinction, Anthropic investor warns",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-05T10:59:40+00:00",
-    "text": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-    "tags": [
-     "KI/Chips"
-    ],
-    "wichtig": 1,
-    "kurz": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
    },
    {
     "titel": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
@@ -319,12 +538,12 @@
     "bereich": "Welt",
     "sprache": "en",
     "zeit": "2026-12-05T08:54:40+00:00",
-    "text": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+    "text": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
     "tags": [
      "Krieg/Konflikt"
     ],
     "wichtig": 1,
-    "kurz": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945."
+    "kurz": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945."
    },
    {
     "titel": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
@@ -367,6 +586,18 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media."
+   },
+   {
+    "titel": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+    "link": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-05T06:02:51+00:00",
+    "text": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance."
    },
    {
     "titel": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
@@ -431,8 +662,8 @@
    {
     "titel": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
     "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
     "sprache": "en",
     "zeit": "2026-12-05T02:34:15+00:00",
     "text": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
@@ -460,8 +691,8 @@
    {
     "titel": "The biggest revelations of Jensen Huang's week in Washington",
     "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
     "sprache": "en",
     "zeit": "2026-12-05T02:08:26+00:00",
     "text": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
@@ -499,21 +730,16 @@
     "kurz": "The crypto asset manager says its institutional borrowers have all been responsive so far."
    },
    {
-    "titel": "Second US judge blocks Trump's plan to build giant arch",
-    "link": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+    "titel": "Warren Buffett made billions - here's what you can learn from his approach to money",
+    "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
     "bereich": "Welt",
     "sprache": "en",
-    "zeit": "2026-12-05T01:32:05+00:00",
-    "text": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
-    "tags": [
-     "Prominente",
-     "Regulierung"
-    ],
-    "wichtig": 2,
-    "kurz": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
-    "titel_de": "Zweiter US-Richter blockiert Trumps Plan, einen riesigen Bogen zu bauen",
-    "kurz_de": "Die Anordnung des Richters verhängt ein vorübergehendes Bauverbot und ergänzt damit ein weiteres Verbot, das bereits von einem anderen Richter erlassen wurde."
+    "zeit": "2026-12-05T01:32:28+00:00",
+    "text": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor."
    },
    {
     "titel": "The air in our city is now so toxic, we limit our three-year-old's time outside",
@@ -625,20 +851,6 @@
     "kurz_de": "Der in der Darlehensvereinbarung von Trump Media angegebene Bitcoin-Index fiel unter einen unabhängig geschätzten Liquidationsbereich."
    },
    {
-    "titel": "Trump posthumously pardons jazz legend Billie Holiday",
-    "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-04T21:55:57+00:00",
-    "text": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
-    "tags": [
-     "Prominente"
-    ],
-    "wichtig": 1,
-    "kurz": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics."
-   },
-   {
     "titel": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
     "link": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "quelle": "Cointelegraph",
@@ -713,18 +925,6 @@
     "kurz": "Interlune, a Seattle startup that has yet to land anything on the Moon, says it holds nearly $500 million in binding agreements to sell helium-3, an isotope it plans to scoop out of lunar soil."
    },
    {
-    "titel": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-    "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-04T20:54:46+00:00",
-    "text": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\"."
-   },
-   {
     "titel": "Chancellor confirms £1.2bn miners' pension cash move",
     "link": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Wirtschaft",
@@ -793,6 +993,21 @@
     "kurz": "ARK Invest increased its exposure to Coinbase, Circle, and Bitcoin as fears over advances in cryptography sent crypto markets tumbling and developers accelerated plans for a quantum-resistant upgrade."
    },
    {
+    "titel": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+    "link": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-04T20:03:12+00:00",
+    "text": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
+    "tags": [
+     "Prominente",
+     "KI/Chips"
+    ],
+    "wichtig": 2,
+    "kurz": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy."
+   },
+   {
     "titel": "Token Terminal to acquire Artemis’ crypto data business",
     "link": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "quelle": "Cointelegraph",
@@ -857,20 +1072,6 @@
     "kurz": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter."
    },
    {
-    "titel": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-    "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-04T18:34:47+00:00",
-    "text": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 1,
-    "kurz": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors."
-   },
-   {
     "titel": "U.S. Oil, Gas Rig Count Still Stuck in the Mud",
     "link": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Gas-Rig-Count-Still-Stuck-in-the-Mud.html",
     "quelle": "OilPrice",
@@ -900,20 +1101,6 @@
     "kurz": "Der November war bereits der schwächste Monat in der Geschichte der US Bitcoin ETFs.",
     "titel_de": "Bitcoin ETFs verlieren 715 Millionen US-Dollar an einem einzigen Tag",
     "kurz_de": "Der November war bereits der schwächste Monat in der Geschichte der US Bitcoin ETFs."
-   },
-   {
-    "titel": "Five killed in explosion at Russian nuclear centre, officials say",
-    "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-04T18:19:52+00:00",
-    "text": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 1,
-    "kurz": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility."
    },
    {
     "titel": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
@@ -1003,18 +1190,6 @@
     "kurz": "Der DAX hat zum Wochenschluss der KI-Unsicherheit an der Wall Street getrotzt.",
     "titel_de": "Marktbericht: Anleger wagen sich wieder vor",
     "kurz_de": "Der DAX hat zum Wochenschluss der KI-Unsicherheit an der Wall Street getrotzt."
-   },
-   {
-    "titel": "Chris Hemsworth charged at by man at Avengers event",
-    "link": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-04T17:17:58+00:00",
-    "text": "Australian police have charged a 27-year-old with causing public nuisance.",
-    "tags": [],
-    "wichtig": 1,
-    "kurz": "Australian police have charged a 27-year-old with causing public nuisance."
    },
    {
     "titel": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
@@ -1144,182 +1319,11 @@
     "kurz": "Russland macht mit maroden Tankern unter fremder Flagge Milliarden - und finanziert so den Ukraine-Krieg.",
     "titel_de": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden",
     "kurz_de": "Russland macht mit maroden Tankern unter fremder Flagge Milliarden - und finanziert so den Ukraine-Krieg."
-   },
-   {
-    "titel": "How deadly riots in Indonesia's Papua region unfolded",
-    "link": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-04T16:00:32+00:00",
-    "text": "Police say at least 62 people were killed and more than 50 of them were civilians.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Police say at least 62 people were killed and more than 50 of them were civilians."
-   },
-   {
-    "titel": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
-    "link": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-04T16:00:00+00:00",
-    "text": "Across five MacBook Pro tests, Espresso timed only the puzzle-solving step for spending protected Bitcoin, excluding final signing and confirmation.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Across five MacBook Pro tests, Espresso timed only the puzzle-solving step for spending protected Bitcoin, excluding final signing and confirmation."
-   },
-   {
-    "titel": "Bedrohung durch Quantencomputer: So wollen die Entwickler Bitcoin retten",
-    "link": "https://www.btc-echo.de/news/bedrohung-durch-quantencomputer-so-wollen-die-entwickler-bitcoin-retten-242037/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-04T16:00:00+00:00",
-    "text": "Bitcoin bekommt bald neue Adressen gegen künftige Quantenangriffe. Wer seine Coins selbst verwahrt, muss dann aktiv werden. Alle Hintergründe erklärt. Source: BTC-ECHO BTC-ECHO",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 1,
-    "kurz": "Bitcoin bekommt bald neue Adressen gegen künftige Quantenangriffe.",
-    "titel_de": "Bedrohung durch Quantencomputer: So wollen die Entwickler Bitcoin retten",
-    "kurz_de": "Bitcoin bekommt bald neue Adressen gegen künftige Quantenangriffe."
-   },
-   {
-    "titel": "Zcash trotzt dem Bitcoin-Crash: Diese Marken entscheiden jetzt beim ZEC-Kurs",
-    "link": "https://www.btc-echo.de/news/zcash-trotzt-dem-bitcoin-crash-diese-marken-entscheiden-jetzt-beim-zec-kurs-242028/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-04T15:46:20+00:00",
-    "text": "Der Krypto-Markt leidet unter der Angst vor Quantencomputern, doch Zcash gehört zu den wenigen Gewinnern. Hinter dem Sprung steht ein Vorschlag der Entwickler, der im Netzwerk noch gar nicht angekommen ist. Source: BTC-ECHO BTC-ECHO",
-    "tags": [],
-    "wichtig": 1,
-    "kurz": "Der Krypto-Markt leidet unter der Angst vor Quantencomputern, doch Zcash gehört zu den wenigen Gewinnern.",
-    "titel_de": "Zcash trotzt dem Bitcoin-Crash: Diese Marken entscheiden jetzt beim ZEC-Kurs",
-    "kurz_de": "Der Krypto-Markt leidet unter der Angst vor Quantencomputern, doch Zcash gehört zu den wenigen Gewinnern."
-   },
-   {
-    "titel": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
-    "link": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
-    "quelle": "Decrypt",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-04T15:45:42+00:00",
-    "text": "The bank now sees Bitcoin ending 2026 at $60,000, as holders lock in what Glassnode called \"the largest capitulation day ever.\"",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The bank now sees Bitcoin ending 2026 at $60,000, as holders lock in what Glassnode called \"the largest capitulation day ever.\""
-   },
-   {
-    "titel": "UK Mulls Changes to Wind Power Trade to Slash Grid Balancing Cost",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/UK-Mulls-Changes-to-Wind-Power-Trade-to-Slash-Grid-Balancing-Cost.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-04T15:30:00+00:00",
-    "text": "The UK’s energy regulator is in talks with the National Energy System Operator (NESO) to change the rules of wind power trading in order to save billions of pounds in balancing costs that it has to pay to keep the grid stable, Akshay Kaul,…",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 1,
-    "kurz": "The UK’s energy regulator is in talks with the National Energy System Operator (NESO) to change the rules of wind power trading in order to save billions of pounds in balancing costs that it has to p…"
-   },
-   {
-    "titel": "Iran Claims Three More Tankers Hit Mines in Hormuz",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Tankers-Hit-Mines-in-Hormuz.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-04T15:12:00+00:00",
-    "text": "Iran’s Revolutionary Guards claimed Friday that three oil tankers struck naval mines in the Strait of Hormuz overnight, causing explosions and fires that left the ships unable to continue their voyages. Two more tankers reportedly turned b…",
-    "tags": [
-     "Krieg/Konflikt",
-     "Rohstoffe"
-    ],
-    "wichtig": 2,
-    "kurz": "Iran’s Revolutionary Guards claimed Friday that three oil tankers struck naval mines in the Strait of Hormuz overnight, causing explosions and fires that left the ships unable to continue their voyag…",
-    "titel_de": "Iran behauptet, dass drei weitere Tanker in der Straße von Hormus auf Minen gestoßen sind",
-    "kurz_de": "Die Revolutionsgarden des Iran behaupteten am Freitag, dass drei Öltanker in der Nacht im Golf von Hormus auf Seeminen gestoßen seien, was zu Explosionen und Bränden geführt habe, infolge derer die Schiffe ihre Fahrt nicht fortsetzen konnten …"
-   },
-   {
-    "titel": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-    "link": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
-    "quelle": "CoinDesk",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-04T15:10:31+00:00",
-    "text": "Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegotá upgrade as concerns over AI-assisted cryptography attacks accelerate work on quantum-resistant signatures. The network is now targeting a sma…",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 1,
-    "kurz": "Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegotá upgrade as concerns over AI-assisted cryptography attacks accelerate work on quantum-resistant signat…"
-   },
-   {
-    "titel": "Wette über 250 Millionen US-Dollar auf Bitcoins Verschlüsselung",
-    "link": "https://www.btc-echo.de/news/wette-ueber-250-millionen-us-dollar-auf-bitcoins-verschluesselung-242038/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-04T15:00:55+00:00",
-    "text": "Nach der Warnung der NSA und dem Kursrutsch am Krypto-Markt meldet sich ein anonymer Nutzer zu Wort und legt eine gewaltige Summe auf den Tisch. Seine Aufgabe hat allerdings einen Haken. Source: BTC-ECHO BTC-ECHO",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Nach der Warnung der NSA und dem Kursrutsch am Krypto-Markt meldet sich ein anonymer Nutzer zu Wort und legt eine gewaltige Summe auf den Tisch.",
-    "titel_de": "Wette über 250 Millionen US-Dollar auf Bitcoins Verschlüsselung",
-    "kurz_de": "Nach der Warnung der NSA und dem Kursrutsch am Krypto-Markt meldet sich ein anonymer Nutzer zu Wort und legt eine gewaltige Summe auf den Tisch."
-   },
-   {
-    "titel": "NATO Divided Over Shooting Down Russian Missiles Over Ukraine",
-    "link": "https://oilprice.com/Geopolitics/Europe/NATO-Divided-Over-Shooting-Down-Russian-Missiles-Over-Ukraine.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-04T15:00:00+00:00",
-    "text": "NATO Secretary-General Mark Rutte said that there was \"no consensus\" within the military alliance on whether to shoot down Russian missiles heading toward the alliance in Ukrainian airspace, as the foreign ministers of member states met in…",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 2,
-    "kurz": "NATO Secretary-General Mark Rutte said that there was \"no consensus\" within the military alliance on whether to shoot down Russian missiles heading toward the alliance in Ukrainian airspace, as the f…",
-    "titel_de": "NATO uneins über das Abschießen russischer Raketen über der Ukraine",
-    "kurz_de": "Der NATO-Generalsekretär Mark Rutte erklärte, es gebe innerhalb des Militärbündnisses „keinen Konsens“ darüber, ob auf russische Raketen, die im ukrainischen Luftraum auf das Bündnis zusteuern, geschossen werden soll, da die …"
-   },
-   {
-    "titel": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-    "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "en",
-    "zeit": "2026-12-04T14:59:42+00:00",
-    "text": "Economists had expected the economy to add 90,000 in the month.",
-    "tags": [
-     "Zinsen/Wirtschaft"
-    ],
-    "wichtig": 2,
-    "kurz": "Economists had expected the economy to add 90,000 in the month.",
-    "titel_de": "Überraschender Rückgang der Beschäftigung in den USA um 6.000 im November vor der Zinsentscheidung der US-Notenbank",
-    "kurz_de": "Ökonomen hatten erwartet, dass die Wirtschaft in diesem Monat 90.000 Arbeitsplätze schaffen würde."
-   },
-   {
-    "titel": "Droht dem Bitcoin jetzt der Crash?",
-    "link": "https://www.tagesschau.de/wirtschaft/finanzen/bitcoin-absturz-verschluesselung-kryptografie-100.html",
-    "quelle": "tagesschau Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "de",
-    "zeit": "2026-12-04T14:57:25+00:00",
-    "text": "Der Bitcoin bleibt auch nach dem jüngsten heftigen Kursrutsch unter Druck. Risiken bei der Datenverschlüsselung sorgen für viel Verunsicherung. Sind Kryptowährungen insgesamt bedroht? Die wichtigsten Fragen und Antworten.",
-    "tags": [],
-    "wichtig": 1,
-    "kurz": "Der Bitcoin bleibt auch nach dem jüngsten heftigen Kursrutsch unter Druck.",
-    "titel_de": "Droht dem Bitcoin jetzt der Crash?",
-    "kurz_de": "Der Bitcoin bleibt auch nach dem jüngsten heftigen Kursrutsch unter Druck."
    }
   ]
  },
  "etfs": {
-  "stand": "2026-12-05T15:40:44+00:00",
+  "stand": "2026-12-05T22:29:05+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
