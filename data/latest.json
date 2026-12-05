@@ -1,48 +1,269 @@
 {
- "erzeugt": "2026-12-04T23:47:39+00:00",
+ "erzeugt": "2026-12-05T06:12:11+00:00",
  "kurse": {
-  "stand": "2026-12-04T23:47:39+00:00",
+  "stand": "2026-12-05T06:12:11+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 42141,
-    "aend24": -13.94421,
-    "aend7": -23.1241,
-    "aend1y": -50.1749,
-    "marktkap": 847713918592,
-    "volumen": 85941558611
+    "preis": 41165,
+    "aend24": -13.8076,
+    "aend7": -26.201,
+    "aend1y": -51.989,
+    "marktkap": 828338162574,
+    "volumen": 94144171645
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1316.06,
-    "aend24": -11.96494,
-    "aend7": -15.7467,
-    "aend1y": -55.1611,
-    "marktkap": 160895183127,
-    "volumen": 26856324110
+    "preis": 1296.8,
+    "aend24": -9.60206,
+    "aend7": -15.9023,
+    "aend1y": -55.9222,
+    "marktkap": 158482867286,
+    "volumen": 34632637638
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 53.53,
-    "aend24": -15.98483,
-    "aend7": -21.53,
-    "aend1y": -59.3597,
-    "marktkap": 31685286823,
-    "volumen": 6993134765
+    "preis": 53.02,
+    "aend24": -14.3581,
+    "aend7": -20.3312,
+    "aend1y": -58.8747,
+    "marktkap": 31433674420,
+    "volumen": 8899971920
    }
   ]
  },
  "news": {
-  "stand": "2026-12-04T23:47:42+00:00",
+  "stand": "2026-12-05T06:12:13+00:00",
   "quelle": "CoinDesk, Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
+   {
+    "titel": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-05T03:57:42+00:00",
+    "text": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+    "tags": [
+     "Prominente",
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 3,
+    "kurz": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+    "titel_de": "Pilot nach Absturz eines US-Kampfjets in der Straße von Hormus gerettet",
+    "kurz_de": "Donald Trump sagt, der Pilot „sei in bester Verfassung“ und „niemand wisse genau, was mit dem Flugzeug passiert sei“."
+   },
+   {
+    "titel": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+    "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-05T03:48:08+00:00",
+    "text": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+    "tags": [
+     "Prominente"
+    ],
+    "wichtig": 1,
+    "kurz": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family."
+   },
+   {
+    "titel": "Huang said 'I do not recall' 138 times in closed-door testimony",
+    "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-05T03:44:06+00:00",
+    "text": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+    "tags": [
+     "KI/Chips"
+    ],
+    "wichtig": 1,
+    "kurz": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony."
+   },
+   {
+    "titel": "Neue US-Regel für Prognosemärkte: Wann Wetten verboten werden können",
+    "link": "https://www.btc-echo.de/news/neue-us-regel-fuer-prognosemaerkte-wann-wetten-verboten-werden-koennen-242098/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-05T03:30:00+00:00",
+    "text": "Die US-Derivateaufsicht hat auf 510 Seiten festgelegt, wann ein Event-Kontrakt dem öffentlichen Interesse widerspricht. Der Zeitpunkt der Entscheidung ist dabei mindestens so bemerkenswert wie ihr Inhalt. Source: BTC-ECHO BTC-ECHO",
+    "tags": [
+     "Regulierung"
+    ],
+    "wichtig": 2,
+    "kurz": "Die US-Derivateaufsicht hat auf 510 Seiten festgelegt, wann ein Event-Kontrakt dem öffentlichen Interesse widerspricht.",
+    "titel_de": "Neue US-Regel für Prognosemärkte: Wann Wetten verboten werden können",
+    "kurz_de": "Die US-Derivateaufsicht hat auf 510 Seiten festgelegt, wann ein Event-Kontrakt dem öffentlichen Interesse widerspricht."
+   },
+   {
+    "titel": "“Liebe Blockchain-Branche – wir sind im kryptografischen Kriegszustand”",
+    "link": "https://www.btc-echo.de/news/liebe-blockchain-branche-wir-sind-im-kryptografischen-kriegszustand-242018/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-05T03:00:00+00:00",
+    "text": "Die KI-Warnung der NSA sorgte für ein Inferno am Krypto-Markt. In der Bitcoin-Branche wird heiß diskutiert: Wie ernst ist die Lage? Source: BTC-ECHO BTC-ECHO",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "Die KI-Warnung der NSA sorgte für ein Inferno am Krypto-Markt.",
+    "titel_de": "“Liebe Blockchain-Branche – wir sind im kryptografischen Kriegszustand”",
+    "kurz_de": "Die KI-Warnung der NSA sorgte für ein Inferno am Krypto-Markt."
+   },
+   {
+    "titel": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-05T02:34:15+00:00",
+    "text": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+    "tags": [
+     "Prominente",
+     "KI/Chips"
+    ],
+    "wichtig": 2,
+    "kurz": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+    "titel_de": "Trump verteidigt Jensen Huang einen Tag nach der Befragung des Nvidia-CEOs im Kongress",
+    "kurz_de": "Der US-Präsident bezeichnete Chips als „die mächtigste Waffe der Welt“ und sagte, Huang müsse geschützt werden."
+   },
+   {
+    "titel": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+    "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+    "quelle": "CoinDesk",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-05T02:11:09+00:00",
+    "text": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices."
+   },
+   {
+    "titel": "The biggest revelations of Jensen Huang's week in Washington",
+    "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-05T02:08:26+00:00",
+    "text": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+    "tags": [
+     "Regulierung",
+     "KI/Chips"
+    ],
+    "wichtig": 2,
+    "kurz": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+    "titel_de": "Die wichtigsten Enthüllungen aus Jensen Huangs Woche in Washington",
+    "kurz_de": "Der Nvidia-Chef wurde von den Abgeordneten in öffentlichen und nichtöffentlichen Anhörungen viele Stunden lang befragt."
+   },
+   {
+    "titel": "US Supreme Court will not stop Fort Hood attacker's execution",
+    "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-05T02:00:24+00:00",
+    "text": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 2,
+    "kurz": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
+    "titel_de": "Der Oberste Gerichtshof der USA wird die Hinrichtung des Täters von Fort Hood nicht stoppen",
+    "kurz_de": "Die Hinrichtung von Nidal Hasan, der 2009 13 unbewaffnete Soldaten auf einem Stützpunkt in Texas tötete, war mehrfach verschoben worden."
+   },
+   {
+    "titel": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+    "link": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-05T01:42:21+00:00",
+    "text": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC."
+   },
+   {
+    "titel": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+    "link": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+    "quelle": "CoinDesk",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-05T01:33:03+00:00",
+    "text": "The crypto asset manager says its institutional borrowers have all been responsive so far.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The crypto asset manager says its institutional borrowers have all been responsive so far."
+   },
+   {
+    "titel": "Second US judge blocks Trump's plan to build giant arch",
+    "link": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-05T01:32:05+00:00",
+    "text": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
+    "tags": [
+     "Prominente",
+     "Regulierung"
+    ],
+    "wichtig": 2,
+    "kurz": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
+    "titel_de": "Zweiter US-Richter blockiert Trumps Plan, einen riesigen Bogen zu bauen",
+    "kurz_de": "Die Anordnung des Richters verhängt ein vorübergehendes Bauverbot und ergänzt damit ein weiteres Verbot, das bereits von einem anderen Richter erlassen wurde."
+   },
+   {
+    "titel": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+    "link": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-05T00:11:33+00:00",
+    "text": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life."
+   },
+   {
+    "titel": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+    "link": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
+    "quelle": "CoinDesk",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-04T23:59:34+00:00",
+    "text": "Trump Media twice announced that Anchorage would safeguard its bitcoin. The crypto bank says it never provided custody services to the company.",
+    "tags": [
+     "Prominente",
+     "Regulierung"
+    ],
+    "wichtig": 3,
+    "kurz": "Trump Media twice announced that Anchorage would safeguard its bitcoin."
+   },
+   {
+    "titel": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+    "link": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+    "quelle": "CoinDesk",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-04T23:51:40+00:00",
+    "text": "Trump Media borrowed $200 million from Blockchain.com earlier this week, but bitcoin's steep plunge since triggered a $25 million margin call on Friday evening, Reuters reported.",
+    "tags": [
+     "Prominente"
+    ],
+    "wichtig": 2,
+    "kurz": "Trump Media borrowed $200 million from Blockchain.com earlier this week, but bitcoin's steep plunge since triggered a $25 million margin call on Friday evening, Reuters reported."
+   },
    {
     "titel": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
     "link": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
@@ -56,6 +277,18 @@
     ],
     "wichtig": 1,
     "kurz": "The proposed trust bank would offer federally regulated crypto custody to institutions and individuals."
+   },
+   {
+    "titel": "Why are Cubans scavenging for goods on a beach?",
+    "link": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-04T23:00:13+00:00",
+    "text": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding.",
+    "tags": [],
+    "wichtig": 1,
+    "kurz": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding."
    },
    {
     "titel": "MIT Lithium Method Tops 95% Extraction Across 17 Rock Types",
@@ -96,20 +329,6 @@
     ],
     "wichtig": 1,
     "kurz": "Need to know what happened in crypto today?"
-   },
-   {
-    "titel": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-    "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-04T22:26:29+00:00",
-    "text": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-    "tags": [
-     "Prominente"
-    ],
-    "wichtig": 1,
-    "kurz": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family."
    },
    {
     "titel": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
@@ -200,23 +419,6 @@
     "kurz_de": "Mehrere wichtige Themen im Bereich Technologie und KI belasteten die Anleger und führten zu einem Rückgang der wichtigsten KI-Aktien und der US-Märkte insgesamt."
    },
    {
-    "titel": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-04T21:13:36+00:00",
-    "text": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-    "tags": [
-     "Prominente",
-     "KI/Chips"
-    ],
-    "wichtig": 2,
-    "kurz": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-    "titel_de": "Trump verteidigt Jensen Huang einen Tag nach der Befragung des Nvidia-CEOs im Kongress",
-    "kurz_de": "Der US-Präsident bezeichnete Chips als „die mächtigste Waffe der Welt“ und sagte, Huang müsse geschützt werden."
-   },
-   {
     "titel": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
     "link": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
     "quelle": "Decrypt",
@@ -229,22 +431,6 @@
     ],
     "wichtig": 1,
     "kurz": "The final rule greenlights bets on game outcomes, scores and season stats as \"unlikely\" to violate its public-interest standard, while flagging player-injury, officiating, in-game prop and youth-spor…"
-   },
-   {
-    "titel": "US Supreme Court will not stop Fort Hood attacker's execution",
-    "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-04T21:00:52+00:00",
-    "text": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 2,
-    "kurz": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times.",
-    "titel_de": "Der Oberste Gerichtshof der USA wird die Hinrichtung des Täters von Fort Hood nicht stoppen",
-    "kurz_de": "Die Hinrichtung von Nidal Hasan, der 2009 13 unbewaffnete Soldaten auf einem Stützpunkt in Texas tötete, war mehrfach verschoben worden."
    },
    {
     "titel": "Earth’s Ores Beat Most Asteroids, a New Space Mining Report Finds",
@@ -553,6 +739,18 @@
     "kurz_de": "Der DAX hat zum Wochenschluss der KI-Unsicherheit an der Wall Street getrotzt."
    },
    {
+    "titel": "Chris Hemsworth charged at by man at Avengers event",
+    "link": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-04T17:17:58+00:00",
+    "text": "Australian police have charged a 27-year-old with causing public nuisance.",
+    "tags": [],
+    "wichtig": 1,
+    "kurz": "Australian police have charged a 27-year-old with causing public nuisance."
+   },
+   {
     "titel": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
     "link": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
     "quelle": "CoinDesk",
@@ -606,18 +804,6 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "Google plans to stop trusting certain digital certificates in March as quantum fears rattle crypto markets."
-   },
-   {
-    "titel": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-    "link": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-04T16:52:39+00:00",
-    "text": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco."
    },
    {
     "titel": "US-Arbeitsmarkt verliert 6.000 Stellen: Federal Reserve vor Zinserhöhung",
@@ -692,6 +878,18 @@
     "kurz": "Russland macht mit maroden Tankern unter fremder Flagge Milliarden - und finanziert so den Ukraine-Krieg.",
     "titel_de": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden",
     "kurz_de": "Russland macht mit maroden Tankern unter fremder Flagge Milliarden - und finanziert so den Ukraine-Krieg."
+   },
+   {
+    "titel": "How deadly riots in Indonesia's Papua region unfolded",
+    "link": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-04T16:00:32+00:00",
+    "text": "Police say at least 62 people were killed and more than 50 of them were civilians.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Police say at least 62 people were killed and more than 50 of them were civilians."
    },
    {
     "titel": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
@@ -865,6 +1063,18 @@
     "kurz": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest."
    },
    {
+    "titel": "Two people and dog rescued from fast moving floodwaters in Arizona",
+    "link": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-04T14:52:51+00:00",
+    "text": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof."
+   },
+   {
     "titel": "Coinbase-Aktie nahe 52-Wochen-Tief: Das sagt Brian Armstrong zur KI-Panik",
     "link": "https://www.btc-echo.de/news/coinbase-aktie-nahe-52-wochen-tief-das-sagt-brian-armstrong-zur-ki-panik-242053/",
     "quelle": "BTC-ECHO",
@@ -911,19 +1121,18 @@
     "kurz_de": "Nvidia-Chef Huang hat in einer stundenlangen Anhörung des US-Senats erstmals eingeräumt, dass Nvidia-Chips nach China gelangt sind."
    },
    {
-    "titel": "Second US judge blocks Trump's plan to build giant arch",
-    "link": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+    "titel": "What we know about deadly accident at Russian nuclear centre",
+    "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
     "bereich": "Welt",
     "sprache": "en",
-    "zeit": "2026-12-04T14:05:34+00:00",
-    "text": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
+    "zeit": "2026-12-04T14:19:25+00:00",
+    "text": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
     "tags": [
-     "Prominente",
-     "Regulierung"
+     "Krieg/Konflikt"
     ],
-    "wichtig": 2,
-    "kurz": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge."
+    "wichtig": 1,
+    "kurz": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said."
    },
    {
     "titel": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
@@ -950,18 +1159,6 @@
     "kurz": "Künstlichen Intelligenz berge erhebliche Risiken und könne \"realen Schaden\" anrichten, warnt die Industrieländer-Organisation OECD - auch wenn sie gleichzeitig zu Wirtschaftswachstum führe.",
     "titel_de": "OECD warnt vor KI-Risiken für Weltwirtschaft",
     "kurz_de": "Künstlichen Intelligenz berge erhebliche Risiken und könne \"realen Schaden\" anrichten, warnt die Industrieländer-Organisation OECD - auch wenn sie gleichzeitig zu Wirtschaftswachstum führe."
-   },
-   {
-    "titel": "Remains of another 21 infants found at former mother-and-baby home",
-    "link": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-04T13:37:02+00:00",
-    "text": "A total of 130 children's bodies have now been found since the operation started in July 2025.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "A total of 130 children's bodies have now been found since the operation started in July 2025."
    },
    {
     "titel": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
@@ -1111,201 +1308,11 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "Smith, who launched his long career from a tiny shop in Nottingham, has long supported new talent."
-   },
-   {
-    "titel": "Oil Markets Torn Between Tanker Attacks and Record U.S. Production",
-    "link": "https://oilprice.com/Energy/Energy-General/Oil-Markets-Torn-Between-Tanker-Attacks-and-Record-US-Production.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-04T12:30:00+00:00",
-    "text": "January WTI crude oil futures are higher for the week, but the market has given back much of its early gain. Reports of tanker attacks near the Strait of Hormuz brought buyers back, while rising U.S. inventories and record production gave…",
-    "tags": [
-     "Krieg/Konflikt",
-     "Rohstoffe"
-    ],
-    "wichtig": 3,
-    "kurz": "January WTI crude oil futures are higher for the week, but the market has given back much of its early gain."
-   },
-   {
-    "titel": "Saudi Arabia’s Oil Infrastructure Faces a Growing Houthi Threat",
-    "link": "https://oilprice.com/Energy/Energy-General/Saudi-Arabias-Oil-Infrastructure-Faces-a-Growing-Houthi-Threat.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-04T12:30:00+00:00",
-    "text": "Politics, Geopolitics & Conflict Saudi Arabia is shooting down most of what the Houthis fire and still cannot protect its oil infrastructure. Two Houthi strikes got through at Ras Tanura, the kingdom's largest refinery, one hitting the ref…",
-    "tags": [
-     "Krieg/Konflikt",
-     "Rohstoffe"
-    ],
-    "wichtig": 2,
-    "kurz": "Politics, Geopolitics & Conflict Saudi Arabia is shooting down most of what the Houthis fire and still cannot protect its oil infrastructure."
-   },
-   {
-    "titel": "Winter Threatens to Sever Iran’s Caspian Lifeline",
-    "link": "https://oilprice.com/Energy/Energy-General/Winter-Threatens-to-Sever-Irans-Caspian-Lifeline.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-04T12:30:00+00:00",
-    "text": "The Caspian is now the only sea route left for Iran-Russia trade, and winter is about to cut that in half when ice closes in on Astrakhan and Olya, Russia's two Volga ports, from December to the end of April. Caspian shipping usually plung…",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 1,
-    "kurz": "The Caspian is now the only sea route left for Iran-Russia trade, and winter is about to cut that in half when ice closes in on Astrakhan and Olya, Russia's two Volga ports, from December to the end…"
-   },
-   {
-    "titel": "Macquarie Sees 3 Million Bpd Global Oil Surplus in 2027",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Macquarie-Sees-3-Million-Bpd-Global-Oil-Surplus-in-2027.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-04T12:30:00+00:00",
-    "text": "Global oil supply could outstrip demand by some 3 million barrels per day (bpd) next year, Macquarie Group said, joining other banks and analysts in forecasting a considerable glut in 2027. The higher supply will push oil prices lower, acc…",
-    "tags": [
-     "Rohstoffe"
-    ],
-    "wichtig": 1,
-    "kurz": "Global oil supply could outstrip demand by some 3 million barrels per day (bpd) next year, Macquarie Group said, joining other banks and analysts in forecasting a considerable glut in 2027."
-   },
-   {
-    "titel": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
-    "link": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
-    "quelle": "Decrypt",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-04T12:27:35+00:00",
-    "text": "The Tokyo-listed Bitcoin treasury firm says it may sell part of its stack to fund share buybacks, as Bitcoin slumps to two-year lows.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The Tokyo-listed Bitcoin treasury firm says it may sell part of its stack to fund share buybacks, as Bitcoin slumps to two-year lows."
-   },
-   {
-    "titel": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
-    "link": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
-    "quelle": "CoinDesk",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-04T12:17:26+00:00",
-    "text": "Your day-ahead look for Dec. 4, 2026",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Your day-ahead look for Dec. 4, 2026"
-   },
-   {
-    "titel": "OECD upgrades UK growth outlook but says inflation risks remain",
-    "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "en",
-    "zeit": "2026-12-04T12:17:21+00:00",
-    "text": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
-    "tags": [
-     "Zinsen/Wirtschaft"
-    ],
-    "wichtig": 1,
-    "kurz": "The research organisation says higher energy costs and weather volatility could undermine growth next year."
-   },
-   {
-    "titel": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
-    "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
-    "quelle": "CoinDesk",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-04T11:55:07+00:00",
-    "text": "Bitcoin (BTC) has dropped 4.3% since midnight UTC to around $50,400, heading for a ninth straight weekly loss as an AI stock selloff adds to the pressure.",
-    "tags": [
-     "KI/Chips"
-    ],
-    "wichtig": 1,
-    "kurz": "Bitcoin (BTC) has dropped 4.3% since midnight UTC to around $50,400, heading for a ninth straight weekly loss as an AI stock selloff adds to the pressure."
-   },
-   {
-    "titel": "Bitcoin-Miner im Visier: Trump feiert “Millionen hochwertiger Jobs”",
-    "link": "https://www.btc-echo.de/news/bitcoin-miner-im-visier-trump-feiert-millionen-hochwertiger-jobs-242022/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-04T11:54:00+00:00",
-    "text": "Trump hat die Genehmigungsreform BAAJA unterzeichnet. Darum sollen Bitcoin-Miner und Rechenzentren künftig selbst für den Netzausbau zahlen. Source: BTC-ECHO BTC-ECHO",
-    "tags": [
-     "Prominente"
-    ],
-    "wichtig": 2,
-    "kurz": "Trump hat die Genehmigungsreform BAAJA unterzeichnet.",
-    "titel_de": "Bitcoin-Miner im Visier: Trump feiert “Millionen hochwertiger Jobs”",
-    "kurz_de": "Trump hat die Genehmigungsreform BAAJA unterzeichnet."
-   },
-   {
-    "titel": "Nord-Süd-\"Stromautobahn\" Ultranet geht in Betrieb",
-    "link": "https://www.tagesschau.de/wirtschaft/energie/stromautobahn-ultranet-nord-sued-100.html",
-    "quelle": "tagesschau Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "de",
-    "zeit": "2026-12-04T11:34:42+00:00",
-    "text": "Der Ausbau der Stromnetze kommt voran: Die 340 Kilometer lange Ultranet-Leitung ist symbolisch in Betrieb genommen worden. Sie soll Strom von NRW nach Baden-Württemberg transportieren - und später Windenergie von der Küste.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Der Ausbau der Stromnetze kommt voran: Die 340 Kilometer lange Ultranet-Leitung ist symbolisch in Betrieb genommen worden.",
-    "titel_de": "Nord-Süd-\"Stromautobahn\" Ultranet geht in Betrieb",
-    "kurz_de": "Der Ausbau der Stromnetze kommt voran: Die 340 Kilometer lange Ultranet-Leitung ist symbolisch in Betrieb genommen worden."
-   },
-   {
-    "titel": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
-    "link": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
-    "quelle": "CoinDesk",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-04T11:20:46+00:00",
-    "text": "The move does not signal an immediate sale, but it underscores the growing urgency around bitcoin’s exposure to future cryptographic threats.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The move does not signal an immediate sale, but it underscores the growing urgency around bitcoin’s exposure to future cryptographic threats."
-   },
-   {
-    "titel": "Kurswechsel bei Metaplanet: Bitcoin-Verkäufe statt 100.000 BTC?",
-    "link": "https://www.btc-echo.de/news/kurswechsel-bei-metaplanet-bitcoin-verkaeufe-statt-100-000-btc-242027/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-04T11:19:11+00:00",
-    "text": "Metaplanet darf rund 15 Prozent seiner Bitcoin verkaufen und zeigt keine Wallet-Adressen mehr. Warum die Treasury-Firma ihr 100.000 BTC Ziel jetzt kippt. Source: BTC-ECHO BTC-ECHO",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Metaplanet darf rund 15 Prozent seiner Bitcoin verkaufen und zeigt keine Wallet-Adressen mehr.",
-    "titel_de": "Kurswechsel bei Metaplanet: Bitcoin-Verkäufe statt 100.000 BTC?",
-    "kurz_de": "Metaplanet darf rund 15 Prozent seiner Bitcoin verkaufen und zeigt keine Wallet-Adressen mehr."
-   },
-   {
-    "titel": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
-    "link": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
-    "quelle": "CoinDesk",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-04T11:01:10+00:00",
-    "text": "Bitcoin fell to $51,000 on Thursday, its lowest level in over two years, taking shares of publicly traded crypto companies with it.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Bitcoin fell to $51,000 on Thursday, its lowest level in over two years, taking shares of publicly traded crypto companies with it."
-   },
-   {
-    "titel": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
-    "link": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
-    "quelle": "CoinDesk",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-04T11:00:12+00:00",
-    "text": "The U.S. unexpectedly lost 6,000 jobs in November, with sizable downward revisions to previously reported gains in October and September.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The U.S. unexpectedly lost 6,000 jobs in November, with sizable downward revisions to previously reported gains in October and September."
    }
   ]
  },
  "etfs": {
-  "stand": "2026-12-04T23:47:54+00:00",
+  "stand": "2026-12-05T06:12:23+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
