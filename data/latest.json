@@ -1,48 +1,242 @@
 {
- "erzeugt": "2026-12-06T03:26:23+00:00",
+ "erzeugt": "2026-12-06T12:25:06+00:00",
  "kurse": {
-  "stand": "2026-12-06T03:26:23+00:00",
+  "stand": "2026-12-06T12:25:07+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 40961,
-    "aend24": 0.05183,
-    "aend7": -26.1892,
-    "aend1y": -51.0762,
-    "marktkap": 824246990384,
-    "volumen": 70944396062
+    "preis": 41868,
+    "aend24": 7.05943,
+    "aend7": -23.0215,
+    "aend1y": -49.7254,
+    "marktkap": 842390374778,
+    "volumen": 55194139880
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1287.82,
-    "aend24": 0.23975,
-    "aend7": -16.5671,
-    "aend1y": -54.7521,
-    "marktkap": 157511930647,
-    "volumen": 31898691016
+    "preis": 1303.35,
+    "aend24": 5.30645,
+    "aend7": -12.9307,
+    "aend1y": -53.6345,
+    "marktkap": 159372303797,
+    "volumen": 25210682861
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 54.75,
-    "aend24": 4.16996,
-    "aend7": -16.0644,
-    "aend1y": -55.7127,
-    "marktkap": 32471470504,
-    "volumen": 6892632629
+    "preis": 55.69,
+    "aend24": 8.60073,
+    "aend7": -13.5093,
+    "aend1y": -54.8016,
+    "marktkap": 33027364057,
+    "volumen": 5337420538
    }
   ]
  },
  "news": {
-  "stand": "2026-12-06T03:26:27+00:00",
+  "stand": "2026-12-06T12:25:11+00:00",
   "quelle": "CoinDesk, Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
+   {
+    "titel": "Hamas military chief killed in overnight Gaza strike",
+    "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-06T12:17:02+00:00",
+    "text": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\"."
+   },
+   {
+    "titel": "Chicago Med star Marlyne Barrett dies aged 48",
+    "link": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-06T12:09:52+00:00",
+    "text": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine."
+   },
+   {
+    "titel": "Business secretary warns against laws to slow AI development",
+    "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "en",
+    "zeit": "2026-12-06T11:56:35+00:00",
+    "text": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+    "tags": [
+     "KI/Chips"
+    ],
+    "wichtig": 1,
+    "kurz": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models."
+   },
+   {
+    "titel": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+    "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+    "quelle": "Decrypt",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-06T11:37:58+00:00",
+    "text": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
+    "tags": [
+     "KI/Chips"
+    ],
+    "wichtig": 1,
+    "kurz": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days."
+   },
+   {
+    "titel": "OpenAI und Anthopic geben Entwarnung – vorerst",
+    "link": "https://www.btc-echo.de/news/openai-und-anthopic-geben-entwarnung-vorerst-242124/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-06T11:22:01+00:00",
+    "text": "Schwebt das Internet in Gefahr? Die Welt spekuliert über geheime KI-Durchbrüche bei OpenAI und Anthropic. Nun äußerten sich die Unternehmen dazu. Source: BTC-ECHO BTC-ECHO",
+    "tags": [
+     "KI/Chips"
+    ],
+    "wichtig": 1,
+    "kurz": "Schwebt das Internet in Gefahr? Die Welt spekuliert über geheime KI-Durchbrüche bei OpenAI und Anthropic.",
+    "titel_de": "OpenAI und Anthopic geben Entwarnung – vorerst",
+    "kurz_de": "Schwebt das Internet in Gefahr? Die Welt spekuliert über geheime KI-Durchbrüche bei OpenAI und Anthropic."
+   },
+   {
+    "titel": "Two British men freed after 18 years in Dubai prison",
+    "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "en",
+    "zeit": "2026-12-06T11:04:08+00:00",
+    "text": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention."
+   },
+   {
+    "titel": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+    "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-06T10:51:18+00:00",
+    "text": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration."
+   },
+   {
+    "titel": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+    "link": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-06T10:40:00+00:00",
+    "text": "Regulations went into effect last December to address concerns about children’s health.",
+    "tags": [
+     "Regulierung"
+    ],
+    "wichtig": 1,
+    "kurz": "Regulations went into effect last December to address concerns about children’s health."
+   },
+   {
+    "titel": "Krypto-Betrug und Börsenpleiten: So schützen sich Anleger vor Überraschungen",
+    "link": "https://www.btc-echo.de/news/diese-krypto-fehler-kosten-anleger-viel-geld-242042/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-06T10:00:00+00:00",
+    "text": "Im Krypto-Markt locken hohe Gewinne, aber auch harte Rückschläge. Viele typische Fehler lassen sich mit etwas Vorbereitung vermeiden. Source: BTC-ECHO BTC-ECHO",
+    "tags": [
+     "Hack/Betrug"
+    ],
+    "wichtig": 2,
+    "kurz": "Im Krypto-Markt locken hohe Gewinne, aber auch harte Rückschläge.",
+    "titel_de": "Krypto-Betrug und Börsenpleiten: So schützen sich Anleger vor Überraschungen",
+    "kurz_de": "Im Krypto-Markt locken hohe Gewinne, aber auch harte Rückschläge."
+   },
+   {
+    "titel": "Historischer Krypto-Crash: Diese Zahlen zeigen das ganze Ausmaß",
+    "link": "https://www.btc-echo.de/news/historischer-krypto-crash-diese-zahlen-zeigen-das-ganze-ausmass-242122/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-06T09:14:37+00:00",
+    "text": "Der Flächenbrand am Krypto-Markt scheint allmählich gelöscht. Bitcoin und Co. beruhigen sich – doch Anleger sitzen vor einem Scherbenhaufen. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 1,
+    "kurz": "Der Flächenbrand am Krypto-Markt scheint allmählich gelöscht.",
+    "titel_de": "Historischer Krypto-Crash: Diese Zahlen zeigen das ganze Ausmaß",
+    "kurz_de": "Der Flächenbrand am Krypto-Markt scheint allmählich gelöscht."
+   },
+   {
+    "titel": "'Cutting contact with my family was devastating, but I found peace'",
+    "link": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-06T08:58:29+00:00",
+    "text": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic."
+   },
+   {
+    "titel": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+    "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-06T07:40:00+00:00",
+    "text": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography.",
+    "tags": [
+     "KI/Chips"
+    ],
+    "wichtig": 1,
+    "kurz": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography."
+   },
+   {
+    "titel": "Warum Erbschaften frühzeitig geregelt werden sollten",
+    "link": "https://www.tagesschau.de/wirtschaft/verbraucher/erbschaft-testament-freibetraege-steuern-100.html",
+    "quelle": "tagesschau Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "de",
+    "zeit": "2026-12-06T07:17:02+00:00",
+    "text": "Nur ein Drittel der Deutschen hat für den eigenen Tod vorgesorgt und ein Testament gemacht. Dabei lohnt es sich immer, Erbschaften schon im Vorfeld zu regeln - auch dann, wenn nur wenig Geld vererbt wird. Von L.-M. Hiltscher.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Nur ein Drittel der Deutschen hat für den eigenen Tod vorgesorgt und ein Testament gemacht.",
+    "titel_de": "Warum Erbschaften frühzeitig geregelt werden sollten",
+    "kurz_de": "Nur ein Drittel der Deutschen hat für den eigenen Tod vorgesorgt und ein Testament gemacht."
+   },
+   {
+    "titel": "World Liberty Financial: Demokraten wollen Banklizenz verhindern",
+    "link": "https://www.btc-echo.de/news/world-liberty-financial-demokraten-wollen-banklizenz-verhindern-242120/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-06T03:30:00+00:00",
+    "text": "Nach einem massiven Kurssturz fordern Demokraten Untersuchungen gegen Trumps Krypto-Projekt World Liberty Financial. Die könnten das Aus für die Banklizenz bedeuten. Source: BTC-ECHO BTC-ECHO",
+    "tags": [
+     "Prominente"
+    ],
+    "wichtig": 2,
+    "kurz": "Nach einem massiven Kurssturz fordern Demokraten Untersuchungen gegen Trumps Krypto-Projekt World Liberty Financial.",
+    "titel_de": "World Liberty Financial: Demokraten wollen Banklizenz verhindern",
+    "kurz_de": "Nach einem massiven Kurssturz fordern Demokraten Untersuchungen gegen Trumps Krypto-Projekt World Liberty Financial."
+   },
    {
     "titel": "Three foreigners among eight killed in militant attack on Pakistan mine",
     "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
@@ -58,6 +252,22 @@
     "kurz": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
     "titel_de": "Fünf Tote und ausländische Geiseln bei Angriff von militanten Gruppen auf eine Mine in Pakistan",
     "kurz_de": "Unter den Geiseln im Bergbauprojekt Reko Diq in Belutschistan sollen sich Berichten zufolge Australier und Südafrikaner befinden."
+   },
+   {
+    "titel": "Surfer dies in shark attack in eastern Australia",
+    "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-06T03:04:45+00:00",
+    "text": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 2,
+    "kurz": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+    "titel_de": "Surfer stirbt bei Haiangriff in Ostaustralien",
+    "kurz_de": "Die Polizei gab an, dass bei einer Such- und Rettungsaktion am Handkerchief Beach in New South Wales die Überreste eines Mannes in seinen Zwanzigern gefunden wurden."
    },
    {
     "titel": "Wie China den Bau von Rechenzentren vorantreibt",
@@ -88,6 +298,46 @@
     "kurz": "Der Bitcoin-Kurs fällt unter 43.000 US-Dollar, KI- und Quanten-Ängste erschüttern den Markt in seinen Grundfesten und die Haltefrist könnte rückwirkend abgeschafft werden – die Krypto-News der Woche.",
     "titel_de": "Krypto-News: Historischer Bitcoin-Crash – war es das?",
     "kurz_de": "Der Bitcoin-Kurs fällt unter 43.000 US-Dollar, KI- und Quanten-Ängste erschüttern den Markt in seinen Grundfesten und die Haltefrist könnte rückwirkend abgeschafft werden – die Krypto-News der Woche."
+   },
+   {
+    "titel": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+    "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-06T02:39:16+00:00",
+    "text": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas."
+   },
+   {
+    "titel": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+    "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-06T01:04:36+00:00",
+    "text": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+    "tags": [
+     "Prominente"
+    ],
+    "wichtig": 0,
+    "kurz": "Big Tech allied itself with Trump's Republicans."
+   },
+   {
+    "titel": "Do you need a back-up bank account? Why millions of people already have one",
+    "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "en",
+    "zeit": "2026-12-06T00:57:49+00:00",
+    "text": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account."
    },
    {
     "titel": "Russia Nears a Second Gas Route to China as Europe Closes Its Market",
@@ -220,7 +470,7 @@
     "kurz_de": "Donald Trump sagt, der Pilot „sei in bester Verfassung“ und „niemand wisse genau, was mit dem Flugzeug passiert sei“."
    },
    {
-    "titel": "Hezbollah says it is launching political movement to defend its existence",
+    "titel": "Hezbollah says it is launching political campaign to defend its existence",
     "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
     "bereich": "Welt",
@@ -528,6 +778,20 @@
     "kurz_de": "Trump Media hat einen Margin Call für einen mit Bitcoin besicherten Kredit erhalten."
    },
    {
+    "titel": "Keep AI under human control or risk extinction, Anthropic investor warns",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "en",
+    "zeit": "2026-12-05T10:59:40+00:00",
+    "text": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+    "tags": [
+     "KI/Chips"
+    ],
+    "wichtig": 1,
+    "kurz": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
+   },
+   {
     "titel": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
     "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "quelle": "Cointelegraph",
@@ -650,18 +914,6 @@
     "kurz": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media."
    },
    {
-    "titel": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
-    "link": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-05T06:02:51+00:00",
-    "text": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance."
-   },
-   {
     "titel": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
     "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
@@ -678,8 +930,8 @@
    {
     "titel": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
     "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
     "sprache": "en",
     "zeit": "2026-12-05T03:44:06+00:00",
     "text": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
@@ -722,23 +974,6 @@
     "kurz_de": "Die KI-Warnung der NSA sorgte für ein Inferno am Krypto-Markt."
    },
    {
-    "titel": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "en",
-    "zeit": "2026-12-05T02:34:15+00:00",
-    "text": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-    "tags": [
-     "Prominente",
-     "KI/Chips"
-    ],
-    "wichtig": 2,
-    "kurz": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-    "titel_de": "Trump verteidigt Jensen Huang einen Tag nach der Befragung des Nvidia-CEOs im Kongress",
-    "kurz_de": "Der US-Präsident bezeichnete Chips als „die mächtigste Waffe der Welt“ und sagte, Huang müsse geschützt werden."
-   },
-   {
     "titel": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
     "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
     "quelle": "CoinDesk",
@@ -768,18 +1003,6 @@
     "kurz_de": "Der Nvidia-Chef wurde von den Abgeordneten in öffentlichen und nichtöffentlichen Anhörungen viele Stunden lang befragt."
    },
    {
-    "titel": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
-    "link": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-05T01:42:21+00:00",
-    "text": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC."
-   },
-   {
     "titel": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
     "link": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
     "quelle": "CoinDesk",
@@ -794,8 +1017,8 @@
    {
     "titel": "Warren Buffett made billions - here's what you can learn from his approach to money",
     "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
     "sprache": "en",
     "zeit": "2026-12-05T01:32:28+00:00",
     "text": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
@@ -1055,21 +1278,6 @@
     "kurz": "ARK Invest increased its exposure to Coinbase, Circle, and Bitcoin as fears over advances in cryptography sent crypto markets tumbling and developers accelerated plans for a quantum-resistant upgrade."
    },
    {
-    "titel": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
-    "link": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-04T20:03:12+00:00",
-    "text": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
-    "tags": [
-     "Prominente",
-     "KI/Chips"
-    ],
-    "wichtig": 2,
-    "kurz": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy."
-   },
-   {
     "titel": "Token Terminal to acquire Artemis’ crypto data business",
     "link": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "quelle": "Cointelegraph",
@@ -1106,228 +1314,11 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong."
-   },
-   {
-    "titel": "Wirtschaft vor acht vom 04.12.2026",
-    "link": "https://www.tagesschau.de/video/video-1695394.html",
-    "quelle": "tagesschau Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "de",
-    "zeit": "2026-12-04T19:00:43+00:00",
-    "text": "Wirtschaft vor acht vom 04.12.2026",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Wirtschaft vor acht vom 04.12.2026",
-    "titel_de": "Wirtschaft vor acht vom 04.12.2026",
-    "kurz_de": "Wirtschaft vor acht vom 04.12.2026"
-   },
-   {
-    "titel": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
-    "link": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
-    "quelle": "Decrypt",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-04T18:44:59+00:00",
-    "text": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter.",
-    "tags": [],
-    "wichtig": 1,
-    "kurz": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter."
-   },
-   {
-    "titel": "U.S. Oil, Gas Rig Count Still Stuck in the Mud",
-    "link": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Gas-Rig-Count-Still-Stuck-in-the-Mud.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-04T18:32:00+00:00",
-    "text": "The total number of active drilling rigs for oil and gas in the United States stayed the same for the second week in a row, according to new data that Baker Hughes published Friday. The total rig count in the US remains at 607, up 58 from…",
-    "tags": [
-     "Rohstoffe"
-    ],
-    "wichtig": 1,
-    "kurz": "The total number of active drilling rigs for oil and gas in the United States stayed the same for the second week in a row, according to new data that Baker Hughes published Friday."
-   },
-   {
-    "titel": "Bitcoin ETFs verlieren 715 Millionen US-Dollar an einem einzigen Tag",
-    "link": "https://www.btc-echo.de/news/bitcoin-etfs-verlieren-715-millionen-us-dollar-an-einem-einzigen-tag-242087/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-04T18:30:00+00:00",
-    "text": "Der November war bereits der schwächste Monat in der Geschichte der US Bitcoin ETFs. Im Dezember geht es weiter, allerdings trifft es längst nicht alle Produkte gleichermaßen. Source: BTC-ECHO BTC-ECHO",
-    "tags": [
-     "ETF",
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 3,
-    "kurz": "Der November war bereits der schwächste Monat in der Geschichte der US Bitcoin ETFs.",
-    "titel_de": "Bitcoin ETFs verlieren 715 Millionen US-Dollar an einem einzigen Tag",
-    "kurz_de": "Der November war bereits der schwächste Monat in der Geschichte der US Bitcoin ETFs."
-   },
-   {
-    "titel": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
-    "link": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
-    "quelle": "Decrypt",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-04T18:15:47+00:00",
-    "text": "Tesla CEO Elon Musk defended Bitcoin’s long-term prospects after warnings about AI’s ability to compromise cryptography sent the cryptocurrency market tumbling to its lowest levels in more than two years.",
-    "tags": [
-     "Prominente",
-     "KI/Chips"
-    ],
-    "wichtig": 3,
-    "kurz": "Tesla CEO Elon Musk defended Bitcoin’s long-term prospects after warnings about AI’s ability to compromise cryptography sent the cryptocurrency market tumbling to its lowest levels in more than two y…"
-   },
-   {
-    "titel": "“Noch heute die Wallet wechseln”: Ledger-Manager warnt Krypto-Anleger",
-    "link": "https://www.btc-echo.de/news/noch-heute-die-wallet-wechseln-ledger-manager-warnt-krypto-anleger-241980/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-04T18:00:00+00:00",
-    "text": "Künstliche Intelligenz macht jeden zum Ziel, sagt Ian Rogers von Ledger. Im Interview erklärt er, wie sich Krypto-Anleger jetzt schützen. Source: BTC-ECHO BTC-ECHO",
-    "tags": [
-     "KI/Chips"
-    ],
-    "wichtig": 1,
-    "kurz": "Künstliche Intelligenz macht jeden zum Ziel, sagt Ian Rogers von Ledger.",
-    "titel_de": "“Noch heute die Wallet wechseln”: Ledger-Manager warnt Krypto-Anleger",
-    "kurz_de": "Künstliche Intelligenz macht jeden zum Ziel, sagt Ian Rogers von Ledger."
-   },
-   {
-    "titel": "CFTC sets out public-interest test for prediction markets",
-    "link": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-04T17:48:49+00:00",
-    "text": "The rule comes as the US Senate advances nominees who would restore bipartisan representation at both the SEC and CFTC.",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 1,
-    "kurz": "The rule comes as the US Senate advances nominees who would restore bipartisan representation at both the SEC and CFTC."
-   },
-   {
-    "titel": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
-    "link": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
-    "quelle": "Decrypt",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-04T17:36:03+00:00",
-    "text": "The billionaire investor says crypto never delivered the apps he expected, but he's keeping a smaller stake in case he's wrong.",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 2,
-    "kurz": "The billionaire investor says crypto never delivered the apps he expected, but he's keeping a smaller stake in case he's wrong."
-   },
-   {
-    "titel": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
-    "link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-04T17:18:57+00:00",
-    "text": "The US economy lost 6,000 jobs in November, but traders still expect the Federal Reserve to raise interest rates next week as inflation remains high.",
-    "tags": [
-     "Zinsen/Wirtschaft"
-    ],
-    "wichtig": 2,
-    "kurz": "The US economy lost 6,000 jobs in November, but traders still expect the Federal Reserve to raise interest rates next week as inflation remains high."
-   },
-   {
-    "titel": "Marktbericht: Anleger wagen sich wieder vor",
-    "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-anthropic-cybersicherheit-100.html",
-    "quelle": "tagesschau Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "de",
-    "zeit": "2026-12-04T17:18:11+00:00",
-    "text": "Der DAX hat zum Wochenschluss der KI-Unsicherheit an der Wall Street getrotzt. Der Leitindex beendete eine erfolgreiche Börsenwoche und nähert sich wieder der Marke von 26.000 Punkten an.",
-    "tags": [
-     "Zinsen/Wirtschaft"
-    ],
-    "wichtig": 1,
-    "kurz": "Der DAX hat zum Wochenschluss der KI-Unsicherheit an der Wall Street getrotzt.",
-    "titel_de": "Marktbericht: Anleger wagen sich wieder vor",
-    "kurz_de": "Der DAX hat zum Wochenschluss der KI-Unsicherheit an der Wall Street getrotzt."
-   },
-   {
-    "titel": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
-    "link": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
-    "quelle": "CoinDesk",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-04T17:11:04+00:00",
-    "text": "The derivatives watchdog has been on a tear with event contracts regulations, this time a final rule outlining when a war, terrorism or gaming bet may be banned.",
-    "tags": [
-     "Regulierung",
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 3,
-    "kurz": "The derivatives watchdog has been on a tear with event contracts regulations, this time a final rule outlining when a war, terrorism or gaming bet may be banned."
-   },
-   {
-    "titel": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
-    "link": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-04T17:02:57+00:00",
-    "text": "Bitcoin avoided further downside at Friday’s Wall Street open as stocks fell on fresh concerns over Nvidia and OpenAI.",
-    "tags": [
-     "KI/Chips"
-    ],
-    "wichtig": 1,
-    "kurz": "Bitcoin avoided further downside at Friday’s Wall Street open as stocks fell on fresh concerns over Nvidia and OpenAI."
-   },
-   {
-    "titel": "Britain’s Biggest Undeveloped Oilfield Faces Fresh Delays",
-    "link": "https://oilprice.com/Energy/Energy-General/Britains-Biggest-Undeveloped-Oilfield-Faces-Fresh-Delays.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-04T17:00:00+00:00",
-    "text": "Andy Burnham has been warned that opposing an oil drilling project at Rosebank in the North Sea would constitute “gesture politics” as a decision is set to be pushed back into the new year. Reports on Wednesday suggested that energy secret…",
-    "tags": [
-     "Rohstoffe"
-    ],
-    "wichtig": 1,
-    "kurz": "Andy Burnham has been warned that opposing an oil drilling project at Rosebank in the North Sea would constitute “gesture politics” as a decision is set to be pushed back into the new year."
-   },
-   {
-    "titel": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
-    "link": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
-    "quelle": "Decrypt",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-04T16:57:10+00:00",
-    "text": "Google plans to stop trusting certain digital certificates in March as quantum fears rattle crypto markets. Bitcoin uses a different mathematical curve with the same underlying digital signature algorithm.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Google plans to stop trusting certain digital certificates in March as quantum fears rattle crypto markets."
-   },
-   {
-    "titel": "US-Arbeitsmarkt verliert 6.000 Stellen: Federal Reserve vor Zinserhöhung",
-    "link": "https://www.btc-echo.de/news/us-arbeitsmarkt-verliert-6-000-stellen-federal-reserve-vor-zinserhoehung-242073/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-04T16:46:00+00:00",
-    "text": "Statt eines Stellenplus steht im November ein Minus, und die Vormonate fallen nach der Revision deutlich schwächer aus. Für den Krypto-Markt wäre das meist eine gute Nachricht, diesmal liegt der Fall jedoch anders. Source: BTC-ECHO BTC-ECHO",
-    "tags": [
-     "Zinsen/Wirtschaft"
-    ],
-    "wichtig": 2,
-    "kurz": "Statt eines Stellenplus steht im November ein Minus, und die Vormonate fallen nach der Revision deutlich schwächer aus.",
-    "titel_de": "US-Arbeitsmarkt verliert 6.000 Stellen: Federal Reserve vor Zinserhöhung",
-    "kurz_de": "Statt eines Stellenplus steht im November ein Minus, und die Vormonate fallen nach der Revision deutlich schwächer aus."
    }
   ]
  },
  "etfs": {
-  "stand": "2026-12-06T03:26:40+00:00",
+  "stand": "2026-12-06T12:25:24+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
