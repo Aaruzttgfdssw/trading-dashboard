@@ -1,48 +1,177 @@
 {
- "erzeugt": "2026-12-06T20:48:37+00:00",
+ "erzeugt": "2026-12-07T02:16:12+00:00",
  "kurse": {
-  "stand": "2026-12-06T20:48:38+00:00",
+  "stand": "2026-12-07T02:16:12+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 43154,
-    "aend24": 8.16143,
-    "aend7": -23.0873,
-    "aend1y": -48.0328,
-    "marktkap": 869310141749,
-    "volumen": 43712290829
+    "preis": 43404,
+    "aend24": 7.50017,
+    "aend7": -22.6064,
+    "aend1y": -47.9783,
+    "marktkap": 873285837323,
+    "volumen": 41518381107
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1341.59,
-    "aend24": 10.26547,
-    "aend7": -13.292,
-    "aend1y": -52.3829,
-    "marktkap": 164188917026,
-    "volumen": 15562935471
+    "preis": 1344.97,
+    "aend24": 6.8578,
+    "aend7": -13.052,
+    "aend1y": -52.6075,
+    "marktkap": 164461934840,
+    "volumen": 15007968481
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 57.35,
-    "aend24": 10.27191,
-    "aend7": -14.6693,
-    "aend1y": -53.3903,
-    "marktkap": 34047212114,
-    "volumen": 4291361627
+    "preis": 56.85,
+    "aend24": 4.31291,
+    "aend7": -14.6076,
+    "aend1y": -53.9689,
+    "marktkap": 33755203308,
+    "volumen": 4018387757
    }
   ]
  },
  "news": {
-  "stand": "2026-12-06T20:48:40+00:00",
+  "stand": "2026-12-07T02:16:16+00:00",
   "quelle": "CoinDesk, Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
+   {
+    "titel": "Eisenkot says he's ready to form Israeli government",
+    "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-07T01:32:32+00:00",
+    "text": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government."
+   },
+   {
+    "titel": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+    "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-07T00:57:00+00:00",
+    "text": "Google, OpenAI and Anthropic have reportedly already paused certain cryptography research at the request of the US National Security Agency.",
+    "tags": [
+     "KI/Chips"
+    ],
+    "wichtig": 1,
+    "kurz": "Google, OpenAI and Anthropic have reportedly already paused certain cryptography research at the request of the US National Security Agency."
+   },
+   {
+    "titel": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+    "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-07T00:45:21+00:00",
+    "text": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft."
+   },
+   {
+    "titel": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+    "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "en",
+    "zeit": "2026-12-07T00:28:13+00:00",
+    "text": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+    "tags": [
+     "Krieg/Konflikt",
+     "KI/Chips"
+    ],
+    "wichtig": 2,
+    "kurz": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+    "titel_de": "Indiens Ambitionen im Bereich der Chip-Herstellung nehmen Fahrt auf, aber die eigentliche Herausforderung liegt noch vor uns",
+    "kurz_de": "Trotz der Bemühungen der Regierung wird es nach Ansicht von Experten einige Zeit dauern, bis Taiwan oder Südkorea eingeholt sind."
+   },
+   {
+    "titel": "Will more budget airlines go bankrupt and ticket prices go up?",
+    "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "en",
+    "zeit": "2026-12-07T00:05:38+00:00",
+    "text": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+    "tags": [],
+    "wichtig": 1,
+    "kurz": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict."
+   },
+   {
+    "titel": "Dodging rounds and ditching impulse buys – three ways to save in December",
+    "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "en",
+    "zeit": "2026-12-07T00:05:33+00:00",
+    "text": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check."
+   },
+   {
+    "titel": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+    "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-06T23:49:31+00:00",
+    "text": "Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest security warning.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest security warning."
+   },
+   {
+    "titel": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+    "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-06T23:18:18+00:00",
+    "text": "The crypto industry is in the fight of its life as the race to PQAI begins. Some cryptographers and politicians believe AI may be uncovering attacks already known to the NSA.",
+    "tags": [
+     "Krieg/Konflikt",
+     "KI/Chips"
+    ],
+    "wichtig": 2,
+    "kurz": "The crypto industry is in the fight of its life as the race to PQAI begins.",
+    "titel_de": "Krypto schlägt zurück! Hat die KI eine geheime NSA-Backdoor gefunden? Hodler’s Digest",
+    "kurz_de": "Die Krypto-Branche kämpft um ihr Überleben, während das Rennen um PQAI beginnt."
+   },
+   {
+    "titel": "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG",
+    "link": "https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-06T22:00:00+00:00",
+    "text": "Imports of liquefied natural gas this year are set to decline in the two biggest importing regions as prices have often become prohibitive as a result of the war in the Middle East. The bad news for Europe: it will have to keep buying LNG,…",
+    "tags": [
+     "Krieg/Konflikt",
+     "Rohstoffe"
+    ],
+    "wichtig": 2,
+    "kurz": "Imports of liquefied natural gas this year are set to decline in the two biggest importing regions as prices have often become prohibitive as a result of the war in the Middle East.",
+    "titel_de": "Asien wendet sich der Kohle zu, während Europa gezwungen ist, teures LNG zu kaufen",
+    "kurz_de": "Die Einfuhren von Flüssigerdgas werden in diesem Jahr in den beiden größten Einfuhrregionen voraussichtlich zurückgehen, da die Preise aufgrund des Krieges im Nahen Osten oft unerschwinglich geworden sind."
+   },
    {
     "titel": "Europe Faces Its Toughest Winter Energy Test Since 2022",
     "link": "https://oilprice.com/Energy/Energy-General/Europe-Faces-Its-Toughest-Winter-Energy-Test-Since-2022.html",
@@ -94,6 +223,18 @@
     "kurz": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show."
    },
    {
+    "titel": "The powerful figures and detail behind Man City deception - over 958 pages",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "en",
+    "zeit": "2026-12-06T18:46:09+00:00",
+    "text": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches."
+   },
+   {
     "titel": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
     "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
@@ -126,14 +267,14 @@
     "bereich": "Krypto",
     "sprache": "de",
     "zeit": "2026-12-06T18:00:00+00:00",
-    "text": "Die Angst vor möglichen KI-Angriffen lässt den Bitcoin-Kurs zeitweise unter 51.000 Dollar fallen. Wie real das Krypto-Bedrohungsszenario wirklich ist und was die BTC-ECHO Redaktion jetzt empfiehlt. Source: BTC-ECHO BTC-ECHO",
+    "text": "Die Angst vor möglichen KI-Angriffen lässt den Bitcoin-Kurs zeitweise unter 43.000 US-Dollar fallen. Wie real das Krypto-Bedrohungsszenario wirklich ist und was die BTC-ECHO Redaktion jetzt empfiehlt. Source: BTC-ECHO BTC-ECHO",
     "tags": [
      "Krieg/Konflikt"
     ],
     "wichtig": 1,
-    "kurz": "Die Angst vor möglichen KI-Angriffen lässt den Bitcoin-Kurs zeitweise unter 51.000 Dollar fallen.",
+    "kurz": "Die Angst vor möglichen KI-Angriffen lässt den Bitcoin-Kurs zeitweise unter 43.000 US-Dollar fallen.",
     "titel_de": "Wird Bitcoin die KI-Gefahr überstehen? Das sagt die BTC-ECHO Redaktion",
-    "kurz_de": "Die Angst vor möglichen KI-Angriffen lässt den Bitcoin-Kurs zeitweise unter 51.000 Dollar fallen."
+    "kurz_de": "Die Angst vor möglichen KI-Angriffen lässt den Bitcoin-Kurs zeitweise unter 43.000 US-Dollar fallen."
    },
    {
     "titel": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
@@ -142,12 +283,12 @@
     "bereich": "Welt",
     "sprache": "en",
     "zeit": "2026-12-06T17:18:09+00:00",
-    "text": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
+    "text": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
     "tags": [
      "Prominente"
     ],
     "wichtig": 1,
-    "kurz": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event."
+    "kurz": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event."
    },
    {
     "titel": "Dozens killed in attacks in Nigerian plateau, local group says",
@@ -403,12 +544,12 @@
     "bereich": "Welt",
     "sprache": "en",
     "zeit": "2026-12-06T13:24:41+00:00",
-    "text": "Police identified the surfer as 22-year-old Phillip Davies, local media report.",
+    "text": "Police identified the surfer as 22-year-old Phillip Davies.",
     "tags": [
      "Krieg/Konflikt"
     ],
     "wichtig": 2,
-    "kurz": "Police identified the surfer as 22-year-old Phillip Davies, local media report.",
+    "kurz": "Police identified the surfer as 22-year-old Phillip Davies.",
     "titel_de": "Surfer stirbt bei Haiangriff in Ostaustralien",
     "kurz_de": "Die Polizei gab an, dass bei einer Such- und Rettungsaktion am Handkerchief Beach in New South Wales die Überreste eines Mannes in seinen Zwanzigern gefunden wurden."
    },
@@ -975,18 +1116,6 @@
     "kurz_de": "Quantenresistente Signaturen sind bei manchen Kryptowährungen bereits Realität."
    },
    {
-    "titel": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
-    "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-05T15:55:50+00:00",
-    "text": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\"."
-   },
-   {
     "titel": "Falscher Alarm: Satoshi Nakamoto hat seine Bitcoin nicht verkauft",
     "link": "https://www.btc-echo.de/news/falscher-alarm-satoshi-nakamoto-hat-seine-bitcoin-nicht-verkauft-242118/",
     "quelle": "BTC-ECHO",
@@ -1191,140 +1320,11 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "The Dubai-based Web3 lottery uses smart contracts and Chainlink's Verifiable Random Function (VRF)."
-   },
-   {
-    "titel": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
-    "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-05T07:46:00+00:00",
-    "text": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
-    "tags": [
-     "Prominente"
-    ],
-    "wichtig": 2,
-    "kurz": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
-    "titel_de": "Trump Media überweist 25 Mio. USD, um einen Margenausgleich für ein durch Bitcoin besichertes Darlehen zu decken: Bericht",
-    "kurz_de": "Das Unternehmen nahm über zwei Darlehen 450 Millionen US-Dollar auf, um seine ausstehenden Wandelanleihen zurückzuzahlen, bevor die Finanzierung einige Tage später einem angeblich erfolgten Margenausgleich unterlag."
-   },
-   {
-    "titel": "Highway tunnel fire in China kills 26, state media reports",
-    "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-05T06:05:38+00:00",
-    "text": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media."
-   },
-   {
-    "titel": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-    "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-05T03:48:08+00:00",
-    "text": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-    "tags": [
-     "Prominente"
-    ],
-    "wichtig": 1,
-    "kurz": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family."
-   },
-   {
-    "titel": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-    "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "en",
-    "zeit": "2026-12-05T03:44:06+00:00",
-    "text": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
-    "tags": [
-     "KI/Chips"
-    ],
-    "wichtig": 1,
-    "kurz": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony."
-   },
-   {
-    "titel": "Neue US-Regel für Prognosemärkte: Wann Wetten verboten werden können",
-    "link": "https://www.btc-echo.de/news/neue-us-regel-fuer-prognosemaerkte-wann-wetten-verboten-werden-koennen-242098/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-05T03:30:00+00:00",
-    "text": "Die US-Derivateaufsicht hat auf 510 Seiten festgelegt, wann ein Event-Kontrakt dem öffentlichen Interesse widerspricht. Der Zeitpunkt der Entscheidung ist dabei mindestens so bemerkenswert wie ihr Inhalt. Source: BTC-ECHO BTC-ECHO",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 2,
-    "kurz": "Die US-Derivateaufsicht hat auf 510 Seiten festgelegt, wann ein Event-Kontrakt dem öffentlichen Interesse widerspricht.",
-    "titel_de": "Neue US-Regel für Prognosemärkte: Wann Wetten verboten werden können",
-    "kurz_de": "Die US-Derivateaufsicht hat auf 510 Seiten festgelegt, wann ein Event-Kontrakt dem öffentlichen Interesse widerspricht."
-   },
-   {
-    "titel": "“Liebe Blockchain-Branche – wir sind im kryptografischen Kriegszustand”",
-    "link": "https://www.btc-echo.de/news/liebe-blockchain-branche-wir-sind-im-kryptografischen-kriegszustand-242018/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-05T03:00:00+00:00",
-    "text": "Die KI-Warnung der NSA sorgte für ein Inferno am Krypto-Markt. In der Bitcoin-Branche wird heiß diskutiert: Wie ernst ist die Lage? Source: BTC-ECHO BTC-ECHO",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 1,
-    "kurz": "Die KI-Warnung der NSA sorgte für ein Inferno am Krypto-Markt.",
-    "titel_de": "“Liebe Blockchain-Branche – wir sind im kryptografischen Kriegszustand”",
-    "kurz_de": "Die KI-Warnung der NSA sorgte für ein Inferno am Krypto-Markt."
-   },
-   {
-    "titel": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
-    "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
-    "quelle": "CoinDesk",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-05T02:11:09+00:00",
-    "text": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices."
-   },
-   {
-    "titel": "The biggest revelations of Jensen Huang's week in Washington",
-    "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "en",
-    "zeit": "2026-12-05T02:08:26+00:00",
-    "text": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-    "tags": [
-     "Regulierung",
-     "KI/Chips"
-    ],
-    "wichtig": 2,
-    "kurz": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-    "titel_de": "Die wichtigsten Enthüllungen aus Jensen Huangs Woche in Washington",
-    "kurz_de": "Der Nvidia-Chef wurde von den Abgeordneten in öffentlichen und nichtöffentlichen Anhörungen viele Stunden lang befragt."
-   },
-   {
-    "titel": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
-    "link": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
-    "quelle": "CoinDesk",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-05T01:33:03+00:00",
-    "text": "The crypto asset manager says its institutional borrowers have all been responsive so far.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The crypto asset manager says its institutional borrowers have all been responsive so far."
    }
   ]
  },
  "etfs": {
-  "stand": "2026-12-06T20:48:50+00:00",
+  "stand": "2026-12-07T02:16:28+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
