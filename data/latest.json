@@ -1,63 +1,417 @@
 {
- "erzeugt": "2026-12-11T21:27:29+00:00",
+ "erzeugt": "2026-12-12T11:24:03+00:00",
  "kurse": {
-  "stand": "2026-12-11T21:27:29+00:00",
+  "stand": "2026-12-12T11:24:04+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 43255,
-    "aend24": -1.4962,
-    "aend7": -4.5169,
-    "aend1y": -48.8086,
-    "marktkap": 870425663624,
-    "volumen": 25353228076
+    "preis": 44263,
+    "aend24": 2.25668,
+    "aend7": 7.5848,
+    "aend1y": -48.4647,
+    "marktkap": 890808249927,
+    "volumen": 22974645808
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1337.15,
-    "aend24": -1.39767,
-    "aend7": -7.0766,
-    "aend1y": -55.0191,
-    "marktkap": 163525002457,
-    "volumen": 7777794758
+    "preis": 1357.28,
+    "aend24": 0.67702,
+    "aend7": 5.2049,
+    "aend1y": -55.0087,
+    "marktkap": 166001406438,
+    "volumen": 6407627946
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 52.42,
-    "aend24": -3.94406,
-    "aend7": -9.5191,
-    "aend1y": -58.1379,
-    "marktkap": 31142951695,
-    "volumen": 2637485555
+    "preis": 53.74,
+    "aend24": 1.71754,
+    "aend7": 2.0682,
+    "aend1y": -57.9965,
+    "marktkap": 31935434949,
+    "volumen": 2951693636
    }
   ]
  },
  "news": {
-  "stand": "2026-12-11T21:27:44+00:00",
+  "stand": "2026-12-12T11:24:18+00:00",
   "quelle": "Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
    {
-    "titel": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-    "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+    "titel": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+    "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
     "bereich": "Welt",
     "sprache": "en",
-    "zeit": "2026-12-11T21:09:39+00:00",
-    "text": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+    "zeit": "2026-12-12T11:14:55+00:00",
+    "text": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
+   },
+   {
+    "titel": "Bitcoin ETFs sammeln 571 Millionen Dollar ein",
+    "link": "https://www.btc-echo.de/news/bitcoin-etfs-sammeln-571-millionen-dollar-ein-242438/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-12T11:03:56+00:00",
+    "text": "BlackRock, Fidelity und Co. erzielen mit ihren Bitcoin ETFs wieder grüne Zahlen. Können die Wall-Street-Riesen eine nachhaltige Krypto-Erholung einleiten? Source: BTC-ECHO BTC-ECHO",
+    "tags": [
+     "ETF"
+    ],
+    "wichtig": 2,
+    "kurz": "BlackRock, Fidelity und Co. erzielen mit ihren Bitcoin ETFs wieder grüne Zahlen.",
+    "titel_de": "Bitcoin ETFs sammeln 571 Millionen Dollar ein",
+    "kurz_de": "BlackRock, Fidelity und Co. erzielen mit ihren Bitcoin ETFs wieder grüne Zahlen."
+   },
+   {
+    "titel": "Viele Zugfahrten zwischen Hamburg und Berlin weiter unpünktlich",
+    "link": "https://www.tagesschau.de/wirtschaft/unternehmen/bahn-puenktlichkeit-hamburg-berlin-100.html",
+    "quelle": "tagesschau Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "de",
+    "zeit": "2026-12-12T11:01:59+00:00",
+    "text": "Trotz Generalsanierung der Bahnstrecke zwischen Hamburg und Berlin kommt es weiter zu vielen Verspätungen. Noch immer ist fast jeder zweite Zug zwischen Hanse- und Hauptstadt unpünktlich. Allerdings ist das schon eine Verbesserung.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Trotz Generalsanierung der Bahnstrecke zwischen Hamburg und Berlin kommt es weiter zu vielen Verspätungen.",
+    "titel_de": "Viele Zugfahrten zwischen Hamburg und Berlin weiter unpünktlich",
+    "kurz_de": "Trotz Generalsanierung der Bahnstrecke zwischen Hamburg und Berlin kommt es weiter zu vielen Verspätungen."
+   },
+   {
+    "titel": "Bitcoin ohne zentrale Uhr: Diese Idee von Satoshi Nakamoto hält das Netzwerk zusammen",
+    "link": "https://www.btc-echo.de/news/bitcoin-zeitrechung-so-funktioniert-die-blockchain-242430/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-12T10:00:00+00:00",
+    "text": "Wer hat das Geld zuerst bekommen? Ohne zentrale Uhr und ohne Instanz, die Transaktionen sortiert, muss Bitcoin diese Frage trotzdem jedes Mal eindeutig beantworten. Möglich macht das eine Idee von Satoshi Nakamoto. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Wer hat das Geld zuerst bekommen? Ohne zentrale Uhr und ohne Instanz, die Transaktionen sortiert, muss Bitcoin diese Frage trotzdem jedes Mal eindeutig beantworten.",
+    "titel_de": "Bitcoin ohne zentrale Uhr: Diese Idee von Satoshi Nakamoto hält das Netzwerk zusammen",
+    "kurz_de": "Wer hat das Geld zuerst bekommen? Ohne zentrale Uhr und ohne Instanz, die Transaktionen sortiert, muss Bitcoin diese Frage trotzdem jedes Mal eindeutig beantworten."
+   },
+   {
+    "titel": "Drei Ethereum Wale erwachen – und verschieben 133 Millionen in ETH",
+    "link": "https://www.btc-echo.de/news/drei-ethereum-wale-erwachen-neuer-verkaufsdruck-242435/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-12T09:19:34+00:00",
+    "text": "Länger als ein Jahrzehnt waren drei Ethereum-Adressen inaktiv. Nun verschieben sie mitten im Krypto-Winter 90.293 ETH im Wert von 133 Millionen US-Dollar. Das nächste Warnsignal? Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Länger als ein Jahrzehnt waren drei Ethereum-Adressen inaktiv.",
+    "titel_de": "Drei Ethereum Wale erwachen – und verschieben 133 Millionen in ETH",
+    "kurz_de": "Länger als ein Jahrzehnt waren drei Ethereum-Adressen inaktiv."
+   },
+   {
+    "titel": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+    "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-12T09:13:00+00:00",
+    "text": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored."
+   },
+   {
+    "titel": "Bitcoin-Prognose bis Ende 2027: TD Cowen senkt das BTC-Kursziel",
+    "link": "https://www.btc-echo.de/news/bitcoin-prognose-ende-2027-td-cowen-senkt-das-btc-kursziel-242432/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-12T08:18:40+00:00",
+    "text": "Eigentlich hatte die US-Investmentbank TD Cowen einen Bitcoin-Kurs von 159.000 US-Dollar bis Ende 2027 erwartet. Doch nun senkt sie ihre Krypto-Prognosen deutlich. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Eigentlich hatte die US-Investmentbank TD Cowen einen Bitcoin-Kurs von 159.000 US-Dollar bis Ende 2027 erwartet.",
+    "titel_de": "Bitcoin-Prognose bis Ende 2027: TD Cowen senkt das BTC-Kursziel",
+    "kurz_de": "Eigentlich hatte die US-Investmentbank TD Cowen einen Bitcoin-Kurs von 159.000 US-Dollar bis Ende 2027 erwartet."
+   },
+   {
+    "titel": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-12T07:42:08+00:00",
+    "text": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+    "tags": [],
+    "wichtig": 1,
+    "kurz": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety."
+   },
+   {
+    "titel": "Retouren werden zu \"Mystery Boxes\"",
+    "link": "https://www.tagesschau.de/wirtschaft/verbraucher/retouren-mystery-boxes-100.html",
+    "quelle": "tagesschau Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "de",
+    "zeit": "2026-12-12T07:06:26+00:00",
+    "text": "Ein Smartphone, Parfum - oder Ramsch? Retouren-Automaten mit sogenannten Mystery Boxes versprechen Überraschungen zum kleinen Preis. Das Geschäft mit den geheimnisvollen Paketen boomt. Von Anke Heinhaus.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Ein Smartphone, Parfum - oder Ramsch? Retouren-Automaten mit sogenannten Mystery Boxes versprechen Überraschungen zum kleinen Preis.",
+    "titel_de": "Retouren werden zu \"Mystery Boxes\"",
+    "kurz_de": "Ein Smartphone, Parfum - oder Ramsch? Retouren-Automaten mit sogenannten Mystery Boxes versprechen Überraschungen zum kleinen Preis."
+   },
+   {
+    "titel": "Was der digitale Euro bringen soll",
+    "link": "https://www.tagesschau.de/wirtschaft/finanzen/digitaler-euro-ezb-bezahlen-100.html",
+    "quelle": "tagesschau Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "de",
+    "zeit": "2026-12-12T06:48:12+00:00",
+    "text": "Die EU hat beschlossen, den digitalen Euro im Jahr 2029 einzuführen. Für die Umsetzung ist die EZB zuständig, die schon in den Startlöchern sitzt. Doch am Erfolg des Projektes gibt es auch Zweifel. Von Klaus-Rainer Jackisch.",
+    "tags": [
+     "Zinsen/Wirtschaft"
+    ],
+    "wichtig": 1,
+    "kurz": "Die EU hat beschlossen, den digitalen Euro im Jahr 2029 einzuführen.",
+    "titel_de": "Was der digitale Euro bringen soll",
+    "kurz_de": "Die EU hat beschlossen, den digitalen Euro im Jahr 2029 einzuführen."
+   },
+   {
+    "titel": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+    "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-12T06:44:00+00:00",
+    "text": "Board looking at architecture that allows changing the cryptography algorithms frequently and easily.",
+    "tags": [
+     "Zinsen/Wirtschaft"
+    ],
+    "wichtig": 1,
+    "kurz": "Board looking at architecture that allows changing the cryptography algorithms frequently and easily."
+   },
+   {
+    "titel": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+    "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-12T06:02:14+00:00",
+    "text": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+    "tags": [
+     "Prominente",
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 3,
+    "kurz": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+    "titel_de": "Ukraine und Russland signalisieren Unterstützung für die von Trump unterstützten Waffenruhen zu Weihnachten und Neujahr",
+    "kurz_de": "Putin und Selenskyj führten separate Telefonate mit Trump, um einen geplanten Gefangenenaustausch und Vorschläge für einen Waffenstillstand zu erörtern."
+   },
+   {
+    "titel": "Cyberangriff auf Fluggesellschaften Ryanair, Wizz Air und Jet2",
+    "link": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html",
+    "quelle": "tagesschau Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "de",
+    "zeit": "2026-12-12T04:00:25+00:00",
+    "text": "Bei mehreren Fluggesellschaften kam es offenbar zu Cyberangriffen. Hunderttausende Kunden sind betroffen. Wizz Air fordert seine Kunden dazu auf, Passwörter zu ändern. Bei Ryanair und Jet2 ist ein Zahlungsdienstleister betroffen.",
     "tags": [
      "Krieg/Konflikt"
     ],
     "wichtig": 2,
-    "kurz": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-    "titel_de": "Selenskyj verurteilt „wahnsinnigen“ russischen Angriff auf einen Bus, bei dem 29 Menschen in der Ukraine getötet wurden",
-    "kurz_de": "Mindestens 25 Menschen kommen bei Angriffen auf Busse in einer Stadt ums Leben, nachdem drei hochrangige ukrainische Militärs bei einer Autosexplosion in Kiew ums Leben gekommen sind."
+    "kurz": "Bei mehreren Fluggesellschaften kam es offenbar zu Cyberangriffen.",
+    "titel_de": "Cyberangriff auf Fluggesellschaften Ryanair, Wizz Air und Jet2",
+    "kurz_de": "Bei mehreren Fluggesellschaften kam es offenbar zu Cyberangriffen."
+   },
+   {
+    "titel": "Senate passes funding bill to avert US government shutdown",
+    "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-12T03:54:14+00:00",
+    "text": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+    "tags": [
+     "Prominente"
+    ],
+    "wichtig": 1,
+    "kurz": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump."
+   },
+   {
+    "titel": "Stablecoins unter dem GENIUS Act: Sind die Reserven für Anleger abgesichert?",
+    "link": "https://www.btc-echo.de/news/stablecoins-unter-dem-genius-act-sind-die-reserven-fuer-anleger-abgesichert-242384/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-12T03:30:00+00:00",
+    "text": "In wenigen Wochen soll der GENIUS Act in den USA in Kraft treten. Die US-Bankenaufsicht FDIC hat nun ihre Vorschriften fertiggestellt Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "In wenigen Wochen soll der GENIUS Act in den USA in Kraft treten.",
+    "titel_de": "Stablecoins unter dem GENIUS Act: Sind die Reserven für Anleger abgesichert?",
+    "kurz_de": "In wenigen Wochen soll der GENIUS Act in den USA in Kraft treten."
+   },
+   {
+    "titel": "Wurde das Geheimnis um Satoshi Nakamoto gelüftet?",
+    "link": "https://www.btc-echo.de/news/wurde-das-geheimnis-um-satoshi-nakamoto-gelueftet-242357/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-12T03:00:00+00:00",
+    "text": "Die Gerüchteküche brodelt: Führt die Spur des Bitcoin-Erfinders Satoshi Nakamoto zu Ripple? Das behauptet Charles Hoskinson – und bekommt Gegenwind von Adam Back. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Die Gerüchteküche brodelt: Führt die Spur des Bitcoin-Erfinders Satoshi Nakamoto zu Ripple?",
+    "titel_de": "Wurde das Geheimnis um Satoshi Nakamoto gelüftet?",
+    "kurz_de": "Die Gerüchteküche brodelt: Führt die Spur des Bitcoin-Erfinders Satoshi Nakamoto zu Ripple?"
+   },
+   {
+    "titel": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+    "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-12T01:25:30+00:00",
+    "text": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 2,
+    "kurz": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+    "titel_de": "Eine Person bei „gezieltem Angriff auf die muslimische Gemeinde“ in einer Moschee in Milwaukee getötet",
+    "kurz_de": "Der 19-jährige Verdächtige, der von einer bewaffneten Person tödlich angeschossen wurde, trug eine Schutzkleidung mit einem Hakenkreuz darauf."
+   },
+   {
+    "titel": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
+    "link": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-12T00:32:35+00:00",
+    "text": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday."
+   },
+   {
+    "titel": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+    "link": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-11T23:09:01+00:00",
+    "text": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service."
+   },
+   {
+    "titel": "The Harsh Economics Behind Venezuela’s Oil Comeback",
+    "link": "https://oilprice.com/Energy/Energy-General/The-Harsh-Economics-Behind-Venezuelas-Oil-Comeback.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-11T23:00:00+00:00",
+    "text": "Judging by the number of oil deals signed in Caracas lately and the headlines announcing active appetite for Venezuelan heavy crude on the US Gulf Coast, a much-talked-about return to 2 million b/d production might sound within reach for t…",
+    "tags": [
+     "Rohstoffe"
+    ],
+    "wichtig": 1,
+    "kurz": "Judging by the number of oil deals signed in Caracas lately and the headlines announcing active appetite for Venezuelan heavy crude on the US Gulf Coast, a much-talked-about return to 2 million b/d p…"
+   },
+   {
+    "titel": "Will America's New Permitting Law Actually Lower Your Power Bill?",
+    "link": "https://oilprice.com/Energy/Energy-General/Will-Americas-New-Permitting-Law-Actually-Lower-Your-Power-Bill.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-11T22:00:00+00:00",
+    "text": "The United States has just enacted a major permitting reform law designed to cut the red tape and speed up energy project development around the country. The bipartisan bill aims to address problematically long and complex bureaucratic pro…",
+    "tags": [
+     "Regulierung"
+    ],
+    "wichtig": 1,
+    "kurz": "The United States has just enacted a major permitting reform law designed to cut the red tape and speed up energy project development around the country."
+   },
+   {
+    "titel": "Here’s what happened in crypto today",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-11T21:57:21+00:00",
+    "text": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "tags": [
+     "Regulierung"
+    ],
+    "wichtig": 1,
+    "kurz": "Need to know what happened in crypto today?"
+   },
+   {
+    "titel": "US lawmaker moves to block CFTC’s prediction market framework",
+    "link": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-11T21:52:25+00:00",
+    "text": "Rep. Dina Titus is seeking to overturn the CFTC’s entire event contracts rule, arguing that it undermines state and tribal authority over sports betting.",
+    "tags": [
+     "Regulierung"
+    ],
+    "wichtig": 1,
+    "kurz": "Rep. Dina Titus is seeking to overturn the CFTC’s entire event contracts rule, arguing that it undermines state and tribal authority over sports betting."
+   },
+   {
+    "titel": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+    "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "en",
+    "zeit": "2026-12-11T21:49:15+00:00",
+    "text": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+    "tags": [
+     "Regulierung",
+     "KI/Chips"
+    ],
+    "wichtig": 2,
+    "kurz": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+    "titel_de": "Jensen Huang war sich nicht sicher, ob er eine Sicherheitsüberprüfung hatte. Wie ist das möglich?",
+    "kurz_de": "Die Aussage des Nvidia-Chefs vor den US-Gesetzgebern hat weitere Fragen zu seiner Herangehensweise an Fragen der nationalen Sicherheit aufgeworfen."
+   },
+   {
+    "titel": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+    "link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-11T21:32:38+00:00",
+    "text": "The US crypto payments provider is seeking regulatory approval in Brazil to facilitate cross-border transfers and merchant payments.",
+    "tags": [
+     "Regulierung"
+    ],
+    "wichtig": 2,
+    "kurz": "The US crypto payments provider is seeking regulatory approval in Brazil to facilitate cross-border transfers and merchant payments.",
+    "titel_de": "Mesh expandiert mit der Übernahme von Aurex nach Brasilien und erschließt das Zahlungsnetzwerk Pix",
+    "kurz_de": "Der US-Anbieter von Kryptozahlungen bemüht sich um die behördliche Genehmigung in Brasilien, um grenzüberschreitende Überweisungen und Zahlungen an Händler zu erleichtern."
+   },
+   {
+    "titel": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+    "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-11T20:56:01+00:00",
+    "text": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas."
    },
    {
     "titel": "Ledger finds 7 more apps affected by private key vulnerability",
@@ -70,6 +424,20 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, following the disclosure of a Bitcoin Taproot vulnerability."
+   },
+   {
+    "titel": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+    "link": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-11T19:32:10+00:00",
+    "text": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
+    "tags": [
+     "Regulierung"
+    ],
+    "wichtig": 2,
+    "kurz": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns."
    },
    {
     "titel": "U.S. Oil Drilling Inches Up Just as Prices Crash",
@@ -116,20 +484,6 @@
     "kurz_de": "Wirtschaft vor acht vom 11.12.1026"
    },
    {
-    "titel": "Eritreans flee to the mountains as military call-up intensifies",
-    "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-11T18:56:18+00:00",
-    "text": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 1,
-    "kurz": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s."
-   },
-   {
     "titel": "U.S. Oil Rig Count Inches Up Just as Prices Crash",
     "link": "https://oilprice.com/Energy/Energy-General/US-Oil-Drilling-Inches-Up-Just-as-Prices-Crash.html",
     "quelle": "OilPrice",
@@ -158,6 +512,18 @@
     "kurz": "Was passiert, wenn der Bitcoin-Kurs auf null fällt?",
     "titel_de": "Bitcoin auf null? Was vom Krypto-Space übrig bliebe",
     "kurz_de": "Was passiert, wenn der Bitcoin-Kurs auf null fällt?"
+   },
+   {
+    "titel": "Napoleon sword sells for €3.16m but must remain permanently in France",
+    "link": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-11T17:48:41+00:00",
+    "text": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor."
    },
    {
     "titel": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
@@ -252,20 +618,6 @@
     "kurz": "The International Maritime Organization (IMO) did not adopt its Net-Zero Framework (NZF) at the 85th session of the Marine Environment Protection Committee (MEPC 85), but negotiators moved toward a s…"
    },
    {
-    "titel": "What to know about the new US ban on popular hemp products",
-    "link": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-11T16:54:17+00:00",
-    "text": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect.",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 2,
-    "kurz": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect."
-   },
-   {
     "titel": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
     "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
@@ -278,20 +630,6 @@
     ],
     "wichtig": 2,
     "kurz": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports."
-   },
-   {
-    "titel": "Pflegereform im Bundestag: Wer künftig mehr zahlen soll",
-    "link": "https://www.tagesschau.de/inland/innenpolitik/was-sich-bei-der-pflege-aendert-bundestag-100.html",
-    "quelle": "tagesschau Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "de",
-    "zeit": "2026-12-11T16:40:45+00:00",
-    "text": "Einige finanzielle Härten hatten Union und SPD noch abgemildert. Für Gutverdienende und Menschen ohne Kinder wird die Pflegeversicherung hingegen teurer. Und auch sonst soll sich einiges ändern. Was genau geplant ist.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Einige finanzielle Härten hatten Union und SPD noch abgemildert.",
-    "titel_de": "Pflegereform im Bundestag: Wer künftig mehr zahlen soll",
-    "kurz_de": "Einige finanzielle Härten hatten Union und SPD noch abgemildert."
    },
    {
     "titel": "Electricity Prices Are Falling, But Household Bills Keep Climbing",
@@ -423,18 +761,6 @@
     "kurz": "Russian forces have made significant advances on the battlefield in southern Ukraine, judging by a military map presented to President Vladimir Putin by Russia's top military commander."
    },
    {
-    "titel": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
-    "link": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-11T14:55:06+00:00",
-    "text": "The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago."
-   },
-   {
     "titel": "South Africa Pitches LNG and Mineral Deals to Thaw U.S. Relations",
     "link": "https://oilprice.com/Latest-Energy-News/World-News/South-Africa-Pitches-LNG-and-Mineral-Deals-to-Thaw-US-Relations.html",
     "quelle": "OilPrice",
@@ -521,20 +847,6 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m."
-   },
-   {
-    "titel": "Here’s what happened in crypto today",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-11T13:38:21+00:00",
-    "text": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 1,
-    "kurz": "Need to know what happened in crypto today?"
    },
    {
     "titel": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
@@ -628,20 +940,6 @@
     "kurz": "January WTI crude oil futures are lower for the week as rising U.S."
    },
    {
-    "titel": "Europe’s Gas Prices Slide as LNG Imports Near Record Highs",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Prices-Slide-as-LNG-Imports-Near-Record-Highs.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-11T12:30:00+00:00",
-    "text": "Europe’s benchmark natural gas prices slumped by 2.8% on Friday morning in Amsterdam and were on track for their fourth consecutive weekly decline, as European LNG imports soared to near record highs. The front-month price at the Dutch Tit…",
-    "tags": [
-     "Rohstoffe"
-    ],
-    "wichtig": 2,
-    "kurz": "Europe’s benchmark natural gas prices slumped by 2.8% on Friday morning in Amsterdam and were on track for their fourth consecutive weekly decline, as European LNG imports soared to near record highs."
-   },
-   {
     "titel": "Ledger says Bitcoin Taproot flaw was patched in November",
     "link": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "quelle": "Cointelegraph",
@@ -703,38 +1001,10 @@
     "kurz_de": "Der Bundestag hat die Einführung eines Spritpreisdeckels beschlossen."
    },
    {
-    "titel": "Reliance to Pay $1.8 Billion to End Decade-Long Indian Gas Dispute",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Reliance-to-Pay-18-Billion-to-End-Decade-Long-Indian-Gas-Dispute.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-11T11:30:00+00:00",
-    "text": "India’s conglomerate Reliance Industries on Friday said it had settled a long-standing dispute with the Indian government over gas migration claims in the KG-D6 offshore block, agreeing to pay India $1.8 billion (163.7 billion Indian rupee…",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "India’s conglomerate Reliance Industries on Friday said it had settled a long-standing dispute with the Indian government over gas migration claims in the KG-D6 offshore block, agreeing to pay India…"
-   },
-   {
-    "titel": "Bundestag beschließt schwarz-rote Pflegereform",
-    "link": "https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html",
-    "quelle": "tagesschau Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "de",
-    "zeit": "2026-12-11T11:27:09+00:00",
-    "text": "Der Bundestag hat die Pflegereform der schwarz-roten Koalition beschlossen. Das Gesetz soll eine Milliardenlücke bei der Pflegeversicherung schließen, um den allgemeinen Pflegebeitrag stabil zu halten.",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 1,
-    "kurz": "Der Bundestag hat die Pflegereform der schwarz-roten Koalition beschlossen.",
-    "titel_de": "Bundestag beschließt schwarz-rote Pflegereform",
-    "kurz_de": "Der Bundestag hat die Pflegereform der schwarz-roten Koalition beschlossen."
-   },
-   {
     "titel": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
     "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
     "sprache": "en",
     "zeit": "2026-12-11T11:15:53+00:00",
     "text": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
@@ -980,36 +1250,10 @@
     "kurz": "GWR is returning to public ownership, but will fares, delays and overcrowding improve?"
    },
    {
-    "titel": "Cubans' mental health at breaking point as US blockade bites",
-    "link": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-11T06:03:06+00:00",
-    "text": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
-    "tags": [
-     "Prominente"
-    ],
-    "wichtig": 1,
-    "kurz": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis."
-   },
-   {
-    "titel": "Africa's $10bn startup boom in question as firms close shop",
-    "link": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-11T04:57:17+00:00",
-    "text": "Since 2022, some of Africa's most heavily funded businesses have shut down leaving thousands out of jobs.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Since 2022, some of Africa's most heavily funded businesses have shut down leaving thousands out of jobs."
-   },
-   {
     "titel": "Who is Time Person of The Year Dario Amodei?",
     "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
     "sprache": "en",
     "zeit": "2026-12-11T04:44:15+00:00",
     "text": "It comes as advances made by AI are triggering increased concerns about the technology.",
@@ -1081,237 +1325,11 @@
     "kurz": "Die Abschaffung der Krypto-Haltefrist wurde erneut verschoben.",
     "titel_de": "Krypto-Haltefrist: “Ich halte es für gut möglich, dass das Gesetz ganz scheitert”",
     "kurz_de": "Die Abschaffung der Krypto-Haltefrist wurde erneut verschoben."
-   },
-   {
-    "titel": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
-    "link": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-11T02:43:27+00:00",
-    "text": "Tezos contributors aim to put the first phase of the post-quantum upgrade to validators in late 2026 or early 2027.",
-    "tags": [],
-    "wichtig": 1,
-    "kurz": "Tezos contributors aim to put the first phase of the post-quantum upgrade to validators in late 2026 or early 2027."
-   },
-   {
-    "titel": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
-    "link": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "en",
-    "zeit": "2026-12-11T01:34:21+00:00",
-    "text": "MPs want a full investigation into claims of corruption and favouritism in procurement contracts.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "MPs want a full investigation into claims of corruption and favouritism in procurement contracts."
-   },
-   {
-    "titel": "Watch: BBC inside court as Thomas Markle pleads not guilty",
-    "link": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-11T00:57:03+00:00",
-    "text": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images"
-   },
-   {
-    "titel": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
-    "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-11T00:55:47+00:00",
-    "text": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
-    "tags": [
-     "ETF"
-    ],
-    "wichtig": 2,
-    "kurz": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
-    "titel_de": "Bitcoin-ETF mit dreifacher Hebelwirkung verliert am ersten Handelstag 16,5 %",
-    "kurz_de": "Die neuen Fonds erweitern das Angebot an gehebelten Krypto-ETFs auf mehr als das Doppelte und erhöhen so das Risiko der Anleger in Bezug auf Kursschwankungen bei Bitcoin und Ether."
-   },
-   {
-    "titel": "India-Bangladesh water treaty set to expire with no deal in sight",
-    "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-11T00:42:04+00:00",
-    "text": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week."
-   },
-   {
-    "titel": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-    "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-11T00:12:22+00:00",
-    "text": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 1,
-    "kurz": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power."
-   },
-   {
-    "titel": "Ledger users urged to update devices over Bitcoin Taproot flaw",
-    "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-11T00:11:47+00:00",
-    "text": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 1,
-    "kurz": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied."
-   },
-   {
-    "titel": "Why packaging is becoming collectable",
-    "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "en",
-    "zeit": "2026-12-11T00:02:31+00:00",
-    "text": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online."
-   },
-   {
-    "titel": "From Christmas parties to leaving dos: Should you always go to work socials?",
-    "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "en",
-    "zeit": "2026-12-11T00:01:36+00:00",
-    "text": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion."
-   },
-   {
-    "titel": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-    "link": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-10T23:43:05+00:00",
-    "text": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 1,
-    "kurz": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market."
-   },
-   {
-    "titel": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
-    "link": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-10T23:16:48+00:00",
-    "text": "As Hong Kong authorities warn of the looming threat to the financial system, 7 blockchains already offer protection against AI and quantum computers.",
-    "tags": [
-     "KI/Chips"
-    ],
-    "wichtig": 1,
-    "kurz": "As Hong Kong authorities warn of the looming threat to the financial system, 7 blockchains already offer protection against AI and quantum computers."
-   },
-   {
-    "titel": "Men posing as hockey players for US visas admit never playing hockey, Pakistan police say",
-    "link": "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-10T22:23:13+00:00",
-    "text": "Police in Pakistan have arrested six men who they said posed as part of a hockey team to travel to the US but were rumbled after revealing they knew little about the sport.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Police in Pakistan have arrested six men who they said posed as part of a hockey team to travel to the US but were rumbled after revealing they knew little about the sport."
-   },
-   {
-    "titel": "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
-    "link": "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike",
-    "quelle": "Decrypt",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-10T22:16:03+00:00",
-    "text": "CrowdStrike says the China-linked group used Artex, a free AI hacking framework, to hit about 290 organizations in nearly 60 countries since October, with much of the work driven by a single operator's prompts.",
-    "tags": [
-     "Krieg/Konflikt",
-     "KI/Chips"
-    ],
-    "wichtig": 3,
-    "kurz": "CrowdStrike says the China-linked group used Artex, a free AI hacking framework, to hit about 290 organizations in nearly 60 countries since October, with much of the work driven by a single operator…"
-   },
-   {
-    "titel": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
-    "link": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-10T22:12:55+00:00",
-    "text": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 0,
-    "kurz": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country."
-   },
-   {
-    "titel": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
-    "link": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-10T21:37:53+00:00",
-    "text": "There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.",
-    "tags": [
-     "Prominente",
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 2,
-    "kurz": "There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme."
-   },
-   {
-    "titel": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-    "link": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-10T21:29:16+00:00",
-    "text": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI."
-   },
-   {
-    "titel": "US regulators push ahead with crypto rules before Democrats take control",
-    "link": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-10T21:14:54+00:00",
-    "text": "US regulators are advancing rules covering stablecoins, crypto custody and retirement investments as the industry faces an uncertain regulatory outlook for 2027.",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 1,
-    "kurz": "US regulators are advancing rules covering stablecoins, crypto custody and retirement investments as the industry faces an uncertain regulatory outlook for 2027."
    }
   ]
  },
  "etfs": {
-  "stand": "2026-12-11T21:27:55+00:00",
+  "stand": "2026-12-12T11:24:30+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
