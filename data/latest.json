@@ -1,48 +1,382 @@
 {
- "erzeugt": "2026-12-13T03:08:17+00:00",
+ "erzeugt": "2026-12-13T17:41:13+00:00",
  "kurse": {
-  "stand": "2026-12-13T03:08:17+00:00",
+  "stand": "2026-12-13T17:41:13+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 44506,
-    "aend24": 1.2145,
-    "aend7": 10.2024,
-    "aend1y": -46.887,
-    "marktkap": 895643832593,
-    "volumen": 15314660963
+    "preis": 44396,
+    "aend24": -0.01991,
+    "aend7": 2.6918,
+    "aend1y": -47.1176,
+    "marktkap": 893436279369,
+    "volumen": 16134491563
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1365.88,
-    "aend24": 1.21131,
-    "aend7": 8.7846,
-    "aend1y": -52.3522,
-    "marktkap": 167025254529,
-    "volumen": 4339841371
+    "preis": 1368.78,
+    "aend24": 0.85547,
+    "aend7": 2.3334,
+    "aend1y": -52.7842,
+    "marktkap": 167401639219,
+    "volumen": 5918227105
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 53.55,
-    "aend24": 0.34544,
-    "aend7": -2.0732,
-    "aend1y": -56.5613,
-    "marktkap": 31830359984,
-    "volumen": 1613079671
+    "preis": 53.41,
+    "aend24": -0.22684,
+    "aend7": -6.8789,
+    "aend1y": -56.8951,
+    "marktkap": 31745673729,
+    "volumen": 1565832309
    }
   ]
  },
  "news": {
-  "stand": "2026-12-13T03:08:31+00:00",
+  "stand": "2026-12-13T17:41:26+00:00",
   "quelle": "Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
+   {
+    "titel": "TV actor Lee Majors dies aged 87",
+    "link": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-13T16:43:12+00:00",
+    "text": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man."
+   },
+   {
+    "titel": "Germany’s Renewable Energy Boom Enters a Critical New Phase",
+    "link": "https://oilprice.com/Energy/Energy-General/Germanys-Renewable-Energy-Boom-Enters-a-Critical-New-Phase.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-13T16:00:00+00:00",
+    "text": "Germany has ambitious plans for its renewable energy sector, following over two decades of successful renewable energy growth and decarbonisation. The government plans to continue providing financial incentives to encourage private investm…",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Germany has ambitious plans for its renewable energy sector, following over two decades of successful renewable energy growth and decarbonisation."
+   },
+   {
+    "titel": "Bitcoin-Kryptographie geknackt? Elon Musk attackiert Bill Gates",
+    "link": "https://www.btc-echo.de/news/bitcoin-geknackt-elon-musk-attackiert-bill-gates-242461/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-13T16:00:00+00:00",
+    "text": "Microsoft-Gründer Bill Gates behauptet, dass KI die Bitcoin-Kryptographie geknackt hätte. Warum die Reaktion nicht lange auf sich warten lässt – und Elon Musk in den Ring steigt. Source: BTC-ECHO BTC-ECHO",
+    "tags": [
+     "Prominente",
+     "Krieg/Konflikt",
+     "KI/Chips"
+    ],
+    "wichtig": 3,
+    "kurz": "Microsoft-Gründer Bill Gates behauptet, dass KI die Bitcoin-Kryptographie geknackt hätte.",
+    "titel_de": "Bitcoin-Kryptographie geknackt? Elon Musk attackiert Bill Gates",
+    "kurz_de": "Microsoft-Gründer Bill Gates behauptet, dass KI die Bitcoin-Kryptographie geknackt hätte."
+   },
+   {
+    "titel": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+    "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+    "quelle": "Decrypt",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-13T15:01:03+00:00",
+    "text": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "Hash-based signatures rely only on hash functions to resist quantum attacks."
+   },
+   {
+    "titel": "Here’s what happened in crypto today",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-13T14:25:00+00:00",
+    "text": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "tags": [
+     "Regulierung"
+    ],
+    "wichtig": 1,
+    "kurz": "Need to know what happened in crypto today?"
+   },
+   {
+    "titel": "Dem Krypto-Abverkauf zum Trotz: Warum ein Bitwise-Experte für 2027 optimistisch ist",
+    "link": "https://www.btc-echo.de/news/krypto-abverkauf-bitwise-cio-erwartet-neue-rekorde-2027-242458/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-13T14:12:00+00:00",
+    "text": "Bitcoin, Ethereum und Solana treiben ihre Post-Quantum-Pläne nach der NSA-Warnung voran. Weshalb Bitwise-CIO Matt Hougan neue Rekorde erwartet. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Bitcoin, Ethereum und Solana treiben ihre Post-Quantum-Pläne nach der NSA-Warnung voran.",
+    "titel_de": "Dem Krypto-Abverkauf zum Trotz: Warum ein Bitwise-Experte für 2027 optimistisch ist",
+    "kurz_de": "Bitcoin, Ethereum und Solana treiben ihre Post-Quantum-Pläne nach der NSA-Warnung voran."
+   },
+   {
+    "titel": "Sammelklagen als Geschäftsmodell: Wenn Mandate zur Ware werden",
+    "link": "https://www.tagesschau.de/wirtschaft/verbraucher/sammelklagen-100.html",
+    "quelle": "tagesschau Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "de",
+    "zeit": "2026-12-13T13:08:20+00:00",
+    "text": "Sammelklagen versprechen Verbrauchern Recht ohne Kostenrisiko. Doch im Diesel-Skandal warten einige Kläger und Prozessfinanzierer noch immer auf ihr Geld. Experten sehen ein Modell mit Schwächen. Von E. Verheyen.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Sammelklagen versprechen Verbrauchern Recht ohne Kostenrisiko.",
+    "titel_de": "Sammelklagen als Geschäftsmodell: Wenn Mandate zur Ware werden",
+    "kurz_de": "Sammelklagen versprechen Verbrauchern Recht ohne Kostenrisiko."
+   },
+   {
+    "titel": "Bitcoin unter Quanten-Schock: Diese Kryptowährungen haben bereits vorgesorgt",
+    "link": "https://www.btc-echo.de/news/diese-coins-sind-quantensicher-vor-bitcoin-242416/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-13T13:00:00+00:00",
+    "text": "Nach der NSA-Warnung arbeiten Bitcoin-Entwickler an einem quantenresistenten Upgrade. Andere Kryptowährungen sind schon weiter, ganz geschützt sind aber auch sie nicht. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Nach der NSA-Warnung arbeiten Bitcoin-Entwickler an einem quantenresistenten Upgrade.",
+    "titel_de": "Bitcoin unter Quanten-Schock: Diese Kryptowährungen haben bereits vorgesorgt",
+    "kurz_de": "Nach der NSA-Warnung arbeiten Bitcoin-Entwickler an einem quantenresistenten Upgrade."
+   },
+   {
+    "titel": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+    "link": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-13T12:15:00+00:00",
+    "text": "“For the average citizen, online sports betting is inescapable,” the report said.",
+    "tags": [],
+    "wichtig": 1,
+    "kurz": "“For the average citizen, online sports betting is inescapable,” the report said."
+   },
+   {
+    "titel": "Goldpreis-Prognose: Texas kauft Gold für 500 Millionen Dollar – folgt die Rallye?",
+    "link": "https://www.btc-echo.de/news/goldpreis-prognose-texas-kauft-folgt-die-rallye-242455/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-13T11:51:00+00:00",
+    "text": "Texas kauft Gold für fast 500 Millionen US-Dollar. Auch andere Bundesstaaten ziehen nach. So stark könnte der Goldpreis profitieren. Source: BTC-ECHO BTC-ECHO",
+    "tags": [
+     "Rohstoffe"
+    ],
+    "wichtig": 0,
+    "kurz": "Texas kauft Gold für fast 500 Millionen US-Dollar.",
+    "titel_de": "Goldpreis-Prognose: Texas kauft Gold für 500 Millionen Dollar – folgt die Rallye?",
+    "kurz_de": "Texas kauft Gold für fast 500 Millionen US-Dollar."
+   },
+   {
+    "titel": "Republicans win last two House seats of midterms following Louisiana runoffs",
+    "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-13T11:33:40+00:00",
+    "text": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections."
+   },
+   {
+    "titel": "Smoke rises from site of Serbia blast as cause remains unclear",
+    "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-13T10:38:08+00:00",
+    "text": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes."
+   },
+   {
+    "titel": "Bitcoin-Kurs unter 50.000 US-Dollar: Diese Investoren kaufen den Boden",
+    "link": "https://www.btc-echo.de/news/bitcoin-mit-60-prozent-rabatt-wer-jetzt-kauft-242452/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-13T10:37:00+00:00",
+    "text": "Der Bitcoin-Bärenmarkt könnte antizyklischen Anlegern eine attraktive Einstiegschance bieten. Doch es sind nicht die Institutionellen, die jetzt zuschlagen. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Der Bitcoin-Bärenmarkt könnte antizyklischen Anlegern eine attraktive Einstiegschance bieten.",
+    "titel_de": "Bitcoin-Kurs unter 50.000 US-Dollar: Diese Investoren kaufen den Boden",
+    "kurz_de": "Der Bitcoin-Bärenmarkt könnte antizyklischen Anlegern eine attraktive Einstiegschance bieten."
+   },
+   {
+    "titel": "Heizen für viele Haushalte deutlich teurer als 2025",
+    "link": "https://www.tagesschau.de/wirtschaft/verbraucher/heizen-haushalte-teurer-100.html",
+    "quelle": "tagesschau Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "de",
+    "zeit": "2026-12-13T10:36:14+00:00",
+    "text": "Heizen ist in diesem Herbst deutlich teurer als vor einem Jahr: Besonders Haushalte mit Ölheizung müssen laut einer Verbraucheranalyse mehr bezahlen. Wärmepumpenbesitzer zahlen dagegen weniger.",
+    "tags": [],
+    "wichtig": 1,
+    "kurz": "Heizen ist in diesem Herbst deutlich teurer als vor einem Jahr: Besonders Haushalte mit Ölheizung müssen laut einer Verbraucheranalyse mehr bezahlen.",
+    "titel_de": "Heizen für viele Haushalte deutlich teurer als 2025",
+    "kurz_de": "Heizen ist in diesem Herbst deutlich teurer als vor einem Jahr: Besonders Haushalte mit Ölheizung müssen laut einer Verbraucheranalyse mehr bezahlen."
+   },
+   {
+    "titel": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+    "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-13T10:11:00+00:00",
+    "text": "Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026.",
+    "tags": [
+     "Krieg/Konflikt",
+     "Hack/Betrug",
+     "KI/Chips"
+    ],
+    "wichtig": 3,
+    "kurz": "Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026."
+   },
+   {
+    "titel": "Krypto zu Weihnachten: 5 Geschenkideen für echte Bitcoin-Fans",
+    "link": "https://www.btc-echo.de/news/krypto-geschenke-fuer-weihnachten-242246/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-13T10:00:00+00:00",
+    "text": "Krypto-Geschenke zu Weihnachten: 5 Ideen für Bitcoin-Fans, von der Hardware Wallet bis zur Steuersoftware. Source: BTC-ECHO BTC-ECHO",
+    "tags": [
+     "Regulierung"
+    ],
+    "wichtig": 1,
+    "kurz": "Krypto-Geschenke zu Weihnachten: 5 Ideen für Bitcoin-Fans, von der Hardware Wallet bis zur Steuersoftware.",
+    "titel_de": "Krypto zu Weihnachten: 5 Geschenkideen für echte Bitcoin-Fans",
+    "kurz_de": "Krypto-Geschenke zu Weihnachten: 5 Ideen für Bitcoin-Fans, von der Hardware Wallet bis zur Steuersoftware."
+   },
+   {
+    "titel": "Ripple-Partner verliert 118 Millionen Dollar bei XRP-Treasury-Investment",
+    "link": "https://www.btc-echo.de/news/ripple-partner-verliert-111-millionen-dollar-mit-xrp-treasury-242450/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-13T09:07:50+00:00",
+    "text": "Die Aktie der XRP-Treasury-Firma Evernorth sackt immer weiter ab. Hat sich die Ripple-Partnerfirma SBI völlig verkalkuliert? Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Die Aktie der XRP-Treasury-Firma Evernorth sackt immer weiter ab.",
+    "titel_de": "Ripple-Partner verliert 118 Millionen Dollar bei XRP-Treasury-Investment",
+    "kurz_de": "Die Aktie der XRP-Treasury-Firma Evernorth sackt immer weiter ab."
+   },
+   {
+    "titel": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+    "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-13T07:07:00+00:00",
+    "text": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
+    "tags": [
+     "Krieg/Konflikt",
+     "Hack/Betrug"
+    ],
+    "wichtig": 2,
+    "kurz": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool."
+   },
+   {
+    "titel": "What we know about the deadly Serbia factory blast",
+    "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-13T06:34:05+00:00",
+    "text": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and injured hundreds.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and injured hundreds."
+   },
+   {
+    "titel": "“Bitcoin ist letztendlich Rattengift”",
+    "link": "https://www.btc-echo.de/news/bitcoin-ist-letztendlich-rattengift-242447/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-13T06:30:00+00:00",
+    "text": "Mit ungewöhnlich harten Worten teilt Starinvestor Michael Burry gegen Bitcoin aus. Warum er für die Kryptowährung keine rosigen Zeiten erwartet. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Mit ungewöhnlich harten Worten teilt Starinvestor Michael Burry gegen Bitcoin aus.",
+    "titel_de": "“Bitcoin ist letztendlich Rattengift”",
+    "kurz_de": "Mit ungewöhnlich harten Worten teilt Starinvestor Michael Burry gegen Bitcoin aus."
+   },
+   {
+    "titel": "Palace warning over Andrew bankers' North Korea links",
+    "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "en",
+    "zeit": "2026-12-13T06:01:25+00:00",
+    "text": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government."
+   },
+   {
+    "titel": "Was sich mit dem Fahrplanwechsel für Bahnreisende ändert",
+    "link": "https://www.tagesschau.de/wirtschaft/verbraucher/bahn-db-fahrplanwechsel-reisen-100.html",
+    "quelle": "tagesschau Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "de",
+    "zeit": "2026-12-13T05:06:43+00:00",
+    "text": "Weniger umsteigen und mehr Verbindungen ins Ausland: Mit dem heutigen Fahrplanwechsel verspricht die Bahn einige Verbesserungen. Doch es stehen auch zahlreiche Bauarbeiten an - mit Sperrungen und Umleitungen.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Weniger umsteigen und mehr Verbindungen ins Ausland: Mit dem heutigen Fahrplanwechsel verspricht die Bahn einige Verbesserungen.",
+    "titel_de": "Was sich mit dem Fahrplanwechsel für Bahnreisende ändert",
+    "kurz_de": "Weniger umsteigen und mehr Verbindungen ins Ausland: Mit dem heutigen Fahrplanwechsel verspricht die Bahn einige Verbesserungen."
+   },
+   {
+    "titel": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+    "link": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-13T04:13:21+00:00",
+    "text": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
+    "tags": [
+     "Prominente",
+     "Regulierung"
+    ],
+    "wichtig": 3,
+    "kurz": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to."
+   },
+   {
+    "titel": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+    "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-13T03:36:30+00:00",
+    "text": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
+    "tags": [
+     "Zinsen/Wirtschaft"
+    ],
+    "wichtig": 2,
+    "kurz": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal."
+   },
    {
     "titel": "Vertrauen in Bitcoin verloren? Dieser Core-Entwickler erwägt den BTC-Verkauf",
     "link": "https://www.btc-echo.de/news/vertrauen-in-bitcoin-verloren-dieser-core-entwickler-erwaegt-den-btc-verkauf-242406/",
@@ -60,16 +394,52 @@
     "kurz_de": "Ein Core-Entwickler, der seit 2011 Bitcoin hält, denkt über den Verkauf nach und setzt eine Frist."
    },
    {
-    "titel": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-    "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+    "titel": "Escaped tiger recaptured alive in India after a week on loose",
+    "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
     "bereich": "Welt",
     "sprache": "en",
-    "zeit": "2026-12-13T02:09:38+00:00",
-    "text": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+    "zeit": "2026-12-13T02:25:54+00:00",
+    "text": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
     "tags": [],
     "wichtig": 0,
-    "kurz": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area."
+    "kurz": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats."
+   },
+   {
+    "titel": "How to keep your parcels safe from thieves ahead of Christmas",
+    "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "en",
+    "zeit": "2026-12-13T01:30:35+00:00",
+    "text": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen."
+   },
+   {
+    "titel": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+    "link": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-13T00:33:20+00:00",
+    "text": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary."
+   },
+   {
+    "titel": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+    "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-13T00:27:57+00:00",
+    "text": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The Malaysia Airlines plane disappeared in 2014."
    },
    {
     "titel": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
@@ -82,6 +452,30 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety."
+   },
+   {
+    "titel": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+    "link": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "en",
+    "zeit": "2026-12-13T00:03:30+00:00",
+    "text": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences."
+   },
+   {
+    "titel": "Volunteers give mattresses and food to those displaced by Serbian blast",
+    "link": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-13T00:02:27+00:00",
+    "text": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions."
    },
    {
     "titel": "Airlines Face 18% Higher Fuel Spending as Cheap Hedges Expire",
@@ -146,20 +540,6 @@
     "kurz": "Bart De Wever quits after months of failed negotiations over the country's budget."
    },
    {
-    "titel": "Senate passes funding bill to avert US government shutdown",
-    "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-12T18:35:31+00:00",
-    "text": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
-    "tags": [
-     "Prominente"
-    ],
-    "wichtig": 1,
-    "kurz": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\"."
-   },
-   {
     "titel": "64% of Britons Say New Data Centers Would Hurt the Environment",
     "link": "https://oilprice.com/Energy/Energy-General/64-of-Britons-Say-New-Data-Centers-Would-Hurt-the-Environment.html",
     "quelle": "OilPrice",
@@ -186,18 +566,6 @@
     "kurz": "Coinbase kritisiert die EU-Regeln für Stablecoins.",
     "titel_de": "“Europa muss bei Stablecoins nachbessern”: Coinbase fordert bessere Wettbewerbsbedingungen",
     "kurz_de": "Coinbase kritisiert die EU-Regeln für Stablecoins."
-   },
-   {
-    "titel": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
-    "link": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-12T17:59:21+00:00",
-    "text": "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says."
    },
    {
     "titel": "Robert Kiyosaki: “Ich habe meine Kryptowährungen verkauft”",
@@ -319,20 +687,6 @@
     "kurz": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017."
    },
    {
-    "titel": "Here’s what happened in crypto today",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-12T13:19:00+00:00",
-    "text": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 1,
-    "kurz": "Need to know what happened in crypto today?"
-   },
-   {
     "titel": "Ripple ETFs mit roten Zahlen: Wie tief fällt der XRP-Kurs noch?",
     "link": "https://www.btc-echo.de/news/ripple-etfs-mit-roten-zahlen-wie-tief-faellt-der-xrp-kurs-242440/",
     "quelle": "BTC-ECHO",
@@ -391,8 +745,8 @@
    {
     "titel": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
     "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
     "sprache": "en",
     "zeit": "2026-12-12T11:14:55+00:00",
     "text": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
@@ -553,23 +907,6 @@
     "kurz": "Board looking at architecture that allows changing the cryptography algorithms frequently and easily."
    },
    {
-    "titel": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-    "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-12T06:02:14+00:00",
-    "text": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-    "tags": [
-     "Prominente",
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 3,
-    "kurz": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-    "titel_de": "Ukraine und Russland signalisieren Unterstützung für die von Trump unterstützten Waffenruhen zu Weihnachten und Neujahr",
-    "kurz_de": "Putin und Selenskyj führten separate Telefonate mit Trump, um einen geplanten Gefangenenaustausch und Vorschläge für einen Waffenstillstand zu erörtern."
-   },
-   {
     "titel": "Cyberangriff auf Fluggesellschaften Ryanair, Wizz Air und Jet2",
     "link": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html",
     "quelle": "tagesschau Wirtschaft",
@@ -715,20 +1052,6 @@
     "kurz": "Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, following the disclosure of a Bitcoin Taproot vulnerability."
    },
    {
-    "titel": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
-    "link": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-11T19:32:10+00:00",
-    "text": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 2,
-    "kurz": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns."
-   },
-   {
     "titel": "U.S. Oil Drilling Inches Up Just as Prices Crash",
     "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Drilling-Inches-Up-Just-as-Prices-Crash.html",
     "quelle": "OilPrice",
@@ -803,18 +1126,6 @@
     "kurz_de": "Was passiert, wenn der Bitcoin-Kurs auf null fällt?"
    },
    {
-    "titel": "Napoleon sword sells for €3.16m but must remain permanently in France",
-    "link": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-11T17:48:41+00:00",
-    "text": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor."
-   },
-   {
     "titel": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
     "link": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "quelle": "Cointelegraph",
@@ -879,18 +1190,6 @@
     "kurz": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
     "titel_de": "Goldman Sachs streicht Bitcoin-ETF aus dem Programm, da Akquisitionen die Strategie ändern",
     "kurz_de": "Die Investmentbank zog ihren ETF-Antrag acht Tage nach Abschluss der NEOS-Übernahme zurück, da ihre neu erworbenen Bitcoin-Fonds mit schrumpfenden Vermögenswerten und Auszahlungen konfrontiert sind."
-   },
-   {
-    "titel": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-    "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-11T17:03:26+00:00",
-    "text": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani."
    },
    {
     "titel": "LNG Ships Gain an Edge as IMO Softens Net-Zero Framework",
@@ -977,20 +1276,6 @@
     "kurz": "Brent fell 7% to $84 as political shifts turned bearish, while the IEA trimmed its 2027 surplus forecast and Dangote planned a 700,000 b/d Egypt refinery."
    },
    {
-    "titel": "Nigeria Is Selling More Oil but Still Pumping Well Short of 2 Million Bpd",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Is-Selling-More-Oil-but-Still-Pumping-Well-Short-of-2-Million-Bpd.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-11T15:30:00+00:00",
-    "text": "Nigeria raised its crude oil and condensate sales in October, amid essentially flat production compared with the previous month, data by the Nigerian National Petroleum Company (NNPC) showed. Nigeria’s crude oil production inched down to 1…",
-    "tags": [
-     "Rohstoffe"
-    ],
-    "wichtig": 1,
-    "kurz": "Nigeria raised its crude oil and condensate sales in October, amid essentially flat production compared with the previous month, data by the Nigerian National Petroleum Company (NNPC) showed."
-   },
-   {
     "titel": "Statt Automontage: VW will Chips in Dresden entwickeln",
     "link": "https://www.tagesschau.de/wirtschaft/unternehmen/vw-dresden-halbleiter-100.html",
     "quelle": "tagesschau Wirtschaft",
@@ -1007,20 +1292,6 @@
     "kurz_de": "Die letzten Autos rollten in der Gläsernen Manufaktur in Dresden bereits 2025 vom Band."
    },
    {
-    "titel": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-    "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-11T15:11:21+00:00",
-    "text": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
-    "tags": [
-     "Rohstoffe"
-    ],
-    "wichtig": 1,
-    "kurz": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May."
-   },
-   {
     "titel": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
     "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
     "quelle": "Decrypt",
@@ -1033,291 +1304,11 @@
     ],
     "wichtig": 2,
     "kurz": "Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff."
-   },
-   {
-    "titel": "'I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing",
-    "link": "https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing",
-    "quelle": "Decrypt",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-11T14:02:30+00:00",
-    "text": "Lawmakers said they left Huang's closed-door hearing more concerned, as Nvidia pledged to keep ownership of AI systems it supplies overseas.",
-    "tags": [
-     "Regulierung",
-     "KI/Chips"
-    ],
-    "wichtig": 2,
-    "kurz": "Lawmakers said they left Huang's closed-door hearing more concerned, as Nvidia pledged to keep ownership of AI systems it supplies overseas."
-   },
-   {
-    "titel": "Oil price falls to lowest since August on US-Iran war peace hopes",
-    "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "en",
-    "zeit": "2026-12-11T13:53:36+00:00",
-    "text": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
-    "tags": [
-     "Krieg/Konflikt",
-     "Rohstoffe"
-    ],
-    "wichtig": 2,
-    "kurz": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East."
-   },
-   {
-    "titel": "Krypto-Anleger fordern klare Regeln: Was die EU-Befragung zu MiCA zeigt",
-    "link": "https://www.btc-echo.de/news/krypto-anleger-fordern-klare-regeln-was-die-eu-befragung-zu-mica-zeigt-242412/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-11T13:53:00+00:00",
-    "text": "Die europäische Krypto-Verordnung MiCA findet unter Branchenvertretern und Behörden breite Zustimmung. Wo die Befragten noch Handlungsbedarf sehen und welche Änderungen sie vorschlagen. Source: BTC-ECHO BTC-ECHO",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 1,
-    "kurz": "Die europäische Krypto-Verordnung MiCA findet unter Branchenvertretern und Behörden breite Zustimmung.",
-    "titel_de": "Krypto-Anleger fordern klare Regeln: Was die EU-Befragung zu MiCA zeigt",
-    "kurz_de": "Die europäische Krypto-Verordnung MiCA findet unter Branchenvertretern und Behörden breite Zustimmung."
-   },
-   {
-    "titel": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-    "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "en",
-    "zeit": "2026-12-11T13:47:05+00:00",
-    "text": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 2,
-    "kurz": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-    "titel_de": "Fahrern wird an „Schwarzen Punkten“ bis zu 12 Pence mehr pro Liter Benzin berechnet",
-    "kurz_de": "Die Wettbewerbsaufsichtsbehörde gab an, dass Werkstätten in Gebieten, in denen es weniger konkurrierende Einzelhändler gab, höhere Preise verlangten."
-   },
-   {
-    "titel": "NHS contract with Palantir to cost three times original estimate",
-    "link": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "en",
-    "zeit": "2026-12-11T13:44:53+00:00",
-    "text": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m."
-   },
-   {
-    "titel": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
-    "link": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
-    "quelle": "Decrypt",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-11T13:33:44+00:00",
-    "text": "Coinbase shared new details on its post-quantum plans, and Ethereum devs are sacrificing roadmap features to push post-quantum faster.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Coinbase shared new details on its post-quantum plans, and Ethereum devs are sacrificing roadmap features to push post-quantum faster."
-   },
-   {
-    "titel": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
-    "link": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-11T13:15:00+00:00",
-    "text": "Robinhood’s prediction markets are gaining traction as crypto trading slows, less than two years after the launch of its dedicated prediction market hub in March 2025.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Robinhood’s prediction markets are gaining traction as crypto trading slows, less than two years after the launch of its dedicated prediction market hub in March 2025."
-   },
-   {
-    "titel": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
-    "link": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-11T12:41:31+00:00",
-    "text": "Zcash is testing quantum-resistant signatures for transparent transactions and blocking new deposits into its older Sapling privacy pool.",
-    "tags": [],
-    "wichtig": 1,
-    "kurz": "Zcash is testing quantum-resistant signatures for transparent transactions and blocking new deposits into its older Sapling privacy pool."
-   },
-   {
-    "titel": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
-    "link": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
-    "quelle": "Decrypt",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-11T12:37:49+00:00",
-    "text": "Zcash's NU8 upgrade brings hash-based Bonsai addresses and freezes new deposits into its older Sapling pool, with no mainnet date yet set.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Zcash's NU8 upgrade brings hash-based Bonsai addresses and freezes new deposits into its older Sapling pool, with no mainnet date yet set."
-   },
-   {
-    "titel": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-    "link": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-11T12:32:25+00:00",
-    "text": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
-    "tags": [
-     "Zinsen/Wirtschaft"
-    ],
-    "wichtig": 1,
-    "kurz": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother."
-   },
-   {
-    "titel": "Ledger says Bitcoin Taproot flaw was patched in November",
-    "link": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-11T11:52:08+00:00",
-    "text": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
-    "tags": [
-     "Regulierung",
-     "Hack/Betrug"
-    ],
-    "wichtig": 2,
-    "kurz": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds."
-   },
-   {
-    "titel": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
-    "link": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
-    "quelle": "Decrypt",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-11T11:35:15+00:00",
-    "text": "Baltimore says Bitstop and Express BTM failed to stop scams at their kiosks, as cities and states move to curb or ban crypto ATMs.",
-    "tags": [
-     "Regulierung",
-     "Hack/Betrug"
-    ],
-    "wichtig": 3,
-    "kurz": "Baltimore says Bitstop and Express BTM failed to stop scams at their kiosks, as cities and states move to curb or ban crypto ATMs."
-   },
-   {
-    "titel": "Spritpreisdeckel kommt - was sich an der Tankstelle ändert",
-    "link": "https://www.tagesschau.de/wirtschaft/verbraucher/tankpreisdeckel-faq-100.html",
-    "quelle": "tagesschau Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "de",
-    "zeit": "2026-12-11T11:32:04+00:00",
-    "text": "Der Bundestag hat die Einführung eines Spritpreisdeckels beschlossen. Außerdem soll zum Jahreswechsel die 12-Uhr-Regel für Tankstellen abgeschafft werden. Was Verbraucherinnen und Verbraucher wissen müssen.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Der Bundestag hat die Einführung eines Spritpreisdeckels beschlossen.",
-    "titel_de": "Spritpreisdeckel kommt - was sich an der Tankstelle ändert",
-    "kurz_de": "Der Bundestag hat die Einführung eines Spritpreisdeckels beschlossen."
-   },
-   {
-    "titel": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-    "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "en",
-    "zeit": "2026-12-11T11:15:53+00:00",
-    "text": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-    "tags": [
-     "Regulierung",
-     "KI/Chips"
-    ],
-    "wichtig": 2,
-    "kurz": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-    "titel_de": "Huang sagt, Nvidia werde das Vertriebsmodell für Chips aufgrund von Bedenken hinsichtlich Schmuggel überarbeiten",
-    "kurz_de": "Huangs Äußerungen gegenüber den US-Gesetzgebern kommen nur wenige Tage, nachdem er zugegeben hat, dass die KI-Chips des Unternehmens nach China geschmuggelt wurden, was die Besorgnis über die nationale Sicherheit verstärkt."
-   },
-   {
-    "titel": "Bitcoin von Ledger gestohlen? Entwickler warnt vor möglicher Lücke bei Taproot",
-    "link": "https://www.btc-echo.de/news/bitcoin-von-ledger-gestohlen-entwickler-warnt-vor-luecke-242400/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-11T11:12:00+00:00",
-    "text": "Ein möglicher Softwarefehler bei Ledger könnte die privaten Schlüssel bestimmter Bitcoin-Adressen offenlegen. Der Hardware Wallet-Hersteller hat die Sicherheitslücke bislang nicht bestätigt. Source: BTC-ECHO BTC-ECHO",
-    "tags": [
-     "Hack/Betrug"
-    ],
-    "wichtig": 1,
-    "kurz": "Ein möglicher Softwarefehler bei Ledger könnte die privaten Schlüssel bestimmter Bitcoin-Adressen offenlegen.",
-    "titel_de": "Bitcoin von Ledger gestohlen? Entwickler warnt vor möglicher Lücke bei Taproot",
-    "kurz_de": "Ein möglicher Softwarefehler bei Ledger könnte die privaten Schlüssel bestimmter Bitcoin-Adressen offenlegen."
-   },
-   {
-    "titel": "THORChain proposal offers nodes a way to turn away illicit funds",
-    "link": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-11T11:08:00+00:00",
-    "text": "THORChain node operators could screen wallets linked to illicit activity without changing consensus rules, but doing so could reduce their rewards.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "THORChain node operators could screen wallets linked to illicit activity without changing consensus rules, but doing so could reduce their rewards."
-   },
-   {
-    "titel": "Krypto-Anleger in Sorge: Wie sich Coinbase und Co. gegen Quantencomputer wappnen",
-    "link": "https://www.btc-echo.de/news/krypto-anleger-in-sorge-wie-sich-coinbase-und-co-gegen-quantencomputer-wappnen-242375/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-11T10:30:00+00:00",
-    "text": "Noch stellen Quantencomputer keine unmittelbare Bedrohung für Kryptowährungen dar. Zahlreiche Branchenvertreter wollen jedoch nicht erst handeln, wenn es so weit ist. Source: BTC-ECHO BTC-ECHO",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Noch stellen Quantencomputer keine unmittelbare Bedrohung für Kryptowährungen dar.",
-    "titel_de": "Krypto-Anleger in Sorge: Wie sich Coinbase und Co. gegen Quantencomputer wappnen",
-    "kurz_de": "Noch stellen Quantencomputer keine unmittelbare Bedrohung für Kryptowährungen dar."
-   },
-   {
-    "titel": "Update Wirtschaft vom 11.12.2026",
-    "link": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1699450.html",
-    "quelle": "tagesschau Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "de",
-    "zeit": "2026-12-11T10:29:16+00:00",
-    "text": "Update Wirtschaft vom 11.12.2026",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Update Wirtschaft vom 11.12.2026",
-    "titel_de": "Update Wirtschaft vom 11.12.2026",
-    "kurz_de": "Update Wirtschaft vom 11.12.2026"
-   },
-   {
-    "titel": "UK economy stalls in October but overall growth robust",
-    "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "en",
-    "zeit": "2026-12-11T10:07:51+00:00",
-    "text": "The economy failed to grow in October, which was weaker than analysts had expected.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The economy failed to grow in October, which was weaker than analysts had expected."
-   },
-   {
-    "titel": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
-    "link": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-11T10:02:35+00:00",
-    "text": "Blockchain.com joins Luno and Quidax among the first crypto exchanges to secure full registration from Nigeria’s Securities and Exchange Commission.",
-    "tags": [
-     "Regulierung",
-     "Zinsen/Wirtschaft"
-    ],
-    "wichtig": 3,
-    "kurz": "Blockchain.com joins Luno and Quidax among the first crypto exchanges to secure full registration from Nigeria’s Securities and Exchange Commission."
    }
   ]
  },
  "etfs": {
-  "stand": "2026-12-13T03:08:42+00:00",
+  "stand": "2026-12-13T17:41:37+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
