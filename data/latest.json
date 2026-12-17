@@ -1,48 +1,355 @@
 {
- "erzeugt": "2026-12-17T01:31:18+00:00",
+ "erzeugt": "2026-12-17T07:46:20+00:00",
  "kurse": {
-  "stand": "2026-12-17T01:31:18+00:00",
+  "stand": "2026-12-17T07:46:20+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 41800,
-    "aend24": 1.07765,
-    "aend7": -12.0853,
-    "aend1y": -49.4627,
-    "marktkap": 841192051931,
-    "volumen": 31293675803
+    "preis": 42330,
+    "aend24": 2.25704,
+    "aend7": -7.3854,
+    "aend1y": -47.9373,
+    "marktkap": 851857590046,
+    "volumen": 31071032230
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1292.43,
-    "aend24": 0.27282,
-    "aend7": -9.3459,
-    "aend1y": -53.7207,
-    "marktkap": 158073220920,
-    "volumen": 9515535038
+    "preis": 1317.98,
+    "aend24": 1.50869,
+    "aend7": -4.9525,
+    "aend1y": -52.1477,
+    "marktkap": 161204085829,
+    "volumen": 9801896883
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 51.12,
-    "aend24": -0.11652,
-    "aend7": -12.738,
-    "aend1y": -57.8471,
-    "marktkap": 30443243299,
-    "volumen": 1954184268
+    "preis": 52.56,
+    "aend24": 1.51911,
+    "aend7": -8.0782,
+    "aend1y": -56.1883,
+    "marktkap": 31307264996,
+    "volumen": 1998661919
    }
   ]
  },
  "news": {
-  "stand": "2026-12-17T01:31:32+00:00",
+  "stand": "2026-12-17T07:46:34+00:00",
   "quelle": "Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
+   {
+    "titel": "Trump vetoes Epstein files bill minutes before deadline",
+    "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-17T07:32:21+00:00",
+    "text": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+    "tags": [
+     "Prominente",
+     "Regulierung"
+    ],
+    "wichtig": 2,
+    "kurz": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+    "titel_de": "Trump legt Veto gegen das Gesetz zu den Epstein-Akten wenige Minuten vor Ablauf der Frist ein",
+    "kurz_de": "Der Gesetzentwurf wäre zu einem Gesetz geworden, das seine Regierung dazu verpflichtet hätte, weitere Akten im Zusammenhang mit dem verstorbenen Sexualstraftäter freizugeben."
+   },
+   {
+    "titel": "India’s Reliance Joins $7.5 Billion Oil Project in Venezuela",
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Reliance-Joins-75-Billion-Oil-Project-in-Venezuela.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-17T07:30:00+00:00",
+    "text": "India’s Reliance has joined ONGC, Spanish Repsol and Venezuela’s PDVSA in a large-scale oil project in the Orinoco Belt. The Petrocarabobo project, which spans two heavy oil blocks in the Orinoco Belt, currently produces some 7,000 barrels…",
+    "tags": [
+     "Rohstoffe"
+    ],
+    "wichtig": 1,
+    "kurz": "India’s Reliance has joined ONGC, Spanish Repsol and Venezuela’s PDVSA in a large-scale oil project in the Orinoco Belt."
+   },
+   {
+    "titel": "Bundestag stimmt über Änderungen im Mietrecht ab",
+    "link": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html",
+    "quelle": "tagesschau Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "de",
+    "zeit": "2026-12-17T06:53:26+00:00",
+    "text": "Der Bundestag will heute ein Reformpaket für einen besseren Mieterschutz beschließen. Vorgesehen sind etwa strengere Regeln für Indexmieten, Kurzzeit-Mietverträge und die Vermietung möbilierter Wohnungen.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Der Bundestag will heute ein Reformpaket für einen besseren Mieterschutz beschließen.",
+    "titel_de": "Bundestag stimmt über Änderungen im Mietrecht ab",
+    "kurz_de": "Der Bundestag will heute ein Reformpaket für einen besseren Mieterschutz beschließen."
+   },
+   {
+    "titel": "Bitcoin erholt sich: Strategy-CEO bekräftigt Vier-Jahres-Zyklus",
+    "link": "https://www.btc-echo.de/news/bitcoin-erholt-sich-strategy-ceo-bekraeftigt-vier-jahres-zyklus-242662/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-17T06:50:28+00:00",
+    "text": "Bitcoin erholt sich über Nacht auf 45.000 US-Dollar, doch die Angst bleibt. Aus diesem Grund könnte Strategy auf knapp 1.900 Dollar steigen. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Bitcoin erholt sich über Nacht auf 45.000 US-Dollar, doch die Angst bleibt.",
+    "titel_de": "Bitcoin erholt sich: Strategy-CEO bekräftigt Vier-Jahres-Zyklus",
+    "kurz_de": "Bitcoin erholt sich über Nacht auf 45.000 US-Dollar, doch die Angst bleibt."
+   },
+   {
+    "titel": "Marktbericht: Gute Vorgaben für den DAX von der Wall Street",
+    "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
+    "quelle": "tagesschau Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "de",
+    "zeit": "2026-12-17T06:47:59+00:00",
+    "text": "Die Halbleiterbranche bestimmt weiter das Börsengeschehen. Gute Prognosen und neue Kooperationen haben in den USA zu einer Erholung der wichtigen Indizes geführt. Das verspricht Auftrieb für den DAX.",
+    "tags": [
+     "Zinsen/Wirtschaft",
+     "KI/Chips"
+    ],
+    "wichtig": 2,
+    "kurz": "Die Halbleiterbranche bestimmt weiter das Börsengeschehen.",
+    "titel_de": "Marktbericht: Gute Vorgaben für den DAX von der Wall Street",
+    "kurz_de": "Die Halbleiterbranche bestimmt weiter das Börsengeschehen."
+   },
+   {
+    "titel": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+    "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "en",
+    "zeit": "2026-12-17T06:22:05+00:00",
+    "text": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+    "tags": [
+     "Prominente",
+     "Zinsen/Wirtschaft"
+    ],
+    "wichtig": 2,
+    "kurz": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+    "titel_de": "Indien und die EU unterzeichnen das „Mutter aller Abkommen“, während Trump den Welthandel umgestaltet",
+    "kurz_de": "Indien und die EU unterzeichnen ein bahnbrechendes Handelsabkommen, das Märkte öffnet und die Beziehungen inmitten von Trumps globalen Zollkriegen neu gestaltet."
+   },
+   {
+    "titel": "Here’s what happened in crypto today",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-17T06:00:00+00:00",
+    "text": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "tags": [
+     "Regulierung"
+    ],
+    "wichtig": 1,
+    "kurz": "Need to know what happened in crypto today?"
+   },
+   {
+    "titel": "Wie Saarlouis ein Jahr nach dem Ende von Ford dasteht",
+    "link": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-saarlouis-120.html",
+    "quelle": "tagesschau Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "de",
+    "zeit": "2026-12-17T05:58:00+00:00",
+    "text": "Was in Köln angekündigt wurde, ist in Saarlouis Realität: Dort hat Ford vor einem Jahr die Autoproduktion eingestellt. Welche Folgen hat das für den Arbeitsmarkt und für die Stadt? Von Jimmy Both und Lars Ohlinger.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Was in Köln angekündigt wurde, ist in Saarlouis Realität: Dort hat Ford vor einem Jahr die Autoproduktion eingestellt.",
+    "titel_de": "Wie Saarlouis ein Jahr nach dem Ende von Ford dasteht",
+    "kurz_de": "Was in Köln angekündigt wurde, ist in Saarlouis Realität: Dort hat Ford vor einem Jahr die Autoproduktion eingestellt."
+   },
+   {
+    "titel": "Oil Prices Rise as Tanker Attacks Overshadow Glut Fears",
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Tanker-Attacks-Overshadow-Glut-Fears.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-17T05:40:00+00:00",
+    "text": "Crude oil prices moved higher today, extending gains made earlier this week as the now-daily reports of tanker attacks in the Persian Gulf caught the attention of market participants and drew it away from glut predictions. At the time of w…",
+    "tags": [
+     "Krieg/Konflikt",
+     "Rohstoffe"
+    ],
+    "wichtig": 3,
+    "kurz": "Crude oil prices moved higher today, extending gains made earlier this week as the now-daily reports of tanker attacks in the Persian Gulf caught the attention of market participants and drew it away…",
+    "titel_de": "Ölpreise steigen, da Angriffe auf Tanker die Befürchtungen über ein Überangebot in den Schatten stellen",
+    "kurz_de": "Die Rohölpreise sind heute gestiegen und haben die Anfang der Woche erzielten Gewinne ausgebaut, da die inzwischen täglichen Berichte über Angriffe auf Tanker im Persischen Golf die Aufmerksamkeit der Marktteilnehmer auf sich zogen und sie von …"
+   },
+   {
+    "titel": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+    "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-17T05:14:29+00:00",
+    "text": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly."
+   },
+   {
+    "titel": "Missbrauch von Kassenleistungen: Teure Geschenke",
+    "link": "https://www.tagesschau.de/investigativ/ndr-wdr/pflegeboxen-krankenkassen-100.html",
+    "quelle": "tagesschau Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "de",
+    "zeit": "2026-12-17T05:00:47+00:00",
+    "text": "Dubiose Firmen schicken Bettauflagen und andere Hilfsmittel an Pflegebedürftige - auf Kosten der Krankenkassen. Das Modell lädt ein zum Betrug. Nach Recherchen von NDR, WDR und SZ zahlen die Kassen dafür in diesem Jahr rund 720 Millionen E…",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Dubiose Firmen schicken Bettauflagen und andere Hilfsmittel an Pflegebedürftige - auf Kosten der Krankenkassen.",
+    "titel_de": "Missbrauch von Kassenleistungen: Teure Geschenke",
+    "kurz_de": "Dubiose Firmen schicken Bettauflagen und andere Hilfsmittel an Pflegebedürftige - auf Kosten der Krankenkassen."
+   },
+   {
+    "titel": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
+    "link": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
+    "quelle": "tagesschau Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "de",
+    "zeit": "2026-12-17T05:00:28+00:00",
+    "text": "Vier Menschen aus Peru reichen in dieser Woche eine neue Klimaklage gegen RWE ein. Sie fordern, dass der Energiekonzern für den Schutz vor einer möglichen Flutkatastrophe durch einen Gletschersee zahlen muss. Von Janina Schreiber.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Vier Menschen aus Peru reichen in dieser Woche eine neue Klimaklage gegen RWE ein.",
+    "titel_de": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
+    "kurz_de": "Vier Menschen aus Peru reichen in dieser Woche eine neue Klimaklage gegen RWE ein."
+   },
+   {
+    "titel": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+    "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-17T04:43:02+00:00",
+    "text": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
+   },
+   {
+    "titel": "Während Bitcoin noch diskutiert: Zcash rüstet sich gegen Quantencomputer",
+    "link": "https://www.btc-echo.de/news/waehrend-bitcoin-noch-diskutiert-zcash-ruestet-sich-gegen-quantencomputer-242659/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-17T03:30:00+00:00",
+    "text": "Mit Bonsai bekommt Zcash erstmals quantensichere Adressen. Für die anonymen Coins gilt das aber noch nicht. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Mit Bonsai bekommt Zcash erstmals quantensichere Adressen.",
+    "titel_de": "Während Bitcoin noch diskutiert: Zcash rüstet sich gegen Quantencomputer",
+    "kurz_de": "Mit Bonsai bekommt Zcash erstmals quantensichere Adressen."
+   },
+   {
+    "titel": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+    "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "en",
+    "zeit": "2026-12-17T03:28:01+00:00",
+    "text": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+    "tags": [
+     "Prominente",
+     "Krieg/Konflikt",
+     "KI/Chips"
+    ],
+    "wichtig": 3,
+    "kurz": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+    "titel_de": "Microsoft und Amazon treten Trumps KI-Pakt bei, während der Tech-Chef vor zunehmenden Cyberangriffen warnt",
+    "kurz_de": "Microsoft-Präsident Brad Smith sagte der BBC, dass die Technologiebranche „mit Cyberangriffen zu kämpfen hat“."
+   },
+   {
+    "titel": "“Wir wollen DeFi in den Mainstream bringen”: Coinbase über Regulierung und Selbstverwahrung",
+    "link": "https://www.btc-echo.de/news/wir-wollen-defi-in-den-mainstream-bringen-coinbase-ueber-regulierung-und-selbstverwahrung-242651/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-17T03:00:00+00:00",
+    "text": "Coinbase will zum Tor für dezentrale Anwendungen werden. Was Europa dafür ändern muss, verrät Roeland Van der Stappen im Interview. Source: BTC-ECHO BTC-ECHO",
+    "tags": [
+     "Regulierung"
+    ],
+    "wichtig": 1,
+    "kurz": "Coinbase will zum Tor für dezentrale Anwendungen werden.",
+    "titel_de": "“Wir wollen DeFi in den Mainstream bringen”: Coinbase über Regulierung und Selbstverwahrung",
+    "kurz_de": "Coinbase will zum Tor für dezentrale Anwendungen werden."
+   },
+   {
+    "titel": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+    "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "en",
+    "zeit": "2026-12-17T02:23:09+00:00",
+    "text": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+    "tags": [
+     "Prominente",
+     "KI/Chips"
+    ],
+    "wichtig": 2,
+    "kurz": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+    "titel_de": "Die wichtigsten Fragen, mit denen der US-Handelsminister Lutnick im Zusammenhang mit dem Nvidia-Skandal konfrontiert werden könnte",
+    "kurz_de": "Es wird erwartet, dass die Senatoren Lutnick, einen engen Verbündeten von Trump, darauf ansprechen werden, wann sein Ministerium zum ersten Mal davon Kenntnis erlangt hat, dass die fortschrittlichen Chips von Nvidia nach China gelangten."
+   },
+   {
+    "titel": "Former Bachelor Australia star pleads guilty to strangling wife",
+    "link": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-17T02:00:49+00:00",
+    "text": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences."
+   },
+   {
+    "titel": "Two catchy songs, one familiar tune and a $10m dispute",
+    "link": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-17T01:51:07+00:00",
+    "text": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use his song Somebody That I Used to Know.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use his song Somebody That I Used to Know."
+   },
+   {
+    "titel": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+    "link": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-17T01:42:43+00:00",
+    "text": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021."
+   },
+   {
+    "titel": "Young Africans hired to play video games for Chinese players",
+    "link": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-17T01:28:36+00:00",
+    "text": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Delta Force players in China pay young African gamers to play the boring bits of the game."
+   },
    {
     "titel": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
     "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
@@ -58,20 +365,6 @@
     "kurz": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause."
    },
    {
-    "titel": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-    "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-17T01:00:52+00:00",
-    "text": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 1,
-    "kurz": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
-   },
-   {
     "titel": "Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada’s GDP by 7.3%",
     "link": "https://oilprice.com/Energy/Crude-Oil/Doubling-Oil-Exports-Could-Add-837000-Jobs-and-Boost-Canadas-GDP-by-73.html",
     "quelle": "OilPrice",
@@ -85,6 +378,20 @@
     ],
     "wichtig": 2,
     "kurz": "Canada’s growing crude oil production and exports, the expanding foothold on Asian markets, and the new federally backed 1-million-barrels-per-day pipeline to the West Coast have prompted economists…"
+   },
+   {
+    "titel": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+    "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-17T00:59:09+00:00",
+    "text": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+    "tags": [
+     "Prominente"
+    ],
+    "wichtig": 1,
+    "kurz": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders."
    },
    {
     "titel": "SEC staff says certain DeFi lending activities don’t require registration",
@@ -238,20 +545,6 @@
     "kurz": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\"."
    },
    {
-    "titel": "Here’s what happened in crypto today",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-16T22:18:37+00:00",
-    "text": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 1,
-    "kurz": "Need to know what happened in crypto today?"
-   },
-   {
     "titel": "Latvian security guard jailed for spying for Russia",
     "link": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
@@ -322,7 +615,7 @@
     "kurz": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month."
    },
    {
-    "titel": "New BBC licence fee plan for every household set out by culture secretary",
+    "titel": "New BBC £150 licence fee plan for every household set out by culture secretary",
     "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Wirtschaft",
     "bereich": "Wirtschaft",
@@ -647,22 +940,6 @@
     "kurz": "For the first time since 2018, Argentina's state-run YPF is considering importing crude oil, because Vaca Muerta's record shale output is light oil and the heavy crude its refineries were built to ru…"
    },
    {
-    "titel": "Marktbericht: Wo bleibt die Weihnachtsrally?",
-    "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-ezb-100.html",
-    "quelle": "tagesschau Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "de",
-    "zeit": "2026-12-16T17:15:11+00:00",
-    "text": "Zins- und KI-Sorgen drücken weiter auf die Stimmung am Aktienmarkt. Eine Weihnachtsrally ist damit weiter nicht in Sicht. Der DAX fiel vor dem morgigen Zinsentscheid der EZB weiter zurück.",
-    "tags": [
-     "Zinsen/Wirtschaft"
-    ],
-    "wichtig": 1,
-    "kurz": "Zins- und KI-Sorgen drücken weiter auf die Stimmung am Aktienmarkt.",
-    "titel_de": "Marktbericht: Wo bleibt die Weihnachtsrally?",
-    "kurz_de": "Zins- und KI-Sorgen drücken weiter auf die Stimmung am Aktienmarkt."
-   },
-   {
     "titel": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
     "link": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
     "quelle": "Decrypt",
@@ -817,20 +1094,6 @@
     "kurz": "Crude oil inventories in the United States saw a decrease of 2.1 million barrels during the week ending December 11, according to new data from the U.S."
    },
    {
-    "titel": "India’s Crude Oil Imports Slump 16% to Three-Month Low",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Crude-Oil-Imports-Slump-16-to-Three-Month-Low.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-16T15:30:00+00:00",
-    "text": "India’s crude oil imports slumped by 16% in November from October, government data showed on Wednesday, as high October crude prices deterred purchases. Total crude oil imports in India dropped to 19.65 million tons, or about 4.8 million b…",
-    "tags": [
-     "Rohstoffe"
-    ],
-    "wichtig": 1,
-    "kurz": "India’s crude oil imports slumped by 16% in November from October, government data showed on Wednesday, as high October crude prices deterred purchases."
-   },
-   {
     "titel": "EU und Indien unterzeichnen Freihandelsabkommen",
     "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
     "quelle": "tagesschau Wirtschaft",
@@ -859,18 +1122,6 @@
     "kurz_de": "Ein Fehler in Ledgers Kaspa-App machte private Schlüssel berechenbar."
    },
    {
-    "titel": "BP Shares Sink as New CEO Unveils Major Strategic Overhaul",
-    "link": "https://oilprice.com/Energy/Energy-General/BP-Shares-Sink-as-New-CEO-Unveils-Major-Strategic-Overhaul.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-16T15:00:00+00:00",
-    "text": "BP’s shares slumped on Tuesday after the energy major laid out plans to double down on its cost-cutting agenda and halve its borrowing in a new strategic overhaul. At a capital markets day in New York, chief executive Meg O’Neill vowed to…",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "BP’s shares slumped on Tuesday after the energy major laid out plans to double down on its cost-cutting agenda and halve its borrowing in a new strategic overhaul."
-   },
-   {
     "titel": "Agentic Payment ist jetzt live auf BTC‑ECHO – so funktioniert es",
     "link": "https://www.btc-echo.de/news/agentic-payment-ist-jetzt-live-auf-btc-echo-so-funktioniert-es-242262/",
     "quelle": "BTC-ECHO",
@@ -883,20 +1134,6 @@
     "kurz": "Ab sofort können KI-Agenten BTC-ECHO lesen und für Plus+-Inhalte selbst bezahlen.",
     "titel_de": "Agentic Payment ist jetzt live auf BTC‑ECHO – so funktioniert es",
     "kurz_de": "Ab sofort können KI-Agenten BTC-ECHO lesen und für Plus+-Inhalte selbst bezahlen."
-   },
-   {
-    "titel": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-    "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "en",
-    "zeit": "2026-12-16T14:30:12+00:00",
-    "text": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-    "tags": [
-     "KI/Chips"
-    ],
-    "wichtig": 1,
-    "kurz": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China."
    },
    {
     "titel": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
@@ -1072,235 +1309,11 @@
     ],
     "wichtig": 0,
     "kurz": "UK inflation rose in September, pushed up by higher petrol and diesel prices."
-   },
-   {
-    "titel": "Pensionen im Öffentlichen Dienst steigen um 4,7 Prozent",
-    "link": "https://www.tagesschau.de/wirtschaft/finanzen/pensionen-anstieg-mehr-pensionaere-100.html",
-    "quelle": "tagesschau Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "de",
-    "zeit": "2026-12-16T12:21:52+00:00",
-    "text": "Die Pensionen im Öffentlichen Dienst sind in diesem Jahr gestiegen. Das durchschnittliche Ruhegehalt war rund 4,7 Prozent höher als vor Jahresfrist. Zugleich stieg die Zahl von Ruheständlern im Staatsdienst.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 1,
-    "kurz": "Die Pensionen im Öffentlichen Dienst sind in diesem Jahr gestiegen.",
-    "titel_de": "Pensionen im Öffentlichen Dienst steigen um 4,7 Prozent",
-    "kurz_de": "Die Pensionen im Öffentlichen Dienst sind in diesem Jahr gestiegen."
-   },
-   {
-    "titel": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-    "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "en",
-    "zeit": "2026-12-16T12:01:59+00:00",
-    "text": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The parent company of the High Street retailers said an unauthorised third party accessed its systems."
-   },
-   {
-    "titel": "Großbritannien: BBC soll nach deutschem Vorbild finanziert werden",
-    "link": "https://www.tagesschau.de/ausland/europa/grossbritannien-bbc-finanzierung-100.html",
-    "quelle": "tagesschau Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "de",
-    "zeit": "2026-12-16T11:59:54+00:00",
-    "text": "Die britische Regierung hat Änderungen bei der Finanzierung der öffentlich-rechtlichen Rundfunkanstalt BBC angekündigt. Künftig soll jeder Haushalt im Vereinigten Königreich einen Beitrag zahlen.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Die britische Regierung hat Änderungen bei der Finanzierung der öffentlich-rechtlichen Rundfunkanstalt BBC angekündigt.",
-    "titel_de": "Großbritannien: BBC soll nach deutschem Vorbild finanziert werden",
-    "kurz_de": "Die britische Regierung hat Änderungen bei der Finanzierung der öffentlich-rechtlichen Rundfunkanstalt BBC angekündigt."
-   },
-   {
-    "titel": "'Agonising wait' for families of miners trapped in India's West Bengal",
-    "link": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-16T11:44:47+00:00",
-    "text": "The BBC's South Asia correspondent Azadeh Moshiri reports from the scene as rescuers try to reach the remaining trapped miners.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The BBC's South Asia correspondent Azadeh Moshiri reports from the scene as rescuers try to reach the remaining trapped miners."
-   },
-   {
-    "titel": "Krypto und Vermögensberatung: Worüber 50 Experten in Frankfurt diskutieren",
-    "link": "https://www.btc-echo.de/news/krypto-und-vermoegensberatung-worueber-50-experten-in-frankfurt-diskutieren-242623/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-16T11:21:16+00:00",
-    "text": "Mehr als 200 Investoren und Finanzexperten kommen im Februar 2027 in Frankfurt zusammen. Beim Forum für Digitale Vermögenswerte geht es um die Zukunft der Vermögensberatung. Source: BTC-ECHO BTC-ECHO",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Mehr als 200 Investoren und Finanzexperten kommen im Februar 2027 in Frankfurt zusammen.",
-    "titel_de": "Krypto und Vermögensberatung: Worüber 50 Experten in Frankfurt diskutieren",
-    "kurz_de": "Mehr als 200 Investoren und Finanzexperten kommen im Februar 2027 in Frankfurt zusammen."
-   },
-   {
-    "titel": "Gender Pay Gap 2026 leicht verringert",
-    "link": "https://www.tagesschau.de/wirtschaft/finanzen/gender-pay-gap-gesunken-100.html",
-    "quelle": "tagesschau Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "de",
-    "zeit": "2026-12-16T11:05:05+00:00",
-    "text": "Die sogenannte Gender Pay Gap ist 2026 etwas kleiner geworden. Im unteren Lohnsegment ist der Abstand gering, während bei den Spitzenposten Frauen im Schnitt deutlich weniger verdienen als Männer.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Die sogenannte Gender Pay Gap ist 2026 etwas kleiner geworden.",
-    "titel_de": "Gender Pay Gap 2026 leicht verringert",
-    "kurz_de": "Die sogenannte Gender Pay Gap ist 2026 etwas kleiner geworden."
-   },
-   {
-    "titel": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
-    "link": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-16T10:26:07+00:00",
-    "text": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.",
-    "tags": [],
-    "wichtig": 1,
-    "kurz": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation."
-   },
-   {
-    "titel": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-    "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-16T10:05:34+00:00",
-    "text": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026."
-   },
-   {
-    "titel": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-    "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-16T10:02:36+00:00",
-    "text": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-    "tags": [
-     "Prominente",
-     "Regulierung",
-     "Krieg/Konflikt",
-     "KI/Chips"
-    ],
-    "wichtig": 2,
-    "kurz": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-    "titel_de": "Trump beendet den G20-Gipfel mit der Aussage, Putin wolle eine Einigung, Selenskyj jedoch nicht",
-    "kurz_de": "Zum Ende der zweitägigen Veranstaltung dominierte die Ukraine die Diskussionen, aber es gab nur geringe Fortschritte bei der Regulierung der KI."
-   },
-   {
-    "titel": "37 Milliarden in DeFi-Krediten: Parallelen zur Finanzkrise von 2008?",
-    "link": "https://www.btc-echo.de/news/37-milliarden-in-defi-krediten-parallelen-zur-finanzkrise-von-2008-242538/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-16T10:00:00+00:00",
-    "text": "Auf DeFi-Plattformen stehen Kredite über 37 Milliarden US-Dollar aus. Viele davon ruhen auf Sicherheiten, die selbst auf Pump gekauft sind. Source: BTC-ECHO BTC-ECHO",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Auf DeFi-Plattformen stehen Kredite über 37 Milliarden US-Dollar aus.",
-    "titel_de": "37 Milliarden in DeFi-Krediten: Parallelen zur Finanzkrise von 2008?",
-    "kurz_de": "Auf DeFi-Plattformen stehen Kredite über 37 Milliarden US-Dollar aus."
-   },
-   {
-    "titel": "Bitcoin-Prognose 2027: Warum Analysten wieder mit über 100.000 US-Dollar rechnen",
-    "link": "https://www.btc-echo.de/news/bitcoin-prognose-2027-warum-analysten-wieder-mit-ueber-100-000-us-dollar-rechnen-242598/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-16T09:55:59+00:00",
-    "text": "Ist der nächste Bitcoin-Bullenmarkt näher, als viele Anleger denken? Der Schweizer Krypto-Dienstleister Bitcoin Suisse sieht einige Parallelen zu vergangenen Marktzyklen. Source: BTC-ECHO BTC-ECHO",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Ist der nächste Bitcoin-Bullenmarkt näher, als viele Anleger denken?",
-    "titel_de": "Bitcoin-Prognose 2027: Warum Analysten wieder mit über 100.000 US-Dollar rechnen",
-    "kurz_de": "Ist der nächste Bitcoin-Bullenmarkt näher, als viele Anleger denken?"
-   },
-   {
-    "titel": "Update Wirtschaft vom 16.12.2026",
-    "link": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1702112.html",
-    "quelle": "tagesschau Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "de",
-    "zeit": "2026-12-16T09:16:27+00:00",
-    "text": "Update Wirtschaft vom 16.12.2026",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Update Wirtschaft vom 16.12.2026",
-    "titel_de": "Update Wirtschaft vom 16.12.2026",
-    "kurz_de": "Update Wirtschaft vom 16.12.2026"
-   },
-   {
-    "titel": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-    "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "en",
-    "zeit": "2026-12-16T09:11:30+00:00",
-    "text": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-    "tags": [
-     "Zinsen/Wirtschaft"
-    ],
-    "wichtig": 1,
-    "kurz": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said."
-   },
-   {
-    "titel": "Krypto-Schlüssel ohne Quantencomputer geknackt: Was Anleger jetzt wissen müssen",
-    "link": "https://www.btc-echo.de/news/krypto-schluessel-ohne-quantencomputer-geknackt-was-anleger-jetzt-wissen-muessen-242585/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-16T09:00:00+00:00",
-    "text": "Um an private Bitcoin-Schlüssel zu gelangen, braucht es nicht unbedingt einen Quantencomputer. Wie deutsche Wissenschaftler eine bereits seit Jahren bekannte Schwachstelle ausnutzen konnten. Source: BTC-ECHO BTC-ECHO",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Um an private Bitcoin-Schlüssel zu gelangen, braucht es nicht unbedingt einen Quantencomputer.",
-    "titel_de": "Krypto-Schlüssel ohne Quantencomputer geknackt: Was Anleger jetzt wissen müssen",
-    "kurz_de": "Um an private Bitcoin-Schlüssel zu gelangen, braucht es nicht unbedingt einen Quantencomputer."
-   },
-   {
-    "titel": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-    "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-16T08:43:09+00:00",
-    "text": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom."
-   },
-   {
-    "titel": "Nvidia-Chef Huang räumt Berichten zufolge weitere Affären ein",
-    "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-huang-weitere-affaeren-100.html",
-    "quelle": "tagesschau Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "de",
-    "zeit": "2026-12-16T08:25:27+00:00",
-    "text": "Nvidia-Chef Jensen Huang soll laut Medienberichten vor dem US-Geheimdienst-Ausschuss weitere Affären eingeräumt haben. US-Präsident Trump sagte, die Situation habe der amerikanischen Wirtschaft geschadet.",
-    "tags": [
-     "Prominente",
-     "KI/Chips"
-    ],
-    "wichtig": 2,
-    "kurz": "Nvidia-Chef Jensen Huang soll laut Medienberichten vor dem US-Geheimdienst-Ausschuss weitere Affären eingeräumt haben.",
-    "titel_de": "Nvidia-Chef Huang räumt Berichten zufolge weitere Affären ein",
-    "kurz_de": "Nvidia-Chef Jensen Huang soll laut Medienberichten vor dem US-Geheimdienst-Ausschuss weitere Affären eingeräumt haben."
    }
   ]
  },
  "etfs": {
-  "stand": "2026-12-17T01:31:43+00:00",
+  "stand": "2026-12-17T07:46:44+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
