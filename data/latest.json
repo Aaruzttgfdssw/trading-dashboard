@@ -1,48 +1,119 @@
 {
- "erzeugt": "2026-12-19T18:43:09+00:00",
+ "erzeugt": "2026-12-19T21:43:34+00:00",
  "kurse": {
-  "stand": "2026-12-19T18:43:09+00:00",
+  "stand": "2026-12-19T21:43:35+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 43842,
-    "aend24": 2.31134,
-    "aend7": -2.423,
-    "aend1y": -46.7606,
-    "marktkap": 882287220442,
-    "volumen": 20941123488
+    "preis": 44229,
+    "aend24": 3.41047,
+    "aend7": -1.6634,
+    "aend1y": -46.5226,
+    "marktkap": 890051627293,
+    "volumen": 20231493693
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1442.71,
-    "aend24": 2.67038,
-    "aend7": 5.2696,
-    "aend1y": -48.0886,
-    "marktkap": 176468911888,
-    "volumen": 9196024222
+    "preis": 1462.38,
+    "aend24": 3.94056,
+    "aend7": 5.7988,
+    "aend1y": -48.1027,
+    "marktkap": 178856861077,
+    "volumen": 8902400144
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 55.83,
-    "aend24": 3.3182,
-    "aend7": 2.7996,
-    "aend1y": -52.5039,
-    "marktkap": 33260560310,
-    "volumen": 2730815882
+    "preis": 56.47,
+    "aend24": 4.95819,
+    "aend7": 3.8518,
+    "aend1y": -52.5597,
+    "marktkap": 33640161780,
+    "volumen": 2580911694
    }
   ]
  },
  "news": {
-  "stand": "2026-12-19T18:43:23+00:00",
+  "stand": "2026-12-19T21:43:48+00:00",
   "quelle": "Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
+   {
+    "titel": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-19T20:38:17+00:00",
+    "text": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+    "tags": [
+     "Prominente"
+    ],
+    "wichtig": 1,
+    "kurz": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife."
+   },
+   {
+    "titel": "MIT Is Testing Additives That Could Stretch U.S. Uranium Fuel Further",
+    "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/MIT-Is-Testing-Additives-That-Could-Stretch-US-Uranium-Fuel-Further.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-19T20:00:00+00:00",
+    "text": "The Trump administration’s goal to “produce lasting American dominance in the global nuclear energy market” faces a major catch-22. As the nuclear power sector grows, so too does its demand for enriched nuclear fuel – nearly all of which c…",
+    "tags": [
+     "Prominente",
+     "Rohstoffe"
+    ],
+    "wichtig": 2,
+    "kurz": "The Trump administration’s goal to “produce lasting American dominance in the global nuclear energy market” faces a major catch-22."
+   },
+   {
+    "titel": "Wasserstoff statt Diesel im Bus - rechnet sich das?",
+    "link": "https://www.tagesschau.de/wirtschaft/energie/oepnv-wasserstoff-100.html",
+    "quelle": "tagesschau Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "de",
+    "zeit": "2026-12-19T19:27:47+00:00",
+    "text": "Die hohen Spritpreise treiben auch die Kosten im Nahverkehr in die Höhe. Ein Brandenburger Landkreis hofft auf neue, klimafreundliche Wasserstoff-Busse. Doch lohnt sich der Umstieg wirklich? Von Tom Garus und Phillip Manske.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Die hohen Spritpreise treiben auch die Kosten im Nahverkehr in die Höhe.",
+    "titel_de": "Wasserstoff statt Diesel im Bus - rechnet sich das?",
+    "kurz_de": "Die hohen Spritpreise treiben auch die Kosten im Nahverkehr in die Höhe."
+   },
+   {
+    "titel": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+    "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-19T19:12:38+00:00",
+    "text": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies."
+   },
+   {
+    "titel": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+    "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-19T19:07:20+00:00",
+    "text": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+    "tags": [
+     "Rohstoffe"
+    ],
+    "wichtig": 1,
+    "kurz": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days."
+   },
    {
     "titel": "Sunlight Recycling Trick Could Dent China's Metals Grip",
     "link": "https://oilprice.com/Energy/Energy-General/Sunlight-Recycling-Trick-Could-Dent-Chinas-Metals-Grip.html",
@@ -340,18 +411,6 @@
     "kurz_de": "Bis März will Binance seine Cold-Wallets gegen Quantencomputer absichern."
    },
    {
-    "titel": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-    "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-19T03:10:23+00:00",
-    "text": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-    "tags": [],
-    "wichtig": 1,
-    "kurz": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace."
-   },
-   {
     "titel": "Peter Schiff kritisiert Bitcoin: Was macht Michael Saylor, wenn BTC auf 10.000 USD fällt?",
     "link": "https://www.btc-echo.de/news/peter-schiff-kritisiert-bitcoin-auf-10-000-usd-242744/",
     "quelle": "BTC-ECHO",
@@ -390,20 +449,6 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child."
-   },
-   {
-    "titel": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-    "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-19T00:33:50+00:00",
-    "text": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 1,
-    "kurz": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack."
    },
    {
     "titel": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
@@ -452,18 +497,6 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors."
-   },
-   {
-    "titel": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-    "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-18T23:54:54+00:00",
-    "text": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing."
    },
    {
     "titel": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
@@ -572,18 +605,6 @@
     "kurz_de": "Die jemenitischen Huthi behaupteten am Freitag, Angriffe auf zwei saudische Ölraffinerien, zwei Kraftwerke und eine Erdgasanlage verübt zu haben."
    },
    {
-    "titel": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-    "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-18T21:18:24+00:00",
-    "text": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024."
-   },
-   {
     "titel": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
     "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "quelle": "Cointelegraph",
@@ -641,32 +662,6 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "Not long ago, a financial prognosticator admitted that, statistically speaking, annual forecasts made by overpaid Wall Streeters were consistently way off the mark."
-   },
-   {
-    "titel": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-    "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-18T19:57:35+00:00",
-    "text": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate."
-   },
-   {
-    "titel": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-    "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-18T19:55:02+00:00",
-    "text": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 2,
-    "kurz": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\"."
    },
    {
     "titel": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
@@ -1038,23 +1033,6 @@
     "kurz": "The Tron founder sought nearly $264,000 in sanctions after World Liberty Financial failed to disclose its ownership ties to the UAE."
    },
    {
-    "titel": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-18T13:30:00+00:00",
-    "text": "Chinese and Indian refiners demand flexibility and exemption clauses in the 2027 term contracts with the Middle Eastern producers following this year’s disruption to supplies amid the Iran war, industry sources have told Reuters. Just two…",
-    "tags": [
-     "Krieg/Konflikt",
-     "Rohstoffe"
-    ],
-    "wichtig": 2,
-    "kurz": "Chinese and Indian refiners demand flexibility and exemption clauses in the 2027 term contracts with the Middle Eastern producers following this year’s disruption to supplies amid the Iran war, indus…",
-    "titel_de": "China und Indien wollen Ausstiegsklauseln in den Golf-Ölverträgen für 2027",
-    "kurz_de": "Chinesische und indische Raffinerien fordern Flexibilitäts- und Ausnahmeklauseln in den langfristigen Verträgen für 2027 mit den nahöstlichen Produzenten nach den diesjährigen Lieferunterbrechungen infolge des Iran-Krieges, so Branchenquellen."
-   },
-   {
     "titel": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
     "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
     "quelle": "Decrypt",
@@ -1300,11 +1278,39 @@
     "kurz": "Netflix hat sich in den USA die Übertragungsrechte für die nächsten beiden Männer- und Frauen-Weltmeisterschaften bis 2034 gesichert.",
     "titel_de": "Netflix sichert sich in den USA WM-Übertragungsrechte bis 2034",
     "kurz_de": "Netflix hat sich in den USA die Übertragungsrechte für die nächsten beiden Männer- und Frauen-Weltmeisterschaften bis 2034 gesichert."
+   },
+   {
+    "titel": "964 Millionen US-Dollar: US-Justiz geht gegen Bitcoin-Konzern von Jack Dorsey vor",
+    "link": "https://www.btc-echo.de/news/964-millionen-us-dollar-us-justiz-geht-gegen-bitcoin-konzern-von-jack-dorsey-vor-242741/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-18T08:12:37+00:00",
+    "text": "Block hat bewusst Kontrollmechanismen abgeschaltet, um schneller zu wachsen. Jetzt wird diese Rechnung teuer. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Block hat bewusst Kontrollmechanismen abgeschaltet, um schneller zu wachsen.",
+    "titel_de": "964 Millionen US-Dollar: US-Justiz geht gegen Bitcoin-Konzern von Jack Dorsey vor",
+    "kurz_de": "Block hat bewusst Kontrollmechanismen abgeschaltet, um schneller zu wachsen."
+   },
+   {
+    "titel": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+    "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "en",
+    "zeit": "2026-12-18T08:12:12+00:00",
+    "text": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+    "tags": [
+     "Zinsen/Wirtschaft"
+    ],
+    "wichtig": 1,
+    "kurz": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation."
    }
   ]
  },
  "etfs": {
-  "stand": "2026-12-19T18:43:34+00:00",
+  "stand": "2026-12-19T21:43:59+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
