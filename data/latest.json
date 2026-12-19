@@ -1,48 +1,159 @@
 {
- "erzeugt": "2026-12-19T02:29:14+00:00",
+ "erzeugt": "2026-12-19T08:27:15+00:00",
  "kurse": {
-  "stand": "2026-12-19T02:29:14+00:00",
+  "stand": "2026-12-19T08:27:15+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 44047,
-    "aend24": 5.85831,
-    "aend7": -0.3035,
-    "aend1y": -45.0389,
-    "marktkap": 886419518547,
-    "volumen": 27633609937
+    "preis": 44275,
+    "aend24": 6.33798,
+    "aend7": -0.7017,
+    "aend1y": -45.9389,
+    "marktkap": 890901135270,
+    "volumen": 27662206583
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1467.88,
-    "aend24": 10.12831,
-    "aend7": 7.6512,
-    "aend1y": -44.762,
-    "marktkap": 179543098403,
-    "volumen": 11549593828
+    "preis": 1477.75,
+    "aend24": 10.87655,
+    "aend7": 7.8167,
+    "aend1y": -46.5656,
+    "marktkap": 180818781023,
+    "volumen": 12014937600
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 55.8,
-    "aend24": 7.98613,
-    "aend7": 3.4993,
-    "aend1y": -49.682,
-    "marktkap": 33242937532,
-    "volumen": 3115461103
+    "preis": 56.44,
+    "aend24": 9.24226,
+    "aend7": 3.9626,
+    "aend1y": -51.1324,
+    "marktkap": 33605774836,
+    "volumen": 3310662026
    }
   ]
  },
  "news": {
-  "stand": "2026-12-19T02:29:28+00:00",
+  "stand": "2026-12-19T08:27:29+00:00",
   "quelle": "Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
+   {
+    "titel": "Bitcoin steigt auf 47.100 US-Dollar, Ethereum springt um 10 Prozent: Das steckt dahinter",
+    "link": "https://www.btc-echo.de/news/bitcoin-steigt-auf-47-100-us-dollar-das-steckt-dahinter-242794/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-19T08:14:29+00:00",
+    "text": "Nach dem Rücksetzer unter 44.000 US-Dollar dreht der Krypto-Markt kräftig ins Plus. Doch eine Gruppe von Anlegern fehlt noch. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Nach dem Rücksetzer unter 44.000 US-Dollar dreht der Krypto-Markt kräftig ins Plus.",
+    "titel_de": "Bitcoin steigt auf 47.100 US-Dollar, Ethereum springt um 10 Prozent: Das steckt dahinter",
+    "kurz_de": "Nach dem Rücksetzer unter 44.000 US-Dollar dreht der Krypto-Markt kräftig ins Plus."
+   },
+   {
+    "titel": "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-19T05:13:33+00:00",
+    "text": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
+   },
+   {
+    "titel": "Fiji extends state of disaster as El Niño fuels severe drought",
+    "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-19T04:47:47+00:00",
+    "text": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels."
+   },
+   {
+    "titel": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+    "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-19T03:33:24+00:00",
+    "text": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+    "tags": [
+     "Prominente",
+     "Regulierung"
+    ],
+    "wichtig": 2,
+    "kurz": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+    "titel_de": "Die Freigabe neuer Epstein-Akten steht selbst mit dem neuen Gesetz auf wackligen Beinen, sagen Rechtsexperten",
+    "kurz_de": "Die Trump-Administration hat mit einem Rechtsstreit über das neue Epstein-Gesetz gedroht – und Rechtsexperten sagen, dass dies alle neuen Enthüllungen in dem Fall verzögern könnte."
+   },
+   {
+    "titel": "Binance nennt Termine bis März: Post-Quanten-Sicherheit im Fokus",
+    "link": "https://www.btc-echo.de/news/binance-nennt-termine-bis-maerz-post-quanten-sicherheit-im-fokus-242782/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-19T03:30:00+00:00",
+    "text": "Bis März will Binance seine Cold-Wallets gegen Quantencomputer absichern. Warum Anleger dabei “nichts tun” müssen. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Bis März will Binance seine Cold-Wallets gegen Quantencomputer absichern.",
+    "titel_de": "Binance nennt Termine bis März: Post-Quanten-Sicherheit im Fokus",
+    "kurz_de": "Bis März will Binance seine Cold-Wallets gegen Quantencomputer absichern."
+   },
+   {
+    "titel": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+    "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-19T03:10:23+00:00",
+    "text": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+    "tags": [],
+    "wichtig": 1,
+    "kurz": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace."
+   },
+   {
+    "titel": "Peter Schiff kritisiert Bitcoin: Was macht Michael Saylor, wenn BTC auf 10.000 USD fällt?",
+    "link": "https://www.btc-echo.de/news/peter-schiff-kritisiert-bitcoin-auf-10-000-usd-242744/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-19T03:00:00+00:00",
+    "text": "Kaum ein Tag vergeht, an dem Peter Schiff nicht Bitcoin, Strategy und Co. kritisiert. Mit einer Prognose hat der Goldbug jedoch nicht ganz unrecht – und erhält sogar in der Bitcoin-Community Zustimmung. Source: BTC-ECHO BTC-ECHO",
+    "tags": [
+     "Rohstoffe"
+    ],
+    "wichtig": 1,
+    "kurz": "Kaum ein Tag vergeht, an dem Peter Schiff nicht Bitcoin, Strategy und Co.",
+    "titel_de": "Peter Schiff kritisiert Bitcoin: Was macht Michael Saylor, wenn BTC auf 10.000 USD fällt?",
+    "kurz_de": "Kaum ein Tag vergeht, an dem Peter Schiff nicht Bitcoin, Strategy und Co."
+   },
+   {
+    "titel": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+    "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-19T01:58:10+00:00",
+    "text": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots."
+   },
    {
     "titel": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
     "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
@@ -172,20 +283,6 @@
     ],
     "wichtig": 1,
     "kurz": "Need to know what happened in crypto today?"
-   },
-   {
-    "titel": "Ukraine strikes Russian bridge to Crimea, Russia says",
-    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-18T21:45:15+00:00",
-    "text": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 1,
-    "kurz": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
    },
    {
     "titel": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
@@ -345,20 +442,6 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "One drunken typo became a philosophy for Bitcoin investors."
-   },
-   {
-    "titel": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-    "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-18T19:09:26+00:00",
-    "text": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 1,
-    "kurz": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling."
    },
    {
     "titel": "U.S. Oil Drilling Continues to Increase",
@@ -532,8 +615,8 @@
    {
     "titel": "We have never seen this many cyber-attacks. This is why they're happening",
     "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
     "sprache": "en",
     "zeit": "2026-12-18T16:25:48+00:00",
     "text": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
@@ -544,18 +627,6 @@
     "kurz": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
     "titel_de": "Wir haben noch nie so viele Cyberangriffe erlebt. Deshalb kommen sie vor",
     "kurz_de": "In den letzten zwei Monaten ist die Zahl der Hackerangriffe sprunghaft angestiegen und hat sowohl Dienstleister als auch große Marken getroffen."
-   },
-   {
-    "titel": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-    "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-18T16:24:32+00:00",
-    "text": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Eight of them were women and seven were children."
    },
    {
     "titel": "Micron-Aktie stürzt trotz Rekordzahlen ab: Risiko für den Krypto-Markt?",
@@ -661,18 +732,6 @@
     ],
     "wichtig": 1,
     "kurz": "Americans are finally getting some relief at the gasoline pump."
-   },
-   {
-    "titel": "US man who faced nine execution dates told by judge he can walk free from court",
-    "link": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-18T14:43:54+00:00",
-    "text": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing."
    },
    {
     "titel": "Bitget secures Dubai license for spot and margin crypto trading",
@@ -1245,65 +1304,11 @@
     ],
     "wichtig": 1,
     "kurz": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform."
-   },
-   {
-    "titel": "Amazon versus Walmart – the race for faster delivery",
-    "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "en",
-    "zeit": "2026-12-18T00:02:50+00:00",
-    "text": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The two retail giants are investing billions of dollars in speeding up delivery."
-   },
-   {
-    "titel": "Why some cyclists run red lights - and what could stop them",
-    "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "en",
-    "zeit": "2026-12-18T00:01:55+00:00",
-    "text": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science."
-   },
-   {
-    "titel": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-    "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "en",
-    "zeit": "2026-12-17T23:22:33+00:00",
-    "text": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-    "tags": [
-     "KI/Chips"
-    ],
-    "wichtig": 2,
-    "kurz": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-    "titel_de": "Lutnick wird aufgefordert, zurückzutreten, da er in einer hitzigen Anhörung die Schuld für die Lieferung von Nvidia-Chips nach China von sich weist",
-    "kurz_de": "Lutnick wirkte während der Anhörung des Ausschusses oft aufgeregt und beschuldigte die Senatoren, „Fake News“ zu zitieren."
-   },
-   {
-    "titel": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
-    "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
-    "quelle": "Decrypt",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-17T22:59:41+00:00",
-    "text": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff.",
-    "tags": [
-     "Hack/Betrug"
-    ],
-    "wichtig": 0,
-    "kurz": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff."
    }
   ]
  },
  "etfs": {
-  "stand": "2026-12-19T02:29:39+00:00",
+  "stand": "2026-12-19T08:27:41+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
