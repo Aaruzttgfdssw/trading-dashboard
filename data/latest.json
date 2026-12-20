@@ -1,48 +1,163 @@
 {
- "erzeugt": "2026-12-20T15:52:09+00:00",
+ "erzeugt": "2026-12-20T19:48:26+00:00",
  "kurse": {
-  "stand": "2026-12-20T15:52:09+00:00",
+  "stand": "2026-12-20T19:48:27+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 43450,
-    "aend24": -1.99326,
-    "aend7": -3.5706,
-    "aend1y": -47.6386,
-    "marktkap": 874409820822,
-    "volumen": 15955119985
+    "preis": 43898,
+    "aend24": -0.36894,
+    "aend7": -2.3091,
+    "aend1y": -46.8464,
+    "marktkap": 883418164148,
+    "volumen": 15445476206
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1434.83,
-    "aend24": -2.06523,
-    "aend7": 3.0014,
-    "aend1y": -48.767,
-    "marktkap": 175508806465,
-    "volumen": 6110477724
+    "preis": 1454.07,
+    "aend24": 0.22067,
+    "aend7": 5.0426,
+    "aend1y": -47.8728,
+    "marktkap": 177862747402,
+    "volumen": 5873076163
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 56.11,
-    "aend24": -0.61659,
-    "aend7": 4.4233,
-    "aend1y": -52.4252,
-    "marktkap": 33437881317,
-    "volumen": 1715358998
+    "preis": 56.5,
+    "aend24": 0.64757,
+    "aend7": 4.4258,
+    "aend1y": -52.0482,
+    "marktkap": 33666258318,
+    "volumen": 1620647469
    }
   ]
  },
  "news": {
-  "stand": "2026-12-20T15:52:24+00:00",
+  "stand": "2026-12-20T19:48:40+00:00",
   "quelle": "Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
+   {
+    "titel": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+    "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-20T19:00:00+00:00",
+    "text": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
+    "tags": [
+     "Prominente",
+     "KI/Chips"
+    ],
+    "wichtig": 3,
+    "kurz": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence.",
+    "titel_de": "Hodler’s Digest 2026: KI-Apokalypse, der Bitcoin-Zyklus wird bestätigt, Trump übertrumpft alles",
+    "kurz_de": "Es war ein Jahr voller hoher Erwartungen und zerbrochener Träume, in dem die Bitcoin- und Krypto-Branche nun um ihre bloße Existenz kämpft."
+   },
+   {
+    "titel": "Geothermal Can't Match Wind or Solar on Cost, So Why Is Everyone Piling In?",
+    "link": "https://oilprice.com/Energy/Energy-General/Geothermal-Cant-Match-Wind-or-Solar-on-Cost-So-Why-Is-Everyone-Piling-In.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-20T18:00:00+00:00",
+    "text": "Iceland is the global poster child for geothermal energy, which provides nearly one-third of the country’s electricity and helps to heat more than 90 percent of its homes. The island nation is naturally suited for production of the clean e…",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Iceland is the global poster child for geothermal energy, which provides nearly one-third of the country’s electricity and helps to heat more than 90 percent of its homes."
+   },
+   {
+    "titel": "Darf man Satoshis Bitcoin einfach einfrieren? Das sagt die BTC-ECHO-Redaktion",
+    "link": "https://www.btc-echo.de/news/darf-man-satoshis-bitcoin-einfach-einfrieren-das-sagt-die-btc-echo-redaktion-242699/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-20T18:00:00+00:00",
+    "text": "Um Satoshis 1,1 Millionen Bitcoin vor Quantenangriffen zu schützen, könnten sie eingefroren werden. Notwendige Schutzmaßnahme oder gefährlicher Tabubruch? Die BTC-ECHO-Redaktion ist gespalten. Source: BTC-ECHO BTC-ECHO",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "Um Satoshis 1,1 Millionen Bitcoin vor Quantenangriffen zu schützen, könnten sie eingefroren werden.",
+    "titel_de": "Darf man Satoshis Bitcoin einfach einfrieren? Das sagt die BTC-ECHO-Redaktion",
+    "kurz_de": "Um Satoshis 1,1 Millionen Bitcoin vor Quantenangriffen zu schützen, könnten sie eingefroren werden."
+   },
+   {
+    "titel": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+    "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-20T17:57:08+00:00",
+    "text": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+    "tags": [
+     "Zinsen/Wirtschaft"
+    ],
+    "wichtig": 1,
+    "kurz": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
+   },
+   {
+    "titel": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-20T17:12:28+00:00",
+    "text": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
+    "tags": [
+     "Prominente"
+    ],
+    "wichtig": 1,
+    "kurz": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\"."
+   },
+   {
+    "titel": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+    "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-20T16:23:27+00:00",
+    "text": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+    "tags": [
+     "Zinsen/Wirtschaft"
+    ],
+    "wichtig": 1,
+    "kurz": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source."
+   },
+   {
+    "titel": "Pakistan’s Solar Boom Is Shielding It From the Hormuz Crisis",
+    "link": "https://oilprice.com/Alternative-Energy/Solar-Energy/Pakistans-Solar-Boom-Is-Shielding-It-From-the-Hormuz-Crisis.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-20T16:00:00+00:00",
+    "text": "Pakistan is pursuing a national energy security strategy through greater diversification to reduce its heavy reliance on fuel imports and bolster national security. After almost a year of energy trade restrictions following the U.S.-Israel…",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "Pakistan is pursuing a national energy security strategy through greater diversification to reduce its heavy reliance on fuel imports and bolster national security."
+   },
+   {
+    "titel": "Konsumklima auf Tiefstand: Fehlt Anlegern jetzt das Geld für Bitcoin und Krypto?",
+    "link": "https://www.btc-echo.de/news/fehlt-anlegern-jetzt-das-geld-fuer-bitcoin-und-krypto-242814/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-20T16:00:00+00:00",
+    "text": "Die Deutschen sparen beim Einkaufen. Ob ihnen auch das Geld für Bitcoin fehlt, zeigen erste Daten. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Die Deutschen sparen beim Einkaufen. Ob ihnen auch das Geld für Bitcoin fehlt, zeigen erste Daten.",
+    "titel_de": "Konsumklima auf Tiefstand: Fehlt Anlegern jetzt das Geld für Bitcoin und Krypto?",
+    "kurz_de": "Die Deutschen sparen beim Einkaufen. Ob ihnen auch das Geld für Bitcoin fehlt, zeigen erste Daten."
+   },
    {
     "titel": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
     "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
@@ -67,10 +182,12 @@
     "bereich": "Welt",
     "sprache": "en",
     "zeit": "2026-12-20T15:29:13+00:00",
-    "text": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025."
+    "text": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war."
    },
    {
     "titel": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
@@ -87,20 +204,6 @@
     "kurz": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul.",
     "titel_de": "Nordkorea kann eine Krypto-Börse in wenigen Minuten leeren. Die Auszahlung dauert immer noch Monate",
     "kurz_de": "Laut Chainalysis bewegt Nordkorea gestohlene Stablecoins jetzt innerhalb von Minuten mithilfe von Cross-Chain-Bridges, Mixern und Automatisierung – aber schnellere Einfrierungen haben einen Rekordanteil der Binance-Beute vom Oktober blockiert."
-   },
-   {
-    "titel": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-    "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-20T14:38:23+00:00",
-    "text": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-    "tags": [
-     "Zinsen/Wirtschaft"
-    ],
-    "wichtig": 1,
-    "kurz": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
    },
    {
     "titel": "Senkt mehr Kooperation zwischen Stadtwerken die Stromkosten?",
@@ -209,7 +312,7 @@
     "kurz": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade."
    },
    {
-    "titel": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+    "titel": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
     "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
     "bereich": "Welt",
@@ -476,20 +579,6 @@
     "kurz": "Latin America’s copper reserves have attracted significant international investment in recent years as mining companies have raced to supply more copper to support the global green transition.",
     "titel_de": "Der KI-Boom befeuert einen neuen Kupferrausch in Lateinamerika",
     "kurz_de": "Die Kupferreserven Lateinamerikas haben in den letzten Jahren erhebliche internationale Investitionen angezogen, da die Bergbauunternehmen darum wetteifern, mehr Kupfer zu liefern, um den globalen grünen Wandel zu unterstützen."
-   },
-   {
-    "titel": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-19T20:38:17+00:00",
-    "text": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
-    "tags": [
-     "Prominente"
-    ],
-    "wichtig": 1,
-    "kurz": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife."
    },
    {
     "titel": "MIT Is Testing Additives That Could Stretch U.S. Uranium Fuel Further",
@@ -1142,23 +1231,6 @@
     "kurz_de": "Die Micron-Aktie fällt trotz Rekordzahlen um über neun Prozent."
    },
    {
-    "titel": "Iran’s Escalation Threatens to Send Oil Prices Even Higher",
-    "link": "https://oilprice.com/Energy/Crude-Oil/Irans-Escalation-Threatens-to-Send-Oil-Prices-Even-Higher.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-18T16:00:00+00:00",
-    "text": "Brent rebounds to $90 as escalating Middle East supply risks threaten to outweigh weak Asian oil demand. ICE Brent is back at $90 per barrel, same level as it was last week, however recouping a $7-per-barrel mid-week drop. Iranian attacks…",
-    "tags": [
-     "Krieg/Konflikt",
-     "Rohstoffe"
-    ],
-    "wichtig": 2,
-    "kurz": "Brent rebounds to $90 as escalating Middle East supply risks threaten to outweigh weak Asian oil demand.",
-    "titel_de": "Die Eskalation im Iran droht, die Ölpreise noch weiter in die Höhe zu treiben",
-    "kurz_de": "Brent erholt sich auf 90 USD, da die eskalierenden Lieferrisiken im Nahen Osten die schwache asiatische Ölnachfrage möglicherweise überwiegen."
-   },
-   {
     "titel": "Quantencomputer: Mehr als 41 Milliarden XRP potenziell gefährdet",
     "link": "https://www.btc-echo.de/news/quantencomputer-mehr-als-41-milliarden-xrp-potenziell-gefaehrdet-242748/",
     "quelle": "BTC-ECHO",
@@ -1187,20 +1259,6 @@
     "kurz": "AWS zeigt am Beispiel des S&P 500, wie Chainlink die Ausgabe digitaler Wertpapiere kontrollieren könnte.",
     "titel_de": "Amazon-Tochter AWS setzt bei der Tokenisierung auf Chainlink",
     "kurz_de": "AWS zeigt am Beispiel des S&P 500, wie Chainlink die Ausgabe digitaler Wertpapiere kontrollieren könnte."
-   },
-   {
-    "titel": "Angola’s Oil Production Dips Below Government Target",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Angolas-Oil-Production-Dips-Below-Government-Target.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-18T15:30:00+00:00",
-    "text": "Angola’s crude oil production slipped in November to below 1 million barrels per day (bpd) and below the government’s expectations as one of Africa’s top oil producers still struggles to revive output two years after it left OPEC. Angola’s…",
-    "tags": [
-     "Rohstoffe"
-    ],
-    "wichtig": 1,
-    "kurz": "Angola’s crude oil production slipped in November to below 1 million barrels per day (bpd) and below the government’s expectations as one of Africa’s top oil producers still struggles to revive outpu…"
    },
    {
     "titel": "Bitget secures Dubai license for spot and margin crypto trading",
@@ -1267,69 +1325,11 @@
     ],
     "wichtig": 1,
     "kurz": "The Tron founder sought nearly $264,000 in sanctions after World Liberty Financial failed to disclose its ownership ties to the UAE."
-   },
-   {
-    "titel": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
-    "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
-    "quelle": "Decrypt",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-18T13:18:36+00:00",
-    "text": "The FBI said North Korea's TraderTraitor used fake job listings and \"code review tests\" to plant malware and steal crypto from companies.",
-    "tags": [
-     "Hack/Betrug"
-    ],
-    "wichtig": 1,
-    "kurz": "The FBI said North Korea's TraderTraitor used fake job listings and \"code review tests\" to plant malware and steal crypto from companies."
-   },
-   {
-    "titel": "Marktbericht: EZB bleibt beim Zinsausblick vorsichtig",
-    "link": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-ezb-zinsausblick-100.html",
-    "quelle": "tagesschau Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "de",
-    "zeit": "2026-12-18T13:15:30+00:00",
-    "text": "Die EZB erwartet weiter eine hartnäckige Inflation und fährt dabei auf Sicht. Entsprechend dürfte im kommenden Jahr mit einem weiteren Zinsschritt zu rechnen sein.",
-    "tags": [
-     "Zinsen/Wirtschaft"
-    ],
-    "wichtig": 1,
-    "kurz": "Die EZB erwartet weiter eine hartnäckige Inflation und fährt dabei auf Sicht.",
-    "titel_de": "Marktbericht: EZB bleibt beim Zinsausblick vorsichtig",
-    "kurz_de": "Die EZB erwartet weiter eine hartnäckige Inflation und fährt dabei auf Sicht."
-   },
-   {
-    "titel": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
-    "link": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
-    "quelle": "Decrypt",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-18T13:07:43+00:00",
-    "text": "The AI discoveries are branching into biology, but this round won’t be taking scientists’ jobs—in fact the opposite.",
-    "tags": [
-     "KI/Chips"
-    ],
-    "wichtig": 1,
-    "kurz": "The AI discoveries are branching into biology, but this round won’t be taking scientists’ jobs—in fact the opposite."
-   },
-   {
-    "titel": "Machtkampf bei Cardano: Community stellt sich gegen Hoskinsons Umbaupläne",
-    "link": "https://www.btc-echo.de/news/machtkampf-bei-cardano-community-stellt-sich-gegen-hoskinsons-umbauplaene-242762/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-18T13:00:00+00:00",
-    "text": "Die Community stimmt bis Sonntag über ein Millionen-Budget für Konferenzen ab. Die ersten Ergebnisse sind eindeutig. Source: BTC-ECHO BTC-ECHO",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Die Community stimmt bis Sonntag über ein Millionen-Budget für Konferenzen ab.",
-    "titel_de": "Machtkampf bei Cardano: Community stellt sich gegen Hoskinsons Umbaupläne",
-    "kurz_de": "Die Community stimmt bis Sonntag über ein Millionen-Budget für Konferenzen ab."
    }
   ]
  },
  "etfs": {
-  "stand": "2026-12-20T15:52:35+00:00",
+  "stand": "2026-12-20T19:48:51+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
