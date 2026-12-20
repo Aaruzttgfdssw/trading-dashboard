@@ -1,48 +1,89 @@
 {
- "erzeugt": "2026-12-19T21:43:34+00:00",
+ "erzeugt": "2026-12-20T00:05:40+00:00",
  "kurse": {
-  "stand": "2026-12-19T21:43:35+00:00",
+  "stand": "2026-12-20T00:05:41+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 44229,
-    "aend24": 3.41047,
-    "aend7": -1.6634,
-    "aend1y": -46.5226,
-    "marktkap": 890051627293,
-    "volumen": 20231493693
+    "preis": 43936,
+    "aend24": 2.40957,
+    "aend7": -2.0412,
+    "aend1y": -46.6749,
+    "marktkap": 884038471035,
+    "volumen": 18359558863
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1462.38,
-    "aend24": 3.94056,
-    "aend7": 5.7988,
-    "aend1y": -48.1027,
-    "marktkap": 178856861077,
-    "volumen": 8902400144
+    "preis": 1460.27,
+    "aend24": 2.68057,
+    "aend7": 6.4615,
+    "aend1y": -47.6157,
+    "marktkap": 178596110851,
+    "volumen": 7899108591
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 56.47,
-    "aend24": 4.95819,
-    "aend7": 3.8518,
-    "aend1y": -52.5597,
-    "marktkap": 33640161780,
-    "volumen": 2580911694
+    "preis": 56.26,
+    "aend24": 3.73646,
+    "aend7": 4.5581,
+    "aend1y": -52.4545,
+    "marktkap": 33510126073,
+    "volumen": 2284544885
    }
   ]
  },
  "news": {
-  "stand": "2026-12-19T21:43:48+00:00",
+  "stand": "2026-12-20T00:05:55+00:00",
   "quelle": "Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
+   {
+    "titel": "Germany May Need 50 New Power Plants to Keep the Lights On",
+    "link": "https://oilprice.com/Energy/Energy-General/Germany-May-Need-50-New-Power-Plants-to-Keep-the-Lights-On.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-20T00:00:00+00:00",
+    "text": "Germany has been the spearhead of the European Union's energy transition with its Energiewende program aiming to cut the country's reliance on hydrocarbons and nuclear in favor of wind and solar. This program has now led to the urgent need…",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Germany has been the spearhead of the European Union's energy transition with its Energiewende program aiming to cut the country's reliance on hydrocarbons and nuclear in favor of wind and solar."
+   },
+   {
+    "titel": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+    "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-19T23:05:29+00:00",
+    "text": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+    "tags": [
+     "KI/Chips"
+    ],
+    "wichtig": 1,
+    "kurz": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures."
+   },
+   {
+    "titel": "The AI Boom Is Fueling a New Copper Rush in Latin America",
+    "link": "https://oilprice.com/Energy/Energy-General/The-AI-Boom-Is-Fueling-a-New-Copper-Rush-in-Latin-America.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-19T22:00:00+00:00",
+    "text": "Latin America’s copper reserves have attracted significant international investment in recent years as mining companies have raced to supply more copper to support the global green transition. Now, as the demand from data centre developers…",
+    "tags": [
+     "Rohstoffe",
+     "KI/Chips"
+    ],
+    "wichtig": 2,
+    "kurz": "Latin America’s copper reserves have attracted significant international investment in recent years as mining companies have raced to supply more copper to support the global green transition."
+   },
    {
     "titel": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
     "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
@@ -378,23 +419,6 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels."
-   },
-   {
-    "titel": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-    "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-19T03:33:24+00:00",
-    "text": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-    "tags": [
-     "Prominente",
-     "Regulierung"
-    ],
-    "wichtig": 2,
-    "kurz": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-    "titel_de": "Die Freigabe neuer Epstein-Akten steht selbst mit dem neuen Gesetz auf wackligen Beinen, sagen Rechtsexperten",
-    "kurz_de": "Die Trump-Administration hat mit einem Rechtsstreit über das neue Epstein-Gesetz gedroht – und Rechtsexperten sagen, dass dies alle neuen Enthüllungen in dem Fall verzögern könnte."
    },
    {
     "titel": "Binance nennt Termine bis März: Post-Quanten-Sicherheit im Fokus",
@@ -936,20 +960,6 @@
     "kurz": "Angola’s crude oil production slipped in November to below 1 million barrels per day (bpd) and below the government’s expectations as one of Africa’s top oil producers still struggles to revive outpu…"
    },
    {
-    "titel": "Why Cheaper Oil Won’t Bring Down Your Electricity Bill",
-    "link": "https://oilprice.com/Energy/Energy-General/Why-Cheaper-Oil-Wont-Bring-Down-Your-Electricity-Bill.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-18T15:00:00+00:00",
-    "text": "Americans are finally getting some relief at the gasoline pump. After a year of unusually high fuel prices, gasoline prices have fallen substantially from their summer peaks, providing some welcome relief to household budgets. According to…",
-    "tags": [
-     "Rohstoffe"
-    ],
-    "wichtig": 1,
-    "kurz": "Americans are finally getting some relief at the gasoline pump."
-   },
-   {
     "titel": "Bitget secures Dubai license for spot and margin crypto trading",
     "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "quelle": "Cointelegraph",
@@ -960,23 +970,6 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval."
-   },
-   {
-    "titel": "Cyber Attack Hits Orlen’s Operations in Three European Countries",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Cyber-Attack-Hits-Orlens-Operations-in-Three-European-Countries.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-18T14:30:00+00:00",
-    "text": "Polish oil and gas giant Orlen has suffered a massive cyber attack, which crippled part of its operations in Poland, Czechia, and Lithuania for hours. Due to the cyber attack, Orlen was also forced to suspend natural gas trading on the Pol…",
-    "tags": [
-     "Krieg/Konflikt",
-     "Rohstoffe"
-    ],
-    "wichtig": 3,
-    "kurz": "Polish oil and gas giant Orlen has suffered a massive cyber attack, which crippled part of its operations in Poland, Czechia, and Lithuania for hours.",
-    "titel_de": "Cyberangriff beeinträchtigt den Betrieb von Orlen in drei europäischen Ländern",
-    "kurz_de": "Der polnische Öl- und Gaskonzern Orlen ist Opfer eines massiven Cyberangriffs geworden, der einen Teil seiner Aktivitäten in Polen, Tschechien und Litauen stundenlang lahmgelegt hat."
    },
    {
     "titel": "13 Jahre HODL: Wie ein betrunkener Bitcoin-Anleger Krypto-Geschichte schrieb",
@@ -1310,7 +1303,7 @@
   ]
  },
  "etfs": {
-  "stand": "2026-12-19T21:43:59+00:00",
+  "stand": "2026-12-20T00:06:05+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
