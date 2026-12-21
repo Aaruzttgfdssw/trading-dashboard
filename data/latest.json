@@ -1,48 +1,79 @@
 {
- "erzeugt": "2026-12-20T23:04:54+00:00",
+ "erzeugt": "2026-12-21T02:03:00+00:00",
  "kurse": {
-  "stand": "2026-12-20T23:04:54+00:00",
+  "stand": "2026-12-21T02:03:00+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 43184,
-    "aend24": -2.20626,
-    "aend7": -4.0411,
-    "aend1y": -47.9122,
-    "marktkap": 868646805199,
-    "volumen": 15849932862
+    "preis": 43110,
+    "aend24": -1.93699,
+    "aend7": -3.3493,
+    "aend1y": -47.8313,
+    "marktkap": 867405953021,
+    "volumen": 17083179806
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1433.18,
-    "aend24": -2.04718,
-    "aend7": 3.2903,
-    "aend1y": -48.8337,
-    "marktkap": 175251811555,
-    "volumen": 5982795689
+    "preis": 1420.87,
+    "aend24": -2.84323,
+    "aend7": 2.9903,
+    "aend1y": -48.9987,
+    "marktkap": 173759908025,
+    "volumen": 6328093804
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 55.1,
-    "aend24": -2.32196,
-    "aend7": 1.6323,
-    "aend1y": -53.5607,
-    "marktkap": 32826607244,
-    "volumen": 1680091807
+    "preis": 55.28,
+    "aend24": -1.62542,
+    "aend7": 2.6301,
+    "aend1y": -53.0861,
+    "marktkap": 32928750806,
+    "volumen": 1759666363
    }
   ]
  },
  "news": {
-  "stand": "2026-12-20T23:05:08+00:00",
+  "stand": "2026-12-21T02:03:14+00:00",
   "quelle": "Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
+   {
+    "titel": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+    "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-21T01:32:03+00:00",
+    "text": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model.",
+    "tags": [
+     "KI/Chips"
+    ],
+    "wichtig": 1,
+    "kurz": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model."
+   },
+   {
+    "titel": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+    "link": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-21T00:00:00+00:00",
+    "text": "Middle East oil exporters have shown remarkable flexibility and inventiveness in pushing their crude cargoes out of the Strait of Hormuz ten months after the mother of all shocks hit the market. Thanks to shuttle-shipping and ship-to-ship…",
+    "tags": [
+     "Krieg/Konflikt",
+     "Rohstoffe"
+    ],
+    "wichtig": 2,
+    "kurz": "Middle East oil exporters have shown remarkable flexibility and inventiveness in pushing their crude cargoes out of the Strait of Hormuz ten months after the mother of all shocks hit the market.",
+    "titel_de": "Die Ölexporte durch die Straße von Hormus sind wieder gestiegen – aber zu einem Preis",
+    "kurz_de": "Die Ölexporteure im Nahen Osten haben bemerkenswerte Flexibilität und Einfallsreichtaus gezeigt, als sie ihre Rohölladungen zehn Monate nach dem größten Schock, der den Markt je getroffen hat, durch die Straße von Hormus brachten."
+   },
    {
     "titel": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
     "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
@@ -73,7 +104,9 @@
      "Rohstoffe"
     ],
     "wichtig": 2,
-    "kurz": "India, known for its strong refining industry, has long depended on imports from the Middle East for most of its liquefied natural gas (LNG)."
+    "kurz": "India, known for its strong refining industry, has long depended on imports from the Middle East for most of its liquefied natural gas (LNG).",
+    "titel_de": "Wie die Hormus-Krise die Energiekarte Indiens neu zeichnet",
+    "kurz_de": "Indien, das für seine starke Raffinerieindustrie bekannt ist, ist seit langem bei den meisten seiner Flüssigerdgasimporte (LNG) auf den Nahen Osten angewiesen."
    },
    {
     "titel": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
@@ -1186,20 +1219,6 @@
     "kurz": "The coins were worth just over $4,000 in 2011."
    },
    {
-    "titel": "The Kremlin’s €7 Billion Disinformation Empire Is Growing",
-    "link": "https://oilprice.com/Energy/Energy-General/The-Kremlins-7-Billion-Disinformation-Empire-Is-Growing.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-18T17:00:00+00:00",
-    "text": "Russia is spending more on disinformation and propaganda each year, with an estimated outlay of a record 7 billion euros ($7.5 billion) in 2026, according to a new report issued by the European Centre of Excellence for Countering Hybrid Th…",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 1,
-    "kurz": "Russia is spending more on disinformation and propaganda each year, with an estimated outlay of a record 7 billion euros ($7.5 billion) in 2026, according to a new report issued by the European Centr…"
-   },
-   {
     "titel": "We have never seen this many cyber-attacks. This is why they're happening",
     "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Wirtschaft",
@@ -1310,25 +1329,11 @@
     "kurz": "Die staatliche Kaufprämie für Elektroautos kommt offenbar zahlreichen Herstellern außerhalb Europas zugute.",
     "titel_de": "Chinas Autohersteller profitieren besonders von E-Auto-Prämie",
     "kurz_de": "Die staatliche Kaufprämie für Elektroautos kommt offenbar zahlreichen Herstellern außerhalb Europas zugute."
-   },
-   {
-    "titel": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
-    "link": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-18T13:51:47+00:00",
-    "text": "The Tron founder sought nearly $264,000 in sanctions after World Liberty Financial failed to disclose its ownership ties to the UAE.",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 1,
-    "kurz": "The Tron founder sought nearly $264,000 in sanctions after World Liberty Financial failed to disclose its ownership ties to the UAE."
    }
   ]
  },
  "etfs": {
-  "stand": "2026-12-20T23:05:18+00:00",
+  "stand": "2026-12-21T02:03:25+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
