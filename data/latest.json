@@ -1,48 +1,491 @@
 {
- "erzeugt": "2026-12-22T15:18:21+00:00",
+ "erzeugt": "2026-12-22T20:57:55+00:00",
  "kurse": {
-  "stand": "2026-12-22T15:18:21+00:00",
+  "stand": "2026-12-22T20:57:55+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 42473,
-    "aend24": 0.55397,
-    "aend7": -0.7845,
-    "aend1y": -49.4578,
-    "marktkap": 854741306299,
-    "volumen": 21750246529
+    "preis": 43879,
+    "aend24": 5.02846,
+    "aend7": 0.202,
+    "aend1y": -49.0823,
+    "marktkap": 883584287284,
+    "volumen": 23861448220
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1373.69,
-    "aend24": -0.77453,
-    "aend7": 5.3857,
-    "aend1y": -51.8661,
-    "marktkap": 168037914432,
-    "volumen": 7406879003
+    "preis": 1421.76,
+    "aend24": 3.51573,
+    "aend7": 5.7179,
+    "aend1y": -50.8722,
+    "marktkap": 173993700210,
+    "volumen": 8612467612
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 53.71,
-    "aend24": -0.298,
-    "aend7": 2.2921,
-    "aend1y": -54.6368,
-    "marktkap": 32007809111,
-    "volumen": 1943274579
+    "preis": 55.77,
+    "aend24": 4.69259,
+    "aend7": 3.7224,
+    "aend1y": -54.1482,
+    "marktkap": 33280547838,
+    "volumen": 2312932649
    }
   ]
  },
  "news": {
-  "stand": "2026-12-22T15:18:35+00:00",
+  "stand": "2026-12-22T20:58:10+00:00",
   "quelle": "Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
+   {
+    "titel": "Gemini expands prediction market business as crypto trading slows",
+    "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-22T20:29:20+00:00",
+    "text": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider."
+   },
+   {
+    "titel": "What we know about Ukraine's new ballistic missile",
+    "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-22T20:04:03+00:00",
+    "text": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 2,
+    "kurz": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+    "titel_de": "Was wir über die neue ballistische Rakete der Ukraine wissen",
+    "kurz_de": "Präsident Selenskyj behauptet, eine im Land entwickelte ballistische Rakete habe zum ersten Mal erfolgreich ein russisches Ziel getroffen."
+   },
+   {
+    "titel": "Iraq’s Oil Smuggling Crackdown Could Make or Break Its Prime Minister",
+    "link": "https://oilprice.com/Geopolitics/Middle-East/Iraqs-Oil-Smuggling-Crackdown-Could-Make-or-Break-Its-Prime-Minister.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-22T20:00:00+00:00",
+    "text": "Iraq’s Prime Minister Ali Al-Zaidi’s campaign against oil smuggling (and related cross-border smuggling) is about more than stolen petroleum. It is an attempt to protect and recover public revenue, reassert Baghdad’s authority over borders…",
+    "tags": [
+     "Rohstoffe"
+    ],
+    "wichtig": 1,
+    "kurz": "Iraq’s Prime Minister Ali Al-Zaidi’s campaign against oil smuggling (and related cross-border smuggling) is about more than stolen petroleum."
+   },
+   {
+    "titel": "Trump confirms deal to sell historic building near White House to his library foundation",
+    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-22T19:51:49+00:00",
+    "text": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+    "tags": [
+     "Prominente"
+    ],
+    "wichtig": 1,
+    "kurz": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+   },
+   {
+    "titel": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
+    "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-22T19:45:13+00:00",
+    "text": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit.",
+    "tags": [],
+    "wichtig": 1,
+    "kurz": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit."
+   },
+   {
+    "titel": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+    "link": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-22T19:22:24+00:00",
+    "text": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt."
+   },
+   {
+    "titel": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
+    "link": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-22T19:09:44+00:00",
+    "text": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements."
+   },
+   {
+    "titel": "Five of the Best-Performing Crypto Stocks of 2026",
+    "link": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
+    "quelle": "Decrypt",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-22T19:01:02+00:00",
+    "text": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyond traditional Bitcoin mining.",
+    "tags": [
+     "KI/Chips"
+    ],
+    "wichtig": 1,
+    "kurz": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business m…"
+   },
+   {
+    "titel": "American Nuclear Giant Eyes 680 MW Power Plant in Uzbekistan",
+    "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/American-Nuclear-Giant-Eyes-680-MW-Power-Plant-in-Uzbekistan.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-22T19:00:00+00:00",
+    "text": "An American firm has confirmed it is laying the groundwork for the construction of at least one small modular nuclear reactor (SMR) plant in Uzbekistan. Executives at Florida-based Holtec International revealed in a statement on December 1…",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "An American firm has confirmed it is laying the groundwork for the construction of at least one small modular nuclear reactor (SMR) plant in Uzbekistan."
+   },
+   {
+    "titel": "Technische Erholung als Short-Möglichkeit? Bitcoin-Setup für bearishe Trader",
+    "link": "https://www.btc-echo.de/news/technische-erholung-als-short-moeglichkeit-bitcoin-setup-fuer-bearishe-trader-242883/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-22T19:00:00+00:00",
+    "text": "Bitcoin kommt nicht vom Fleck. Jegliche Kurserholungen werden von Anlegern für vermehrte Verkäufe am Spot-Markt genutzt. Eine Zwischenerholung in Richtung 20-Tagelinie könnte eine lukrative Short-Idee in Richtung neuer Jahrestiefststände b…",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Bitcoin kommt nicht vom Fleck. Jegliche Kurserholungen werden von Anlegern für vermehrte Verkäufe am Spot-Markt genutzt.",
+    "titel_de": "Technische Erholung als Short-Möglichkeit? Bitcoin-Setup für bearishe Trader",
+    "kurz_de": "Bitcoin kommt nicht vom Fleck. Jegliche Kurserholungen werden von Anlegern für vermehrte Verkäufe am Spot-Markt genutzt."
+   },
+   {
+    "titel": "Wirtschaft vor acht vom 22.12.2026",
+    "link": "https://www.tagesschau.de/video/video-1705728.html",
+    "quelle": "tagesschau Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "de",
+    "zeit": "2026-12-22T18:56:54+00:00",
+    "text": "Wirtschaft vor acht vom 22.12.2026",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Wirtschaft vor acht vom 22.12.2026",
+    "titel_de": "Wirtschaft vor acht vom 22.12.2026",
+    "kurz_de": "Wirtschaft vor acht vom 22.12.2026"
+   },
+   {
+    "titel": "Nigeria Bets $2.5 Billion on Turning Wasted Gas Into Exports",
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Bets-25-Billion-on-Turning-Wasted-Gas-Into-Exports.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-22T18:30:00+00:00",
+    "text": "Nigeria has approved a $2.5 billion floating LNG project that would allow it to sell natural gas that would otherwise be burned off at its oilfields. The country is one of the world's largest gas flarers, despite sitting on more than 200 t…",
+    "tags": [
+     "Rohstoffe"
+    ],
+    "wichtig": 1,
+    "kurz": "Nigeria has approved a $2.5 billion floating LNG project that would allow it to sell natural gas that would otherwise be burned off at its oilfields."
+   },
+   {
+    "titel": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+    "link": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-22T18:05:19+00:00",
+    "text": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash."
+   },
+   {
+    "titel": "Rubio Suggests the Iran War Is Becoming the New Normal for Global Oil Markets",
+    "link": "https://oilprice.com/Energy/Energy-General/Rubio-Suggests-the-Iran-War-Is-Becoming-the-New-Normal-for-Global-Oil-Markets.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-22T18:00:00+00:00",
+    "text": "Secretary of State Marco Rubio says the US is no closer to resolving the Iran war, now nearly ten months old. By early Monday, two days after his remarks aired on Fox News, two more ships had been hit by projectiles in the Strait of Hormuz…",
+    "tags": [
+     "Krieg/Konflikt",
+     "Rohstoffe"
+    ],
+    "wichtig": 2,
+    "kurz": "Secretary of State Marco Rubio says the US is no closer to resolving the Iran war, now nearly ten months old.",
+    "titel_de": "Rubio deutet an, dass der Krieg im Iran zur neuen Normalität für die globalen Ölmärkte wird",
+    "kurz_de": "Außenminister Marco Rubio sagt, die USA seien der Beendigung des Iran-Krieges, der nun fast zehn Monate andauert, nicht näher gekommen."
+   },
+   {
+    "titel": "Hyperliquid: Wieso eine charttechnische Vorentscheidung droht",
+    "link": "https://www.btc-echo.de/news/hyperliquid-wieso-eine-charttechnische-vorentscheidung-droht-242885/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-22T18:00:00+00:00",
+    "text": "Die Kryptowährung Hyperliquid kann sich weiter stabilisieren. Eine erfolgreiche bullishe Kursumkehr würde mit Blick auf den Chart die folgenden Kursziele aktivieren. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Die Kryptowährung Hyperliquid kann sich weiter stabilisieren.",
+    "titel_de": "Hyperliquid: Wieso eine charttechnische Vorentscheidung droht",
+    "kurz_de": "Die Kryptowährung Hyperliquid kann sich weiter stabilisieren."
+   },
+   {
+    "titel": "Six members of Maradona's medical team guilty of contributing to his death",
+    "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-22T17:58:06+00:00",
+    "text": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Maradona died while recovering at home from brain surgery to remove a blood clot."
+   },
+   {
+    "titel": "Marktbericht: Weihnachtsrally am Aktienmarkt",
+    "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
+    "quelle": "tagesschau Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "de",
+    "zeit": "2026-12-22T17:43:20+00:00",
+    "text": "Zwei Tage vor Heiligabend ging die Weihnachtsrally weiter. Der DAX legte zum vierten Mal in Folge zu. Getrübt wurde die Stimmung durch die neuen US-Exportkontrollen für Halbleiterprodukte.",
+    "tags": [
+     "Zinsen/Wirtschaft",
+     "KI/Chips"
+    ],
+    "wichtig": 2,
+    "kurz": "Zwei Tage vor Heiligabend ging die Weihnachtsrally weiter.",
+    "titel_de": "Marktbericht: Weihnachtsrally am Aktienmarkt",
+    "kurz_de": "Zwei Tage vor Heiligabend ging die Weihnachtsrally weiter."
+   },
+   {
+    "titel": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+    "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-22T17:38:10+00:00",
+    "text": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say."
+   },
+   {
+    "titel": "Shell Ditches More Renewable Energy Assets",
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Shell-Ditches-More-Renewable-Energy-Assets.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-22T17:30:00+00:00",
+    "text": "Shell has agreed to sell its remaining 31% stake in U.S. solar developer Silicon Ranch to funds managed by Apollo Global Management for $1.46 billion, adding another renewable energy business to the list of assets the oil majors are sheddi…",
+    "tags": [
+     "Rohstoffe"
+    ],
+    "wichtig": 1,
+    "kurz": "Shell has agreed to sell its remaining 31% stake in U.S."
+   },
+   {
+    "titel": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+    "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-22T17:15:35+00:00",
+    "text": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
+    "tags": [
+     "ETF",
+     "Zinsen/Wirtschaft",
+     "KI/Chips"
+    ],
+    "wichtig": 2,
+    "kurz": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
+    "titel_de": "Bitcoin hält sich bei rund 45.000 US-Dollar, während die Aktienkurse von Chipherstellern fallen und Anleger auf US-Inflationsdaten warten",
+    "kurz_de": "Bitcoin hatte Schwierigkeiten, wieder an Fahrt aufzunehmen, da die Aktien von Halbleiterunternehmen fielen und die ETF-Abflüsse im Dezember fast 2 Milliarden US-Dollar erreichten."
+   },
+   {
+    "titel": "Geplatzter Rekord-Deal: Galaxy muss 100 Millionen US-Dollar an BitGo zahlen",
+    "link": "https://www.btc-echo.de/news/geplatzter-rekord-deal-galaxy-muss-100-millionen-us-dollar-an-bitgo-zahlen-242923/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-22T17:14:00+00:00",
+    "text": "Nach vier Jahren Rechtsstreit gibt ein US-Gericht dem Krypto-Verwahrer BitGo recht. Für Galaxy Digital wird das teuer. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Nach vier Jahren Rechtsstreit gibt ein US-Gericht dem Krypto-Verwahrer BitGo recht.",
+    "titel_de": "Geplatzter Rekord-Deal: Galaxy muss 100 Millionen US-Dollar an BitGo zahlen",
+    "kurz_de": "Nach vier Jahren Rechtsstreit gibt ein US-Gericht dem Krypto-Verwahrer BitGo recht."
+   },
+   {
+    "titel": "Houthis and Yemen government trade blame after strike kills 17",
+    "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-22T17:11:51+00:00",
+    "text": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area."
+   },
+   {
+    "titel": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI",
+    "link": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
+    "quelle": "Decrypt",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-22T17:01:03+00:00",
+    "text": "OpenClaw and Hermes helped turn autonomous AI assistants into a global phenomenon in 2026, pushing tech giants to rethink how people interact with software, the internet, and even digital money.",
+    "tags": [
+     "Regulierung",
+     "KI/Chips"
+    ],
+    "wichtig": 2,
+    "kurz": "OpenClaw and Hermes helped turn autonomous AI assistants into a global phenomenon in 2026, pushing tech giants to rethink how people interact with software, the internet, and even digital money.",
+    "titel_de": "Decrypts aufstrebender Technologietrend des Jahres 2026: Agentive KI",
+    "kurz_de": "OpenClaw und Hermes trugen 2026 dazu bei, autonome KI-Assistenten zu einem globalen Phänomen zu machen, und veranlassten die Technologiegiganten dazu, die Art und Weise, wie Menschen mit Software, dem Internet und sogar mit digitalem Geld interagieren, zu überdenken."
+   },
+   {
+    "titel": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+    "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-22T16:41:08+00:00",
+    "text": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final."
+   },
+   {
+    "titel": "“Man wird immer gläserner”: Steuerberater über die Krypto-Selbstanzeige",
+    "link": "https://www.btc-echo.de/news/krypto-steuer-2027-was-anleger-beachten-sollten-242915/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-22T16:40:00+00:00",
+    "text": "Für Krypto-Anleger mit unversteuerten Gewinnen drängt die Zeit. Krypto-Börsen melden künftig Daten direkt ans Finanzamt, die strafbefreiende Selbstanzeige könnte wegfallen. Steuerberater Maximilian Klein erklärt, worauf Anleger nun achten…",
+    "tags": [
+     "Regulierung"
+    ],
+    "wichtig": 1,
+    "kurz": "Für Krypto-Anleger mit unversteuerten Gewinnen drängt die Zeit.",
+    "titel_de": "“Man wird immer gläserner”: Steuerberater über die Krypto-Selbstanzeige",
+    "kurz_de": "Für Krypto-Anleger mit unversteuerten Gewinnen drängt die Zeit."
+   },
+   {
+    "titel": "Brent Surges to $94 in Pre-Christmas Rally",
+    "link": "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-22T16:39:00+00:00",
+    "text": "Brent surged by $10 to $94 during the last week before Christmas as escalating Middle East tensions threaten to reignite the global oil supply crisis. High LNG Prices Are Sowing the Seeds of Their Own Collapse - Even though global LNG pric…",
+    "tags": [
+     "Rohstoffe"
+    ],
+    "wichtig": 2,
+    "kurz": "Brent surged by $10 to $94 during the last week before Christmas as escalating Middle East tensions threaten to reignite the global oil supply crisis.",
+    "titel_de": "Brent steigt im Vorfeld von Weihnachten auf 94 US-Dollar",
+    "kurz_de": "Der Brent-Preis stieg in der letzten Woche vor Weihnachten um 10 US-Dollar auf 94 US-Dollar, da die eskalierenden Spannungen im Nahen Osten drohen, die globale Ölversorgungskrise erneut zu entfachen."
+   },
+   {
+    "titel": "France Urges Fuel Retailers to Maintain Discounts until End of February",
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/France-Urges-Fuel-Retailers-to-Maintain-Discounts-until-End-of-February.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-22T16:30:00+00:00",
+    "text": "France is urging fuel retailers to maintain their current discounts on the prices of fuels until the end of February, Mathieu Lefevre, spokesperson for the French government, told franceinfo radio on Tuesday. French retailers, including su…",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "France is urging fuel retailers to maintain their current discounts on the prices of fuels until the end of February, Mathieu Lefevre, spokesperson for the French government, told franceinfo radio on…"
+   },
+   {
+    "titel": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
+    "link": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
+    "quelle": "Decrypt",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-22T16:01:02+00:00",
+    "text": "The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed."
+   },
+   {
+    "titel": "Norway’s Oil Production Plunges Nearly 9% as Europe Heads Into Peak Winter",
+    "link": "https://oilprice.com/Energy/Crude-Oil/Norways-Oil-Production-Plunges-Nearly-9-as-Europe-Heads-Into-Peak-Winter.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-22T16:00:00+00:00",
+    "text": "Norway’s crude oil output plunged nearly 9% year-on-year in November, while natural gas supplies also weakened ahead of peak European winter demand, with both commodities falling short of the Norwegian Offshore Directorate’s forecasts.Prel…",
+    "tags": [
+     "Rohstoffe"
+    ],
+    "wichtig": 2,
+    "kurz": "Norway’s crude oil output plunged nearly 9% year-on-year in November, while natural gas supplies also weakened ahead of peak European winter demand, with both commodities falling short of the Norwegi…"
+   },
+   {
+    "titel": "Big Tech Emissions Soar on Growing AI Demand",
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Big-Tech-Emissions-Soar-on-Growing-AI-Demand.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-22T15:30:00+00:00",
+    "text": "Emissions from energy use at the world’s biggest hyperscalers jumped by one-fifth in 2025 from 2024 as utilities serving their power needs boosted gas-fired power generation and delayed coal plant retirements, an analysis by the Financial…",
+    "tags": [
+     "KI/Chips"
+    ],
+    "wichtig": 2,
+    "kurz": "Emissions from energy use at the world’s biggest hyperscalers jumped by one-fifth in 2025 from 2024 as utilities serving their power needs boosted gas-fired power generation and delayed coal plant re…"
+   },
+   {
+    "titel": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+    "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-22T15:18:27+00:00",
+    "text": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 2,
+    "kurz": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
+   },
+   {
+    "titel": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
+    "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
+    "quelle": "Decrypt",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-22T15:18:13+00:00",
+    "text": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm."
+   },
    {
     "titel": "Festive 1p supermarket veg sale causes farmer fury",
     "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
@@ -54,18 +497,6 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs."
-   },
-   {
-    "titel": "Major Xbox outage stops some gamers from logging in and playing games",
-    "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-22T15:01:38+00:00",
-    "text": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\"."
    },
    {
     "titel": "U.S. Intelligence Links Russia to Deadly Blasts at Major European TNT Plant",
@@ -212,8 +643,8 @@
     "kurz": "Russia has just launched production from a massive gas field in the Arctic, but output that was previously expected to feed a new pipeline to China will now be used for domestic Russian consumption a…"
    },
    {
-    "titel": "Marktbericht: US-Exportkontrollen sollen auch Europäer treffen",
-    "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-us-exportkontrollen-asml-zeiss-100.html",
+    "titel": "US-Exportkontrollen sollen auch Europäer treffen",
+    "link": "https://www.tagesschau.de/wirtschaft/finanzen/us-exportkontrollen-asml-zeiss-100.html",
     "quelle": "tagesschau Wirtschaft",
     "bereich": "Wirtschaft",
     "sprache": "de",
@@ -224,7 +655,7 @@
     ],
     "wichtig": 1,
     "kurz": "Mit seinen strikteren Exportkontrollen für Computerchips trifft der US-Kongress auch Unternehmen in Europa.",
-    "titel_de": "Marktbericht: US-Exportkontrollen sollen auch Europäer treffen",
+    "titel_de": "US-Exportkontrollen sollen auch Europäer treffen",
     "kurz_de": "Mit seinen strikteren Exportkontrollen für Computerchips trifft der US-Kongress auch Unternehmen in Europa."
    },
    {
@@ -324,20 +755,6 @@
     "kurz": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi."
    },
    {
-    "titel": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
-    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-22T12:42:34+00:00",
-    "text": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
-    "tags": [
-     "Prominente"
-    ],
-    "wichtig": 1,
-    "kurz": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed."
-   },
-   {
     "titel": "QatarEnergy Signs LNG Supply Deal with South Korea’s KOGAS",
     "link": "https://oilprice.com/Latest-Energy-News/World-News/QatarEnergy-Signs-LNG-Supply-Deal-with-South-Koreas-KOGAS.html",
     "quelle": "OilPrice",
@@ -409,18 +826,6 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "South Korea’s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin’s short-term recovery."
-   },
-   {
-    "titel": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-    "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-22T11:40:09+00:00",
-    "text": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say."
    },
    {
     "titel": "100 Prozent Zustimmung: Aptos aktiviert quantenresistente Signaturen",
@@ -589,18 +994,6 @@
     "kurz": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright."
    },
    {
-    "titel": "EVs Close In on 25% of Europe’s New Car Market",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/EVs-Close-In-on-25-of-Europes-New-Car-Market.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-22T08:45:00+00:00",
-    "text": "Electric vehicles’ share of the EU car market moved closer to 25%, hitting 24.2% as of November, car sales numbers from the European Automobile Manufacturers’ Association released today showed. The above market share is for battery-electri…",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Electric vehicles’ share of the EU car market moved closer to 25%, hitting 24.2% as of November, car sales numbers from the European Automobile Manufacturers’ Association released today showed."
-   },
-   {
     "titel": "Commerzbank-Übernahme: Vorstände bieten UniCredit Rücktritt an",
     "link": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html",
     "quelle": "tagesschau Wirtschaft",
@@ -679,21 +1072,6 @@
     "kurz": "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus."
    },
    {
-    "titel": "RBC Challenges 2027 Oil Glut Forecasts and Warns of $120 Crude",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/RBC-Challenges-2027-Oil-Glut-Forecasts-and-Warns-of-120-Crude.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-22T07:30:00+00:00",
-    "text": "Oil supply may not swing into a glut next year, according to RBC Capital Markets, which estimates the risk of further escalation in the Middle East as considerable, as the prospect of an end to the war between the United States, Israel, an…",
-    "tags": [
-     "Krieg/Konflikt",
-     "Rohstoffe"
-    ],
-    "wichtig": 2,
-    "kurz": "Oil supply may not swing into a glut next year, according to RBC Capital Markets, which estimates the risk of further escalation in the Middle East as considerable, as the prospect of an end to the w…"
-   },
-   {
     "titel": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
     "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Wirtschaft",
@@ -723,20 +1101,6 @@
     "kurz_de": "Ein steigender Ölpreis und neue Inflationsdaten setzen den Krypto-Markt unter Druck."
    },
    {
-    "titel": "Wirtschaft vor acht vom 21.12.2026",
-    "link": "https://www.tagesschau.de/video/video-1705268.html",
-    "quelle": "tagesschau Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "de",
-    "zeit": "2026-12-22T06:38:43+00:00",
-    "text": "Wirtschaft vor acht vom 21.12.2026",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Wirtschaft vor acht vom 21.12.2026",
-    "titel_de": "Wirtschaft vor acht vom 21.12.2026",
-    "kurz_de": "Wirtschaft vor acht vom 21.12.2026"
-   },
-   {
     "titel": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
     "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
@@ -749,20 +1113,6 @@
     ],
     "wichtig": 1,
     "kurz": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown."
-   },
-   {
-    "titel": "Oil Prices Slip as Saudi Crude Exports Hit an Eight-Month High",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Saudi-Crude-Exports-Hit-an-Eight-Month-High.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-22T05:50:00+00:00",
-    "text": "Crude oil prices moved lower today as news of a strong rebound in Saudi exports in October weighed on the market following Monday’s gains. At the time of writing, Brent crude was trading at $90.39 per barrel and West Texas Intermediate was…",
-    "tags": [
-     "Rohstoffe"
-    ],
-    "wichtig": 1,
-    "kurz": "Crude oil prices moved lower today as news of a strong rebound in Saudi exports in October weighed on the market following Monday’s gains."
    },
    {
     "titel": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
@@ -822,18 +1172,6 @@
     "kurz": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets."
    },
    {
-    "titel": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
-    "link": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-22T00:34:03+00:00",
-    "text": "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction."
-   },
-   {
     "titel": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
     "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "quelle": "Cointelegraph",
@@ -856,18 +1194,6 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "Many relationships start at work, despite there being a host of emotional and professional risks."
-   },
-   {
-    "titel": "China Ships 505 Kilograms of Gallium to a U.S. Market That Needs 20 Tons",
-    "link": "https://oilprice.com/Metals/Commodities/China-Ships-505-Kilograms-of-Gallium-to-a-US-Market-That-Needs-20-Tons.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-22T00:00:00+00:00",
-    "text": "For the first time since 2023, China in November shipped gallium to the United States, a 505-kilogram cargo that Chinese customs data released on Sunday recorded, Reuters reported. While it makes for a good headline at a time of critical n…",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "For the first time since 2023, China in November shipped gallium to the United States, a 505-kilogram cargo that Chinese customs data released on Sunday recorded, Reuters reported."
    },
    {
     "titel": "Bangladesh banks begin restoring online services after cyberattack fears",
@@ -904,23 +1230,6 @@
     "kurz_de": "Ein Vertreter der EZB warnte davor, dass die Fortschritte bei der KI Cyberangriffe immer ausgefeilter machen, und forderte eine eigene EU-Behörde für Cybersicherheit."
    },
    {
-    "titel": "Saudi Arabia Overtakes Russia as China’s Top Oil Supplier in November",
-    "link": "https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Overtakes-Russia-as-Chinas-Top-Oil-Supplier-in-November.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-21T23:00:00+00:00",
-    "text": "China’s crude oil imports from the Middle East are rebounding, and purchases from Russia and Iran dipped, supporting reports of recovering crude flows out of the Persian Gulf. China is replenishing its oil inventories right now, but demand…",
-    "tags": [
-     "Krieg/Konflikt",
-     "Rohstoffe"
-    ],
-    "wichtig": 2,
-    "kurz": "China’s crude oil imports from the Middle East are rebounding, and purchases from Russia and Iran dipped, supporting reports of recovering crude flows out of the Persian Gulf.",
-    "titel_de": "Saudi-Arabien überholt Russland im November als Chinas größter Öllieferant",
-    "kurz_de": "Chinas Rohölimporte aus dem Nahen Osten erholen sich, während die Einkäufe aus Russland und dem Iran zurückgingen, was die Berichte über eine Erholung der Rohölströme aus dem Persischen Golf stützt."
-   },
-   {
     "titel": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
     "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Wirtschaft",
@@ -945,18 +1254,6 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad."
-   },
-   {
-    "titel": "BAAJA Cuts Federal Red Tape, but Solar's Real Bottleneck Is Local",
-    "link": "https://oilprice.com/Alternative-Energy/Solar-Energy/BAAJA-Cuts-Federal-Red-Tape-but-Solars-Real-Bottleneck-Is-Local.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-21T22:00:00+00:00",
-    "text": "The United States just passed the most sweeping energy policy reform in decades, with major implications for the nation’s soaring solar industry. While the Bipartisan American Affordability and Jobs Act (BAAJA) is aimed at cutting away the…",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The United States just passed the most sweeping energy policy reform in decades, with major implications for the nation’s soaring solar industry."
    },
    {
     "titel": "US Congress passes bill to ban prediction market bets on war, death",
@@ -991,20 +1288,6 @@
     "kurz": "Research from HashKey and Hong Kong academics points to uncertainty over business demand, recurring usage and cost savings from autonomous payments."
    },
    {
-    "titel": "Big Oil Resists Spending Spree Despite Record 2026 Windfall",
-    "link": "https://oilprice.com/Energy/Crude-Oil/Big-Oil-Resists-Spending-Spree-Despite-Record-2026-Windfall.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-21T21:00:00+00:00",
-    "text": "The biggest international oil companies remain cautious about splurging the billions of dollars of extra cash they have amassed in 2026, one of the most turbulent years for global oil markets ever. ExxonMobil, Chevron, BP, Shell, and Total…",
-    "tags": [
-     "Rohstoffe"
-    ],
-    "wichtig": 1,
-    "kurz": "The biggest international oil companies remain cautious about splurging the billions of dollars of extra cash they have amassed in 2026, one of the most turbulent years for global oil markets ever."
-   },
-   {
     "titel": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
     "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Wirtschaft",
@@ -1020,287 +1303,11 @@
     "kurz": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
     "titel_de": "Microsoft-Chef kritisiert die „stetig steigenden Steuern“, die durch neue KI-Modelle entstehen",
     "kurz_de": "Satya Nadella kritisierte große KI-orientierte Unternehmen dafür, dass sie mehr Cyberprobleme verursachen, als sie lösen."
-   },
-   {
-    "titel": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
-    "link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-21T20:38:35+00:00",
-    "text": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients."
-   },
-   {
-    "titel": "Can NABEP’s Oil Expansion Help Revive Venezuela?",
-    "link": "https://oilprice.com/Energy/Crude-Oil/Venezuelas-Oil-Revival-Raises-Questions-Over-Who-Really-Benefits.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-21T20:00:00+00:00",
-    "text": "Recent production, export, and restoration data offer a way to examine whether Venezuela's recovering oil-sector activity can translate into sustained employment, stronger domestic businesses, and increased public revenues. When senior mem…",
-    "tags": [
-     "Rohstoffe"
-    ],
-    "wichtig": 1,
-    "kurz": "Recent production, export, and restoration data offer a way to examine whether Venezuela's recovering oil-sector activity can translate into sustained employment, stronger domestic businesses, and in…"
-   },
-   {
-    "titel": "Saudi Arabia Pumps More Crude Than in January but Exports Less",
-    "link": "https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Pumps-More-Crude-Than-in-January-but-Exports-Less.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-21T19:30:00+00:00",
-    "text": "Saudi Arabia pumped more crude in October than in January, before the Iran war, but exported less of it. Production rose about 26% from September to 10.56 million bpd, above January's 10.10 million bpd, according to Joint Organizations Dat…",
-    "tags": [
-     "Krieg/Konflikt",
-     "Rohstoffe"
-    ],
-    "wichtig": 2,
-    "kurz": "Saudi Arabia pumped more crude in October than in January, before the Iran war, but exported less of it."
-   },
-   {
-    "titel": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-    "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-21T19:25:26+00:00",
-    "text": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
-    "tags": [
-     "ETF"
-    ],
-    "wichtig": 1,
-    "kurz": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization."
-   },
-   {
-    "titel": "Top 10 Best-Performing Crypto Assets of 2026",
-    "link": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
-    "quelle": "Decrypt",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-21T19:01:03+00:00",
-    "text": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains."
-   },
-   {
-    "titel": "Two polar bears killed in Iceland after rare sighting in country",
-    "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-21T18:58:37+00:00",
-    "text": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said."
-   },
-   {
-    "titel": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-    "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-21T18:35:49+00:00",
-    "text": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 1,
-    "kurz": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks."
-   },
-   {
-    "titel": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
-    "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-21T18:26:41+00:00",
-    "text": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025."
-   },
-   {
-    "titel": "Bitcoin: Erste gute Zeichen, aber (noch) kein Retter in Sicht",
-    "link": "https://www.btc-echo.de/news/bitcoin-erste-gute-zeichen-aber-noch-kein-retter-in-sicht-242846/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-21T18:00:00+00:00",
-    "text": "Die Wale kaufen wieder zu, die ETF-Abflüsse lassen nach. Doch der Hebel steigt, frisches Geld fehlt, und die großen Bitcoin-Firmen kämpfen mit eigenen Problemen. Source: BTC-ECHO BTC-ECHO",
-    "tags": [
-     "ETF"
-    ],
-    "wichtig": 1,
-    "kurz": "Die Wale kaufen wieder zu, die ETF-Abflüsse lassen nach.",
-    "titel_de": "Bitcoin: Erste gute Zeichen, aber (noch) kein Retter in Sicht",
-    "kurz_de": "Die Wale kaufen wieder zu, die ETF-Abflüsse lassen nach."
-   },
-   {
-    "titel": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-    "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-21T17:59:27+00:00",
-    "text": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era."
-   },
-   {
-    "titel": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-    "link": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-21T17:42:56+00:00",
-    "text": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
-    "tags": [
-     "Krieg/Konflikt",
-     "Rohstoffe",
-     "Zinsen/Wirtschaft"
-    ],
-    "wichtig": 2,
-    "kurz": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January."
-   },
-   {
-    "titel": "Bitget EU erhält MiCA-Lizenz und bereitet Europa-Expansion vor",
-    "link": "https://www.btc-echo.de/news/bitget-eu-erhaelt-mica-lizenz-und-bereitet-europa-expansion-vor-242868/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-21T17:40:48+00:00",
-    "text": "Eine klassische Krypto-Börse wird Bitget EU nicht. Was Anleger stattdessen erwartet und wann es in Deutschland losgeht. Source: BTC-ECHO BTC-ECHO",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 1,
-    "kurz": "Eine klassische Krypto-Börse wird Bitget EU nicht.",
-    "titel_de": "Bitget EU erhält MiCA-Lizenz und bereitet Europa-Expansion vor",
-    "kurz_de": "Eine klassische Krypto-Börse wird Bitget EU nicht."
-   },
-   {
-    "titel": "Beirut port blast judge issues new arrest warrants for former senior officials",
-    "link": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-21T17:38:19+00:00",
-    "text": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
-    "tags": [],
-    "wichtig": 1,
-    "kurz": "Thirty people, including a former prime minister, have already been summoned to appear before a judge."
-   },
-   {
-    "titel": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
-    "link": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
-    "quelle": "Decrypt",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-21T17:01:03+00:00",
-    "text": "From powering the AI boom to rattling global markets with his resignation, Nvidia’s founder demonstrated in 2026 just how much of the technology industry depends on one man in a leather jacket.",
-    "tags": [
-     "KI/Chips"
-    ],
-    "wichtig": 1,
-    "kurz": "From powering the AI boom to rattling global markets with his resignation, Nvidia’s founder demonstrated in 2026 just how much of the technology industry depends on one man in a leather jacket."
-   },
-   {
-    "titel": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
-    "link": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-21T16:48:15+00:00",
-    "text": "An estimated $4.97 million in digital assets was drained from TAC’s bridge, months after the project pledged to strengthen its security measures.",
-    "tags": [
-     "Hack/Betrug"
-    ],
-    "wichtig": 2,
-    "kurz": "An estimated $4.97 million in digital assets was drained from TAC’s bridge, months after the project pledged to strengthen its security measures.",
-    "titel_de": "TAC-Bridge erleidet den dritten Sicherheitsverstoß im Jahr 2026, während der Token um 88 % einbricht",
-    "kurz_de": "Schätzungsweise 4,97 Millionen US-Dollar an digitalen Assets wurden von der Bridge von TAC abgezogen, Monate nachdem das Projekt versprochen hatte, seine Sicherheitsmaßnahmen zu verstärken."
-   },
-   {
-    "titel": "Greenland's PM says plan made in case he was seized by US",
-    "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-21T16:47:35+00:00",
-    "text": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
-    "tags": [],
-    "wichtig": 1,
-    "kurz": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation."
-   },
-   {
-    "titel": "Krypto-Milliardär Arthur Hayes warnt: Bitcoin droht ein letzter Abverkauf",
-    "link": "https://www.btc-echo.de/news/krypto-milliardaer-warnt-bitcoin-droht-ein-letzter-abverkauf-242838/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-21T16:00:00+00:00",
-    "text": "Arthur Hayes rechnet vor Jahresende mit einem weiteren Bitcoin-Abverkauf. Wann eröffnet sich die große Kaufchance für Anleger? Source: BTC-ECHO BTC-ECHO",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Arthur Hayes rechnet vor Jahresende mit einem weiteren Bitcoin-Abverkauf.",
-    "titel_de": "Krypto-Milliardär Arthur Hayes warnt: Bitcoin droht ein letzter Abverkauf",
-    "kurz_de": "Arthur Hayes rechnet vor Jahresende mit einem weiteren Bitcoin-Abverkauf."
-   },
-   {
-    "titel": "Cyberangriffe auf Banken: EZB-Aufseherin rät zu Bargeld für den Notfall",
-    "link": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html",
-    "quelle": "tagesschau Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "de",
-    "zeit": "2026-12-21T14:53:47+00:00",
-    "text": "Cyberattacken auf Finanzinstitute nehmen zu. Verbraucher sollten deshalb vorsichtshalber ausreichend Bargeld im Haushalt haben, rät Anneli Tuominen, Bankenaufseherin der Europäischen Zentralbank.",
-    "tags": [
-     "Krieg/Konflikt",
-     "Zinsen/Wirtschaft"
-    ],
-    "wichtig": 3,
-    "kurz": "Cyberattacken auf Finanzinstitute nehmen zu.",
-    "titel_de": "Cyberangriffe auf Banken: EZB-Aufseherin rät zu Bargeld für den Notfall",
-    "kurz_de": "Cyberattacken auf Finanzinstitute nehmen zu."
-   },
-   {
-    "titel": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-    "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
-    "quelle": "Decrypt",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-21T14:28:41+00:00",
-    "text": "Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy."
-   },
-   {
-    "titel": "Strategy kauft Bitcoin für 68 Millionen Dollar: Warum Michael Saylor trotzdem bremst",
-    "link": "https://www.btc-echo.de/news/strategy-kauft-bitcoin-warum-michael-saylor-jetzt-bremst-242853/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-21T14:15:00+00:00",
-    "text": "Strategy hat erneut 1.500 Bitcoin gekauft. Doch Michael Saylor steckt inzwischen deutlich mehr Geld in eigene Aktienrückkäufe als in BTC. Source: BTC-ECHO BTC-ECHO",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Strategy hat erneut 1.500 Bitcoin gekauft.",
-    "titel_de": "Strategy kauft Bitcoin für 68 Millionen Dollar: Warum Michael Saylor trotzdem bremst",
-    "kurz_de": "Strategy hat erneut 1.500 Bitcoin gekauft."
    }
   ]
  },
  "etfs": {
-  "stand": "2026-12-22T15:18:47+00:00",
+  "stand": "2026-12-22T20:58:22+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
@@ -1311,15 +1318,15 @@
     "region": "Welt (Industrieländer)",
     "tv": "XETR:EUNL",
     "art": "ETF",
-    "preis": 130.19,
+    "preis": 130.275,
     "datum": "2026-12-22",
-    "aend1d": 1.9458909204807862,
-    "aend1w": 4.713263090163267,
-    "aend1m": 6.091349875728302,
-    "aend1y": 17.114199613187587,
-    "aend3y": 58.67154174283973,
-    "aend5y": 66.00785473834539,
-    "pa5y": 10.668934197849111,
+    "aend1d": 2.012450569672297,
+    "aend1w": 4.781629534303877,
+    "aend1m": 6.160616061606161,
+    "aend1y": 17.190662528673585,
+    "aend3y": 58.77513711151738,
+    "aend5y": 66.11623992655309,
+    "pa5y": 10.683381396103542,
     "verlauf": [
      77.58,
      79.25,
@@ -1575,7 +1582,7 @@
      127.2,
      129.68,
      126.64,
-     130.19
+     130.28
     ]
    },
    {
@@ -1586,15 +1593,15 @@
     "region": "Ganze Welt inkl. Schwellenländer",
     "tv": "XETR:VWCE",
     "art": "ETF",
-    "preis": 169.04,
+    "preis": 169.22,
     "datum": "2026-12-22",
-    "aend1d": 1.549921903159901,
-    "aend1w": 4.39723320158103,
-    "aend1m": 6.08761139701266,
-    "aend1y": 17.063711911357338,
-    "aend3y": 58.45519310086238,
-    "aend5y": 62.82026584473126,
-    "pa5y": 10.240631379854648,
+    "aend1d": 1.6580559894268765,
+    "aend1w": 4.50839920948618,
+    "aend1m": 6.200577381699501,
+    "aend1y": 17.18836565096953,
+    "aend3y": 58.623922009748775,
+    "aend5y": 62.99364284338278,
+    "pa5y": 10.264099040868224,
     "verlauf": [
      102.72,
      104.72,
@@ -1850,7 +1857,7 @@
      165.46,
      168.96,
      165.0,
-     169.04
+     169.22
     ]
    },
    {
@@ -1861,15 +1868,15 @@
     "region": "USA",
     "tv": "XETR:SXR8",
     "art": "ETF",
-    "preis": 737.0,
+    "preis": 737.56,
     "datum": "2026-12-22",
-    "aend1d": 1.9674036359611513,
-    "aend1w": 5.366997397992734,
-    "aend1m": 6.18678500417833,
-    "aend1y": 17.66396321604189,
-    "aend3y": 62.61059506210973,
-    "aend5y": 72.67232088468208,
-    "pa5y": 11.543571314485025,
+    "aend1d": 2.044882260162151,
+    "aend1w": 5.447059159923362,
+    "aend1m": 6.267469671209991,
+    "aend1y": 17.75336866977455,
+    "aend3y": 62.73415263773359,
+    "aend5y": 72.80352373365821,
+    "pa5y": 11.560517155320182,
     "verlauf": [
      422.15,
      432.63,
@@ -2125,7 +2132,7 @@
      719.18,
      730.32,
      713.62,
-     737.0
+     737.56
     ]
    },
    {
@@ -2136,15 +2143,15 @@
     "region": "Schwellenländer",
     "tv": "XETR:IS3N",
     "art": "ETF",
-    "preis": 43.945,
+    "preis": 44.034,
     "datum": "2026-12-22",
-    "aend1d": -1.6428299648604483,
-    "aend1w": 2.4932363093572274,
-    "aend1m": 7.300695885728237,
-    "aend1y": 16.219718607849366,
-    "aend3y": 55.447470817120625,
-    "aend5y": 40.8900003206053,
-    "pa5y": 7.096686442047084,
+    "aend1d": -1.4436312361512216,
+    "aend1w": 2.7008116428771434,
+    "aend1m": 7.518007569283358,
+    "aend1y": 16.45509362107267,
+    "aend3y": 55.76229218252564,
+    "aend5y": 41.17533904010773,
+    "pa5y": 7.140031044964257,
     "verlauf": [
      30.95,
      31.13,
@@ -2400,7 +2407,7 @@
      43.49,
      44.88,
      43.94,
-     43.95
+     44.03
     ]
    },
    {
@@ -2411,15 +2418,15 @@
     "region": "US-Technologie",
     "tv": "XETR:SXRV",
     "art": "ETF",
-    "preis": 1472.2,
+    "preis": 1471.2,
     "datum": "2026-12-22",
-    "aend1d": 0.7528059129482623,
-    "aend1w": 5.776692053455967,
-    "aend1m": 9.68559082104008,
-    "aend1y": 18.515536950571576,
-    "aend3y": 69.47162426614481,
-    "aend5y": 80.63803680981596,
-    "pa5y": 12.554235101185206,
+    "aend1d": 0.6843690117711576,
+    "aend1w": 5.704842649806019,
+    "aend1m": 9.61108627626286,
+    "aend1y": 18.435034616003865,
+    "aend3y": 69.35650972717853,
+    "aend5y": 80.5153374233129,
+    "pa5y": 12.538940327539594,
     "verlauf": [
      804.6,
      823.9,
@@ -2686,15 +2693,15 @@
     "region": "Gold",
     "tv": "XETR:4GLD",
     "art": "ETC",
-    "preis": 108.36,
+    "preis": 108.15,
     "datum": "2026-12-22",
-    "aend1d": -1.8478260869565277,
-    "aend1w": -1.9721367830649594,
-    "aend1m": 4.413181730583915,
-    "aend1y": -10.660400692555038,
-    "aend3y": 80.43460161518607,
-    "aend5y": 111.04294478527609,
-    "pa5y": 16.111214477764825,
+    "aend1d": -2.0380434782608647,
+    "aend1w": -2.162113262167542,
+    "aend1m": 4.210830603199089,
+    "aend1y": -10.833539450902796,
+    "aend3y": 80.08492215469154,
+    "aend5y": 110.63394683026586,
+    "pa5y": 16.066175203356046,
     "verlauf": [
      50.98,
      51.16,
@@ -2950,7 +2957,7 @@
      106.72,
      111.33,
      110.63,
-     108.36
+     108.15
     ]
    },
    {
@@ -2961,15 +2968,15 @@
     "region": "Welt (Industrieländer)",
     "tv": "XETR:XDWD",
     "art": "ETF",
-    "preis": 142.405,
+    "preis": 142.525,
     "datum": "2026-12-22",
-    "aend1d": 1.899821109123434,
-    "aend1w": 4.663383801264143,
-    "aend1m": 6.066587218829156,
-    "aend1y": 17.147910496873962,
-    "aend3y": 58.764047449161616,
-    "aend5y": 65.977062402387,
-    "pa5y": 10.664828358551937,
+    "aend1d": 1.9856887298747905,
+    "aend1w": 4.751580185212401,
+    "aend1m": 6.155966036049465,
+    "aend1y": 17.24662717999341,
+    "aend3y": 58.89783267927222,
+    "aend5y": 66.11692580246627,
+    "pa5y": 10.683472795884729,
     "verlauf": [
      84.87,
      86.71,
@@ -3225,7 +3232,7 @@
      139.31,
      141.97,
      138.57,
-     142.41
+     142.53
     ]
    },
    {
@@ -3236,15 +3243,15 @@
     "region": "Ganze Welt inkl. Schwellenländer",
     "tv": "XETR:IUSQ",
     "art": "ETF",
-    "preis": 108.34,
+    "preis": 108.36,
     "datum": "2026-12-22",
-    "aend1d": 1.5560554930633685,
-    "aend1w": 4.454300038565373,
-    "aend1m": 6.174049392395142,
-    "aend1y": 17.136987782462974,
-    "aend3y": 58.71667154995603,
-    "aend5y": 63.45805672902836,
-    "pa5y": 10.32686212152738,
+    "aend1d": 1.5748031496062964,
+    "aend1w": 4.473582722715008,
+    "aend1m": 6.193649549196389,
+    "aend1y": 17.158611741809928,
+    "aend3y": 58.7459712862584,
+    "aend5y": 63.488231744115865,
+    "pa5y": 10.330935177326195,
     "verlauf": [
      65.61,
      66.93,
@@ -3500,7 +3507,7 @@
      106.08,
      108.26,
      105.68,
-     108.34
+     108.36
     ]
    },
    {
@@ -3511,15 +3518,15 @@
     "region": "Ganze Welt inkl. Schwellenländer",
     "tv": "XETR:VGWL",
     "art": "ETF",
-    "preis": 162.76,
+    "preis": 162.9,
     "datum": "2026-12-22",
-    "aend1d": 1.572641038442324,
-    "aend1w": 4.0664961636828645,
-    "aend1m": 5.756985055230657,
-    "aend1y": 15.51454932576295,
-    "aend3y": 51.489203276247196,
-    "aend5y": 49.733210671573126,
-    "pa5y": 8.408572912745505,
+    "aend1d": 1.6600099850224703,
+    "aend1w": 4.156010230179019,
+    "aend1m": 5.84795321637428,
+    "aend1y": 15.6139105748758,
+    "aend3y": 51.61950856291884,
+    "aend5y": 49.86200551977922,
+    "pa5y": 8.427216290675732,
     "verlauf": [
      107.52,
      109.58,
@@ -3775,7 +3782,7 @@
      159.96,
      163.1,
      159.36,
-     162.76
+     162.9
     ]
    },
    {
@@ -3786,15 +3793,15 @@
     "region": "Deutschland",
     "tv": "XETR:EXS1",
     "art": "ETF",
-    "preis": 213.85,
+    "preis": 213.75,
     "datum": "2026-12-22",
-    "aend1d": 3.0602409638554207,
-    "aend1w": 3.2343712285783255,
-    "aend1m": 4.674498286833084,
-    "aend1y": 6.366575478736625,
-    "aend3y": 52.8810408921933,
-    "aend5y": 60.09133103758047,
-    "pa5y": 9.868593052285512,
+    "aend1d": 3.0120481927710774,
+    "aend1w": 3.1860970311368586,
+    "aend1m": 4.625550660792954,
+    "aend1y": 6.3168366078089955,
+    "aend3y": 52.8095510437518,
+    "aend5y": 60.016469531366965,
+    "pa5y": 9.858315834664722,
     "verlauf": [
      132.2,
      134.62,
@@ -4061,15 +4068,15 @@
     "region": "Europa",
     "tv": "XETR:EXSA",
     "art": "ETF",
-    "preis": 64.43,
+    "preis": 64.5,
     "datum": "2026-12-22",
-    "aend1d": 2.1887390959556052,
-    "aend1w": 2.530235518777846,
-    "aend1m": 3.9361187288272426,
-    "aend1y": 11.105362993619593,
-    "aend3y": 36.446421008047444,
-    "aend5y": 35.21511017838408,
-    "pa5y": 6.219693832328166,
+    "aend1d": 2.2997620935765406,
+    "aend1w": 2.641629535327805,
+    "aend1m": 4.049040167768991,
+    "aend1y": 11.226073460941532,
+    "aend3y": 36.59466327827192,
+    "aend5y": 35.36201469045122,
+    "pa5y": 6.242764294550707,
     "verlauf": [
      47.23,
      48.33,
@@ -4336,15 +4343,15 @@
     "region": "Technologie weltweit",
     "tv": "XETR:XDWT",
     "art": "ETF",
-    "preis": 118.98,
+    "preis": 118.7,
     "datum": "2026-12-22",
-    "aend1d": 0.7792647806200259,
-    "aend1w": 7.150576368876083,
-    "aend1m": 8.796634967081207,
-    "aend1y": 18.95620875824835,
-    "aend3y": 83.04615384615386,
-    "aend5y": 99.2964824120603,
-    "pa5y": 14.788908602866568,
+    "aend1d": 0.5420972386921852,
+    "aend1w": 6.898414985590784,
+    "aend1m": 8.54059985369422,
+    "aend1y": 18.676264747050595,
+    "aend3y": 82.61538461538463,
+    "aend5y": 98.82747068676716,
+    "pa5y": 14.734830282916334,
     "verlauf": [
      58.94,
      60.42,
@@ -4600,7 +4607,7 @@
      114.18,
      115.78,
      113.06,
-     118.98
+     118.7
     ]
    },
    {
@@ -4611,13 +4618,13 @@
     "region": "Rüstung",
     "tv": "XETR:DFEN",
     "art": "ETF",
-    "preis": 57.41,
+    "preis": 57.28,
     "datum": "2026-12-22",
-    "aend1d": 5.805381496498341,
-    "aend1w": 4.495813614852562,
-    "aend1m": 23.42255186498978,
-    "aend1y": 9.770554493307838,
-    "aend3y": 151.1373578302712,
+    "aend1d": 5.5657943236269825,
+    "aend1w": 4.259191845649801,
+    "aend1m": 23.14307212727078,
+    "aend1y": 9.521988527724679,
+    "aend3y": 150.56867891513562,
     "aend5y": null,
     "pa5y": null,
     "verlauf": [
@@ -4820,15 +4827,15 @@
     "region": "Saubere Energie",
     "tv": "XETR:IQQH",
     "art": "ETF",
-    "preis": 7.905,
+    "preis": 7.927,
     "datum": "2026-12-22",
-    "aend1d": -0.5910462776659964,
-    "aend1w": 2.6890101325019566,
-    "aend1m": 7.60958344677376,
-    "aend1y": -2.6357925852937503,
-    "aend3y": -2.0324699467096363,
-    "aend5y": -26.46511627906977,
-    "pa5y": -5.963018115171115,
+    "aend1d": -0.31438631790744465,
+    "aend1w": 2.9747986489997214,
+    "aend1m": 7.90906615845357,
+    "aend1y": -2.3648232540953384,
+    "aend3y": -1.7598215392242045,
+    "aend5y": -26.260465116279075,
+    "pa5y": -5.91073438598515,
     "verlauf": [
      10.74,
      10.64,
@@ -5084,7 +5091,7 @@
      7.69,
      8.05,
      7.66,
-     7.91
+     7.93
     ]
    },
    {
@@ -5095,15 +5102,15 @@
     "region": "KI (Künstliche Intelligenz)",
     "tv": "XETR:XAIX",
     "art": "ETF",
-    "preis": 208.25,
+    "preis": 208.45,
     "datum": "2026-12-22",
-    "aend1d": 1.5358361774744145,
-    "aend1w": 6.8277418692931136,
-    "aend1m": 12.921592018219297,
-    "aend1y": 35.738495632903145,
-    "aend3y": 108.75100240577385,
-    "aend5y": 132.05928237129484,
-    "pa5y": 18.33679123539389,
+    "aend1d": 1.6333495855680225,
+    "aend1w": 6.9303375397558264,
+    "aend1m": 13.030040125799802,
+    "aend1y": 35.868856733150835,
+    "aend3y": 108.95148356054527,
+    "aend5y": 132.2821484287943,
+    "pa5y": 18.359512264522593,
     "verlauf": [
      88.43,
      89.77,
@@ -5370,15 +5377,15 @@
     "region": "KI-Chips (Halbleiter)",
     "tv": "XETR:VVSM",
     "art": "ETF",
-    "preis": 78.42,
+    "preis": 78.68,
     "datum": "2026-12-22",
-    "aend1d": -4.459064327485374,
-    "aend1w": 6.317787418655096,
-    "aend1m": 11.614005123825777,
-    "aend1y": 49.68505439969459,
-    "aend3y": 161.00848726909635,
-    "aend5y": 198.5722444317533,
-    "pa5y": 24.45429430423993,
+    "aend1d": -4.142300194931758,
+    "aend1w": 6.670281995661598,
+    "aend1m": 11.984059208653575,
+    "aend1y": 50.18133231532735,
+    "aend3y": 161.8738558828424,
+    "aend5y": 199.56215495907102,
+    "pa5y": 24.536710240488535,
     "verlauf": [
      25.73,
      26.55,
@@ -5634,7 +5641,7 @@
      73.31,
      76.94,
      75.24,
-     78.42
+     78.68
     ]
    },
    {
@@ -5645,15 +5652,15 @@
     "region": "KI und Robotik",
     "tv": "XETR:2B76",
     "art": "ETF",
-    "preis": 17.11,
+    "preis": 17.112,
     "datum": "2026-12-22",
-    "aend1d": -0.5579449029408323,
-    "aend1w": 4.969325153374227,
-    "aend1m": 8.004039893952775,
-    "aend1y": 23.16441117189749,
-    "aend3y": 45.7658885670472,
-    "aend5y": 34.68198992443323,
-    "pa5y": 6.1358017437984635,
+    "aend1d": -0.546321050796239,
+    "aend1w": 4.981595092024516,
+    "aend1m": 8.01666456255521,
+    "aend1y": 23.178807947019852,
+    "aend3y": 45.78292724484578,
+    "aend5y": 34.69773299748109,
+    "pa5y": 6.138282885576984,
     "verlauf": [
      12.52,
      12.76,
