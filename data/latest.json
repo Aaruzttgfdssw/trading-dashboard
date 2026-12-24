@@ -1,62 +1,214 @@
 {
- "erzeugt": "2026-12-24T00:52:21+00:00",
+ "erzeugt": "2026-12-24T07:03:11+00:00",
  "kurse": {
-  "stand": "2026-12-24T00:52:21+00:00",
+  "stand": "2026-12-24T07:03:11+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 43987,
-    "aend24": -0.7478,
-    "aend7": 7.1336,
-    "aend1y": -46.1969,
-    "marktkap": 885221258451,
-    "volumen": 22358359532
+    "preis": 44562,
+    "aend24": 0.70477,
+    "aend7": 5.6562,
+    "aend1y": -45.2375,
+    "marktkap": 896697493927,
+    "volumen": 21367497326
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1429.15,
-    "aend24": 0.10057,
-    "aend7": 12.5504,
-    "aend1y": -48.4779,
-    "marktkap": 174826530812,
-    "volumen": 8222853114
+    "preis": 1441.27,
+    "aend24": 1.02398,
+    "aend7": 9.8668,
+    "aend1y": -47.3996,
+    "marktkap": 176311037716,
+    "volumen": 7498860862
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 55.21,
-    "aend24": -0.47689,
-    "aend7": 8.8071,
-    "aend1y": -52.2174,
-    "marktkap": 32936849397,
-    "volumen": 2793222653
+    "preis": 55.68,
+    "aend24": 1.49509,
+    "aend7": 6.8947,
+    "aend1y": -51.0065,
+    "marktkap": 33216133428,
+    "volumen": 2536792381
    }
   ]
  },
  "news": {
-  "stand": "2026-12-24T00:52:35+00:00",
+  "stand": "2026-12-24T07:03:25+00:00",
   "quelle": "Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
    {
-    "titel": "US-China trade truce extended by six months",
-    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
+    "titel": "Here’s what happened in crypto today",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
     "sprache": "en",
-    "zeit": "2026-12-24T00:39:29+00:00",
+    "zeit": "2026-12-24T06:00:00+00:00",
+    "text": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "tags": [
+     "Regulierung"
+    ],
+    "wichtig": 1,
+    "kurz": "Need to know what happened in crypto today?"
+   },
+   {
+    "titel": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+    "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-24T05:21:40+00:00",
+    "text": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 2,
+    "kurz": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+    "titel_de": "Zweitägiger Waffenstillstand zu Weihnachten zwischen der Ukraine und Russland nach schwerem Beschuss in Kraft",
+    "kurz_de": "Die Ukrainer hoffen, dass der erste landesweite Waffenstillstand seit dem Frühjahr am Ende eines weiteren Kriegsjahres für etwas Entspannung sorgen wird."
+   },
+   {
+    "titel": "US and China agree to extend trade truce by six months",
+    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-24T04:50:47+00:00",
     "text": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
     "tags": [
      "Prominente",
      "KI/Chips"
     ],
     "wichtig": 2,
-    "kurz": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+    "kurz": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+    "titel_de": "USA und China einigen sich auf Verlängerung des Handelskriegs-Stillstands um sechs Monate",
+    "kurz_de": "Der Schritt erfolgt, während Trump strengere US-Beschränkungen für Chips erwägt, ein Schritt, der von Peking kritisiert wird."
+   },
+   {
+    "titel": "Krypto-Markt 2027: Charles Schwab warnt vor der Inflation",
+    "link": "https://www.btc-echo.de/news/krypto-markt-2027-charles-schwab-warnt-vor-der-inflation-243009/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-24T04:30:00+00:00",
+    "text": "Charles Schwab sieht die Inflation 2027 als Risiko für den Krypto-Markt. Welche Rolle spielen Halving-Zyklus und Quantencomputer? Source: BTC-ECHO BTC-ECHO",
+    "tags": [
+     "Zinsen/Wirtschaft"
+    ],
+    "wichtig": 1,
+    "kurz": "Charles Schwab sieht die Inflation 2027 als Risiko für den Krypto-Markt.",
+    "titel_de": "Krypto-Markt 2027: Charles Schwab warnt vor der Inflation",
+    "kurz_de": "Charles Schwab sieht die Inflation 2027 als Risiko für den Krypto-Markt."
+   },
+   {
+    "titel": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+    "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-24T04:27:05+00:00",
+    "text": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges."
+   },
+   {
+    "titel": "Singapore bus driver shot dead by police after dramatic expressway chase",
+    "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-24T04:06:39+00:00",
+    "text": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries."
+   },
+   {
+    "titel": "Peru landslide death toll jumps as rescue efforts continue",
+    "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-24T03:38:18+00:00",
+    "text": "Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock."
+   },
+   {
+    "titel": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+    "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-24T03:20:17+00:00",
+    "text": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife."
+   },
+   {
+    "titel": "Bitcoin ETFs 2027: Kommen die Milliarden zurück in den Krypto-Markt?",
+    "link": "https://www.btc-echo.de/news/bitcoin-etfs-2027-kehren-die-milliarden-zurueck-242614/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-24T03:00:00+00:00",
+    "text": "Die Bitcoin Spot ETFs verbuchen 2026 das erste Mal Nettoabflüsse – und das in Höhe von über sieben Milliarden US-Dollar. Kann das Geld 2027 wieder zurückfließen? Source: BTC-ECHO BTC-ECHO",
+    "tags": [
+     "ETF"
+    ],
+    "wichtig": 2,
+    "kurz": "Die Bitcoin Spot ETFs verbuchen 2026 das erste Mal Nettoabflüsse – und das in Höhe von über sieben Milliarden US-Dollar.",
+    "titel_de": "Bitcoin ETFs 2027: Kommen die Milliarden zurück in den Krypto-Markt?",
+    "kurz_de": "Die Bitcoin Spot ETFs verbuchen 2026 das erste Mal Nettoabflüsse – und das in Höhe von über sieben Milliarden US-Dollar."
+   },
+   {
+    "titel": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+    "link": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-24T02:53:07+00:00",
+    "text": "Tether froze more than $3.7 billion in illicit assets this year.",
+    "tags": [
+     "Hack/Betrug"
+    ],
+    "wichtig": 2,
+    "kurz": "Tether froze more than $3.7 billion in illicit assets this year.",
+    "titel_de": "Polizei von Singapur und Tether stellen in 6 Stunden gestohlene Kryptowährungen im Wert von 3,8 Mio. USD sicher",
+    "kurz_de": "Tether hat in diesem Jahr mehr als 3,7 Milliarden US-Dollar an illegalen Vermögenswerten eingefroren."
+   },
+   {
+    "titel": "Severe weather sweeps across US on busiest travel day before Christmas",
+    "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-24T01:46:12+00:00",
+    "text": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south."
+   },
+   {
+    "titel": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+    "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-24T01:28:26+00:00",
+    "text": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down."
    },
    {
     "titel": "5 unsettling ways AI could change privacy forever",
@@ -85,31 +237,9 @@
      "Krieg/Konflikt"
     ],
     "wichtig": 2,
-    "kurz": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
-   },
-   {
-    "titel": "Severe weather sweeps across US on busiest travel day before Christmas",
-    "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-23T23:35:36+00:00",
-    "text": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south."
-   },
-   {
-    "titel": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
-    "link": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-23T23:00:52+00:00",
-    "text": "Japan has its version of Christmas - with lights, cake and, often, a date",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Japan has its version of Christmas - with lights, cake and, often, a date"
+    "kurz": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+    "titel_de": "Musks SpaceX sagt, es habe Starlink in der Ukraine wegen der Nutzung von Drohnen eingeschränkt",
+    "kurz_de": "In einer Erklärung begründete das Unternehmen seine Entscheidung damit, dass die Ukraine „umfangreiche“ nicht genehmigte Drohnenaktivitäten durchgeführt habe."
    },
    {
     "titel": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
@@ -138,20 +268,6 @@
     "kurz": "Two months ago, the price of liquefied gas on the Asian spot market topped $30 per million British thermal units, as war-driven supply disruption weighed on market balance."
    },
    {
-    "titel": "Here’s what happened in crypto today",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-23T21:19:00+00:00",
-    "text": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 1,
-    "kurz": "Need to know what happened in crypto today?"
-   },
-   {
     "titel": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
     "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
     "quelle": "Decrypt",
@@ -164,7 +280,9 @@
      "KI/Chips"
     ],
     "wichtig": 2,
-    "kurz": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list."
+    "kurz": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.",
+    "titel_de": "Das Jahr 2026 bei Ethereum: Ein kleineres „Schiff des Theseus“ im Rennen gegen Quanten- und KI-Bedrohungen",
+    "kurz_de": "Die Entwickler von Ethereum verbrachten das Jahr 2026 damit, die Neugestaltung nahezu des gesamten Protokolls zu planen, da Quantencomputing und KI ganz oben auf der Liste der Bedrohungen standen."
    },
    {
     "titel": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
@@ -213,6 +331,18 @@
     "kurz": "Washington’s latest attempt to curb China’s semiconductor ambitions could backfire spectacularly, with Beijing considering sweeping new rare earth export restrictions that threaten to disrupt Western…",
     "titel_de": "China erwägt Exportverbot für seltene Erden, während sich der Chipkrieg mit den USA zuspitzt",
     "kurz_de": "Washingtons jüngster Versuch, Chinas Ambitionen im Bereich der Halbleiter einzudämmen, könnte sich spektakulär rächen, da Peking umfassende neue Exportbeschränkungen für Seltene Erden in Erwägung zieht, die die westlichen …"
+   },
+   {
+    "titel": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+    "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-23T19:55:03+00:00",
+    "text": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years."
    },
    {
     "titel": "Wirtschaft vor acht vom 23.12.2026",
@@ -283,22 +413,6 @@
     ],
     "wichtig": 1,
     "kurz": "The total number of active drilling rigs for oil and gas in the United States rose in the latest reporting period, according to new data that Baker Hughes published Friday."
-   },
-   {
-    "titel": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-23T18:43:15+00:00",
-    "text": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 2,
-    "kurz": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-    "titel_de": "Bei russischen Luftangriffen kommen am Vorabend des Weihnachtswaffenstillstands mindestens sieben Menschen in der Ukraine ums Leben",
-    "kurz_de": "In den Stunden vor Beginn des ersten von drei 48-stündigen Waffenstillständen verstärkten beide Seiten auch ihre Angriffe auf Brücken."
    },
    {
     "titel": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
@@ -917,18 +1031,6 @@
     "kurz_de": "E-Autos des Herstellers Tesla dürfen ab sofort auch mit dem Fahr-Assistenz-System TAD auf deutschen Straßen unterwegs sein."
    },
    {
-    "titel": "Dozens killed in second deadly mudslide in Peru in a week",
-    "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-23T10:18:51+00:00",
-    "text": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon."
-   },
-   {
     "titel": "EZB blamiert die Banken: Warum Krypto und der digitale Euro davon profitieren",
     "link": "https://www.btc-echo.de/news/ezb-blamiert-die-banken-warum-krypto-und-der-digitale-euro-davon-profitieren-242961/",
     "quelle": "BTC-ECHO",
@@ -1209,104 +1311,11 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "Paribu confirmed the incident involved unauthorized withdrawals and has pledged to cover all losses."
-   },
-   {
-    "titel": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-    "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-22T22:17:03+00:00",
-    "text": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-    "tags": [
-     "Prominente",
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 2,
-    "kurz": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-    "titel_de": "Der neue israelische Premierminister Eisenkot wird sich zum ersten Mal mit Trump treffen, wobei der Iran ganz oben auf der Tagesordnung steht",
-    "kurz_de": "Israels neuer Premierminister fliegt nach Florida zu einer Reise, die den Ton seiner Beziehung zu Donald Trump angeben wird."
-   },
-   {
-    "titel": "Gemini expands prediction market business as crypto trading slows",
-    "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-22T20:29:20+00:00",
-    "text": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider."
-   },
-   {
-    "titel": "SpaceX makes historic double catch of Starship rocket",
-    "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-22T20:13:34+00:00",
-    "text": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
-   },
-   {
-    "titel": "What we know about Ukraine's new ballistic missile",
-    "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-22T20:04:03+00:00",
-    "text": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 2,
-    "kurz": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-    "titel_de": "Was wir über die neue ballistische Rakete der Ukraine wissen",
-    "kurz_de": "Präsident Selenskyj behauptet, eine im Land entwickelte ballistische Rakete habe zum ersten Mal erfolgreich ein russisches Ziel getroffen."
-   },
-   {
-    "titel": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
-    "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-22T19:45:13+00:00",
-    "text": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit.",
-    "tags": [],
-    "wichtig": 1,
-    "kurz": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit."
-   },
-   {
-    "titel": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
-    "link": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-22T19:22:24+00:00",
-    "text": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt."
-   },
-   {
-    "titel": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-    "link": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-22T19:09:44+00:00",
-    "text": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements."
    }
   ]
  },
  "etfs": {
-  "stand": "2026-12-24T00:52:46+00:00",
+  "stand": "2026-12-24T07:03:35+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
