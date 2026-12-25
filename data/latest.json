@@ -1,48 +1,117 @@
 {
- "erzeugt": "2026-12-24T20:28:00+00:00",
+ "erzeugt": "2026-12-25T00:35:36+00:00",
  "kurse": {
-  "stand": "2026-12-24T20:28:01+00:00",
+  "stand": "2026-12-25T00:35:36+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 45145,
-    "aend24": 2.28363,
-    "aend7": 4.7572,
-    "aend1y": -44.6748,
-    "marktkap": 908719739287,
-    "volumen": 31747734406
+    "preis": 45962,
+    "aend24": 4.0451,
+    "aend7": 7.8201,
+    "aend1y": -43.9992,
+    "marktkap": 924846739754,
+    "volumen": 34031719234
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1435.82,
-    "aend24": 1.13827,
-    "aend7": 3.1929,
-    "aend1y": -47.8264,
-    "marktkap": 175672835071,
-    "volumen": 10762884152
+    "preis": 1456.29,
+    "aend24": 1.41246,
+    "aend7": 6.0787,
+    "aend1y": -47.2037,
+    "marktkap": 178108822109,
+    "volumen": 11096682192
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 55.96,
-    "aend24": 0.86106,
-    "aend7": 3.3396,
-    "aend1y": -51.1407,
-    "marktkap": 33382551790,
-    "volumen": 2799891913
+    "preis": 57.18,
+    "aend24": 3.00605,
+    "aend7": 6.7827,
+    "aend1y": -50.2959,
+    "marktkap": 34111352781,
+    "volumen": 2828654800
    }
   ]
  },
  "news": {
-  "stand": "2026-12-24T20:28:14+00:00",
+  "stand": "2026-12-25T00:35:50+00:00",
   "quelle": "Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
+   {
+    "titel": "Australian mainland set for first white Christmas in 20 years",
+    "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-24T23:45:25+00:00",
+    "text": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas."
+   },
+   {
+    "titel": "Christmas Eve storm bring flight chaos and flood warnings to US",
+    "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-24T23:14:29+00:00",
+    "text": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut."
+   },
+   {
+    "titel": "Where's Santa? Trump answers kids' calls to Norad tracker",
+    "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-24T22:55:49+00:00",
+    "text": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+    "tags": [
+     "Prominente",
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 2,
+    "kurz": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+    "titel_de": "Wo ist der Weihnachtsmann? Trump beantwortet die Anrufe von Kindern beim NORAD-Tracker",
+    "kurz_de": "Die NORAD-Tradition begann vor 71 Jahren, als ein Kind versehentlich eine militärische Hotline anrief, nachdem es eine falsch gedruckte Anzeige eines Kaufhauses für den Weihnachtsmann gesehen hatte."
+   },
+   {
+    "titel": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+    "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-24T20:56:02+00:00",
+    "text": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 2,
+    "kurz": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+    "titel_de": "„Wir sind in ständiger Gefechtsbereitschaft“: Unruhiges Weihnachtsfest in der Nähe der ukrainischen Frontlinie zu Beginn des Waffenstillstands",
+    "kurz_de": "Truppen in der Nähe von Sumy sagen der BBC, dass sie nicht zögern werden zu handeln, wenn es den Anschein hat, dass sich die russischen Streitkräfte auf einen Angriff vorbereiten."
+   },
+   {
+    "titel": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+    "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-24T20:54:43+00:00",
+    "text": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump."
+   },
    {
     "titel": "Japan’s Nuclear Comeback Is Running Out of Time",
     "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html",
@@ -54,6 +123,22 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "Japan has ambitious plans for nuclear energy expansion after more than a decade spent shifting away from it."
+   },
+   {
+    "titel": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+    "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-24T19:53:56+00:00",
+    "text": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 2,
+    "kurz": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+    "titel_de": "„Die Stille macht uns Angst“: Waffenstillstand bringt den Ukrainern eine unruhige Weihnachtsruhe",
+    "kurz_de": "Eine Familie erzählt Paul Adams von der BBC, wie der Waffenstillstand zu Weihnachten der vom Krieg geplagten Stadt Sumy eine kurze Atempause verschafft."
    },
    {
     "titel": "Why talk of US military action against Cuba is growing",
@@ -70,10 +155,10 @@
     "kurz": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying."
    },
    {
-    "titel": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+    "titel": "Demand for cash jumps in Canada after cyber-attack warning",
     "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
     "sprache": "en",
     "zeit": "2026-12-24T19:16:27+00:00",
     "text": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
@@ -84,20 +169,6 @@
     "kurz": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
     "titel_de": "Kanadische Banken wollen nach Warnung vor Cyberangriffen Sorgen über Bargeldknappheit zerstreuen",
     "kurz_de": "Einige Kanadier haben Probleme beim Abheben von Bargeld gemeldet, nachdem Ottawa den Einwohnern geraten hatte, etwas Bargeld auf Vorrat zu halten, falls ein Cyberangriff oder ein digitaler Ausfall das Online-Banking stören sollte."
-   },
-   {
-    "titel": "Where's Santa? Follow his sleigh with US military's annual tracker",
-    "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-24T18:08:52+00:00",
-    "text": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 1,
-    "kurz": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa."
    },
    {
     "titel": "The Best AI Large Language Models of 2026",
@@ -432,23 +503,6 @@
     "kurz_de": "Noch kein Geschenk für Heiligabend? Ein Bitcoin-Sparplan ist schnell eingerichtet – und nach dem Crash ist der Einstieg so günstig wie lange nicht."
    },
    {
-    "titel": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-    "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-24T12:52:12+00:00",
-    "text": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-    "tags": [
-     "Prominente",
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 2,
-    "kurz": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-    "titel_de": "Musks SpaceX sagt, es habe Starlink in der Ukraine wegen der Nutzung von Drohnen eingeschränkt",
-    "kurz_de": "In einer Erklärung begründete das Unternehmen seine Entscheidung damit, dass die Ukraine „umfangreiche“ nicht genehmigte Drohnenaktivitäten durchgeführt habe."
-   },
-   {
     "titel": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
     "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
@@ -489,20 +543,6 @@
     "kurz": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December."
    },
    {
-    "titel": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-    "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-24T12:22:55+00:00",
-    "text": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 2,
-    "kurz": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding."
-   },
-   {
     "titel": "Bitcoin unter Zinsdruck: Fed-Entscheid im Januar und Handelsfrieden",
     "link": "https://www.btc-echo.de/news/bitcoin-unter-zinsdruck-fed-entscheid-im-januar-und-handelsfrieden-243031/",
     "quelle": "BTC-ECHO",
@@ -517,18 +557,6 @@
     "kurz": "Der Bitcoin-Kurs erholt sich auf über 48.000 US-Dollar, Rückenwind kommt aus der Handelspolitik.",
     "titel_de": "Bitcoin unter Zinsdruck: Fed-Entscheid im Januar und Handelsfrieden",
     "kurz_de": "Der Bitcoin-Kurs erholt sich auf über 48.000 US-Dollar, Rückenwind kommt aus der Handelspolitik."
-   },
-   {
-    "titel": "Australian mainland set for first white Christmas in 20 years",
-    "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-24T11:29:05+00:00",
-    "text": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas."
    },
    {
     "titel": "China will auch die Herstellung von Bitcoin-Mining-Geräten verbieten",
@@ -1059,20 +1087,6 @@
     "kurz": "Crude oil inventories in the United States saw an increase of 800,000 barrels during the week ending December 18, according to new data from the U.S."
    },
    {
-    "titel": "Finland says unmanned object shot down after crossing eastern border with Russia",
-    "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-23T16:54:36+00:00",
-    "text": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 1,
-    "kurz": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia."
-   },
-   {
     "titel": "PJM Watchdog Wants Data Center Hookups Stopped Immediately",
     "link": "https://oilprice.com/Latest-Energy-News/World-News/PJM-Watchdog-Wants-Data-Center-Hookups-Stopped-Immediately.html",
     "quelle": "OilPrice",
@@ -1083,18 +1097,6 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "The independent watchdog of PJM Interconnection is urging the biggest U.S."
-   },
-   {
-    "titel": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-    "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-23T16:02:19+00:00",
-    "text": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
    },
    {
     "titel": "Shell Joins BP in the Push to Develop Venezuela’s Offshore Gas Wealth",
@@ -1307,7 +1309,7 @@
   ]
  },
  "etfs": {
-  "stand": "2026-12-24T20:28:25+00:00",
+  "stand": "2026-12-25T00:36:02+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
