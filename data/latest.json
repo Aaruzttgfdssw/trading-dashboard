@@ -1,61 +1,201 @@
 {
- "erzeugt": "2026-12-26T05:38:13+00:00",
+ "erzeugt": "2026-12-26T11:56:59+00:00",
  "kurse": {
-  "stand": "2026-12-26T05:38:14+00:00",
+  "stand": "2026-12-26T11:56:59+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 45623,
-    "aend24": -1.72012,
-    "aend7": 4.4965,
-    "aend1y": -44.7607,
-    "marktkap": 918126316523,
-    "volumen": 25358949449
+    "preis": 46010,
+    "aend24": -2.10082,
+    "aend7": 4.9564,
+    "aend1y": -44.3857,
+    "marktkap": 925925870191,
+    "volumen": 19745653839
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1453.43,
-    "aend24": -1.17552,
-    "aend7": 0.0815,
-    "aend1y": -47.3718,
-    "marktkap": 177810174463,
-    "volumen": 8769721637
+    "preis": 1468.88,
+    "aend24": -2.17427,
+    "aend7": 0.5225,
+    "aend1y": -46.992,
+    "marktkap": 179699595562,
+    "volumen": 6667897856
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 55.73,
-    "aend24": -3.21225,
-    "aend7": 0.0066,
-    "aend1y": -51.1869,
-    "marktkap": 33253048290,
-    "volumen": 1791094008
+    "preis": 56.03,
+    "aend24": -3.79042,
+    "aend7": -0.0531,
+    "aend1y": -51.3338,
+    "marktkap": 33430730261,
+    "volumen": 1560365295
    }
   ]
  },
  "news": {
-  "stand": "2026-12-26T05:38:27+00:00",
+  "stand": "2026-12-26T11:57:13+00:00",
   "quelle": "Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
    {
-    "titel": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+    "titel": "Inflation 2027: Werden drei Prozent zur neuen Normalität? Dr. Thomas Mayer warnt",
+    "link": "https://www.btc-echo.de/news/inflation-2027-drei-prozent-als-normalitaet-thomas-mayer-243054/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-26T10:30:00+00:00",
+    "text": "Die Hoffnung auf niedrigere Inflationsraten könnte sich auch 2027 zerschlagen. Top-Ökonom Thomas Mayer erklärt, was das für deutsche Anleger bedeutet. Source: BTC-ECHO BTC-ECHO",
+    "tags": [
+     "Zinsen/Wirtschaft"
+    ],
+    "wichtig": 1,
+    "kurz": "Die Hoffnung auf niedrigere Inflationsraten könnte sich auch 2027 zerschlagen.",
+    "titel_de": "Inflation 2027: Werden drei Prozent zur neuen Normalität? Dr. Thomas Mayer warnt",
+    "kurz_de": "Die Hoffnung auf niedrigere Inflationsraten könnte sich auch 2027 zerschlagen."
+   },
+   {
+    "titel": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+    "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "en",
+    "zeit": "2026-12-26T09:50:53+00:00",
+    "text": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "From keeping labels intact to avoiding online scammers, experts share their tips."
+   },
+   {
+    "titel": "Arthur Hayes: Bitcoin steigt auf 90.000 Dollar – dann folgt der nächste Krypto-Crash",
+    "link": "https://www.btc-echo.de/news/arthur-hayes-bitcoin-steigt-auf-90-000-dollar-dann-der-crash-243077/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-26T09:49:37+00:00",
+    "text": "Vorerst könnte der Bitcoin-Boden drin sein, meint Krypto-Veteran Arthur Hayes. Doch sein Ausblick auf das neue Handelsjahr 2027 ist nur kurzfristig optimistisch. Folgt nach der Erholung direkt der nächste Absturz? Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 1,
+    "kurz": "Vorerst könnte der Bitcoin-Boden drin sein, meint Krypto-Veteran Arthur Hayes.",
+    "titel_de": "Arthur Hayes: Bitcoin steigt auf 90.000 Dollar – dann folgt der nächste Krypto-Crash",
+    "kurz_de": "Vorerst könnte der Bitcoin-Boden drin sein, meint Krypto-Veteran Arthur Hayes."
+   },
+   {
+    "titel": "Russia resumes strikes across Ukraine after ceasefire ends",
     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
     "bereich": "Welt",
     "sprache": "en",
-    "zeit": "2026-12-26T04:59:12+00:00",
-    "text": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+    "zeit": "2026-12-26T09:35:19+00:00",
+    "text": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
     "tags": [
      "Krieg/Konflikt"
     ],
     "wichtig": 2,
-    "kurz": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital."
+    "kurz": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+    "titel_de": "Russland nimmt nach dem Ende des Waffenstillstands wieder Angriffe in der gesamten Ukraine auf",
+    "kurz_de": "Bei einem Angriff in Kiew wurde eine Person getötet und 13 weitere verletzt. Auch in Saporischschja und Odessa wurden Angriffe gemeldet."
+   },
+   {
+    "titel": "Krypto-Diebstahl an Weihnachten: Coinbase verliert 85 Millionen Dollar",
+    "link": "https://www.btc-echo.de/news/krypto-diebstahl-an-weihnachten-coinbase-verliert-85-millionen-243075/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-26T08:43:27+00:00",
+    "text": "Am ersten Weihnachtsfeiertag haben Angreifer einen Plattform-Bug bei Coinbase ausgenutzt. Warum Kundengelder laut der Krypto-Börse trotzdem sicher sind. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Am ersten Weihnachtsfeiertag haben Angreifer einen Plattform-Bug bei Coinbase ausgenutzt.",
+    "titel_de": "Krypto-Diebstahl an Weihnachten: Coinbase verliert 85 Millionen Dollar",
+    "kurz_de": "Am ersten Weihnachtsfeiertag haben Angreifer einen Plattform-Bug bei Coinbase ausgenutzt."
+   },
+   {
+    "titel": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+    "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-26T08:34:20+00:00",
+    "text": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
+   },
+   {
+    "titel": "Edle Tropfen aus Fernost: Japans Winzer wollen klimaresistente Weine produzieren",
+    "link": "https://www.tagesschau.de/wirtschaft/unternehmen/japanischer-wein-export-100.html",
+    "quelle": "tagesschau Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "de",
+    "zeit": "2026-12-26T07:31:31+00:00",
+    "text": "Ramen, Sushi, Matcha: Japanische Ess- und Trinkkultur ist weltweit verbreitet. Nun versuchen sich Winzer in dem ostasiatischen Land mit Wein aus besonders klimaresistenten Trauben. Von Thorsten Iffland.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Ramen, Sushi, Matcha: Japanische Ess- und Trinkkultur ist weltweit verbreitet.",
+    "titel_de": "Edle Tropfen aus Fernost: Japans Winzer wollen klimaresistente Weine produzieren",
+    "kurz_de": "Ramen, Sushi, Matcha: Japanische Ess- und Trinkkultur ist weltweit verbreitet."
+   },
+   {
+    "titel": "Al Jazeera network banned from operating in Pakistan",
+    "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-26T07:05:51+00:00",
+    "text": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 2,
+    "kurz": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+    "titel_de": "Dem Fernsehsender Al Jazeera wird die Tätigkeit in Pakistan untersagt",
+    "kurz_de": "Der Sender erklärt, dass dieser Schritt, der teilweise aufgrund seiner Berichterstattung über einen militanten Angriff erfolgt ist, die Pressefreiheit untergräbt."
+   },
+   {
+    "titel": "Adam Back verrät: “Ich kaufe Bitcoin bei diesem Kurs so schnell ich kann”",
+    "link": "https://www.btc-echo.de/news/ich-kaufe-bitcoin-bei-diesem-kurs-so-schnell-ich-kann-243074/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-26T07:00:00+00:00",
+    "text": "Zuletzt mehrten sich die Gerüchte, dass Adam Back in Wahrheit Satoshi Nakomoto sei. Der Krypto-Veteran nimmt es gelassen – und kauft fleißig Bitcoin. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Zuletzt mehrten sich die Gerüchte, dass Adam Back in Wahrheit Satoshi Nakomoto sei.",
+    "titel_de": "Adam Back verrät: “Ich kaufe Bitcoin bei diesem Kurs so schnell ich kann”",
+    "kurz_de": "Zuletzt mehrten sich die Gerüchte, dass Adam Back in Wahrheit Satoshi Nakomoto sei."
+   },
+   {
+    "titel": "At least 14 elderly killed in retirement home fire in southern Brazil",
+    "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-26T05:23:39+00:00",
+    "text": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say."
+   },
+   {
+    "titel": "Japan's defence minister admits failures over soldier's death",
+    "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-26T05:10:00+00:00",
+    "text": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan."
    },
    {
     "titel": "Rescuers search for survivors after deadly Ecuador landslides",
@@ -132,6 +272,18 @@
     "kurz": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far."
    },
    {
+    "titel": "Bruce Willis' wife calls for US dementia registry",
+    "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-25T21:01:04+00:00",
+    "text": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line."
+   },
+   {
     "titel": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
     "link": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
     "quelle": "OilPrice",
@@ -199,6 +351,18 @@
     "kurz": "Bitcoin und Co. haben 2026 massiv verloren, die Nutzung von Krypto wächst trotzdem weiter.",
     "titel_de": "Krypto-Trends 2027: Was nach dem Crash-Jahr wirklich zählt",
     "kurz_de": "Bitcoin und Co. haben 2026 massiv verloren, die Nutzung von Krypto wächst trotzdem weiter."
+   },
+   {
+    "titel": "Harry Potter fans and critics give their verdicts on new TV show",
+    "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-25T17:42:42+00:00",
+    "text": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here."
    },
    {
     "titel": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
@@ -532,18 +696,6 @@
     "kurz": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor."
    },
    {
-    "titel": "Australian mainland set for first white Christmas in 20 years",
-    "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-24T23:45:25+00:00",
-    "text": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas."
-   },
-   {
     "titel": "DR Congo floods kill at least 115 in Kinshasa",
     "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
@@ -615,8 +767,8 @@
    {
     "titel": "Demand for cash jumps in Canada after cyber-attack warning",
     "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
     "sprache": "en",
     "zeit": "2026-12-24T19:16:27+00:00",
     "text": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
@@ -697,18 +849,6 @@
     "kurz": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
     "titel_de": "Butter Network fordert Nutzer auf, Token-Genehmigungen zu widerrufen, da die Verluste durch den Exploit 3 Millionen US-Dollar übersteigen",
     "kurz_de": "Durch einen Exploit eines Smart Contracts, an dem Butter Network beteiligt war, wurden schätzungsweise 3,2 Millionen US-Dollar aus Krypto-Wallets abgezogen."
-   },
-   {
-    "titel": "Belgium's king uses Christmas message to call for end to political crisis",
-    "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-24T16:58:08+00:00",
-    "text": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister."
    },
    {
     "titel": "Sale of Meta smart glasses banned in Netherlands",
@@ -1159,158 +1299,11 @@
     ],
     "wichtig": 1,
     "kurz": "Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera?"
-   },
-   {
-    "titel": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
-    "link": "https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-23T23:00:00+00:00",
-    "text": "Two months ago, the price of liquefied gas on the Asian spot market topped $30 per million British thermal units, as war-driven supply disruption weighed on market balance. Now, there's talk about a glut and dropping prices. In late Octobe…",
-    "tags": [
-     "Rohstoffe"
-    ],
-    "wichtig": 1,
-    "kurz": "Two months ago, the price of liquefied gas on the Asian spot market topped $30 per million British thermal units, as war-driven supply disruption weighed on market balance."
-   },
-   {
-    "titel": "The doctor taking on India's healthcare giants to save children",
-    "link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-23T22:54:43+00:00",
-    "text": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies."
-   },
-   {
-    "titel": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-    "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
-    "quelle": "Decrypt",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-23T21:01:03+00:00",
-    "text": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.",
-    "tags": [
-     "Prominente",
-     "KI/Chips"
-    ],
-    "wichtig": 2,
-    "kurz": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.",
-    "titel_de": "Das Jahr 2026 bei Ethereum: Ein kleineres „Schiff des Theseus“ im Rennen gegen Quanten- und KI-Bedrohungen",
-    "kurz_de": "Die Entwickler von Ethereum verbrachten das Jahr 2026 damit, die Neugestaltung nahezu des gesamten Protokolls zu planen, da Quantencomputing und KI ganz oben auf der Liste der Bedrohungen standen."
-   },
-   {
-    "titel": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
-    "link": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-23T21:00:00+00:00",
-    "text": "The Middle East conflict has shifted expectations of an imminent global LNG oversupply as exports via the Strait of Hormuz remain heavily constrained and threats to shipping intensify with attacks on LNG tankers. What analysts expected to…",
-    "tags": [
-     "Krieg/Konflikt",
-     "Rohstoffe"
-    ],
-    "wichtig": 2,
-    "kurz": "The Middle East conflict has shifted expectations of an imminent global LNG oversupply as exports via the Strait of Hormuz remain heavily constrained and threats to shipping intensify with attacks on…"
-   },
-   {
-    "titel": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-    "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
-    "quelle": "Decrypt",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-23T20:01:02+00:00",
-    "text": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 1,
-    "kurz": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors."
-   },
-   {
-    "titel": "China Eyes Rare Earth Export Ban as U.S. Chip War Escalates",
-    "link": "https://oilprice.com/Energy/Energy-General/China-Eyes-Rare-Earth-Export-Ban-as-US-Chip-War-Escalates.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-23T20:00:00+00:00",
-    "text": "Washington’s latest attempt to curb China’s semiconductor ambitions could backfire spectacularly, with Beijing considering sweeping new rare earth export restrictions that threaten to disrupt Western technology supply chains. Chinese offic…",
-    "tags": [
-     "Regulierung",
-     "Krieg/Konflikt",
-     "Rohstoffe",
-     "KI/Chips"
-    ],
-    "wichtig": 3,
-    "kurz": "Washington’s latest attempt to curb China’s semiconductor ambitions could backfire spectacularly, with Beijing considering sweeping new rare earth export restrictions that threaten to disrupt Western…",
-    "titel_de": "China erwägt Exportverbot für seltene Erden, während sich der Chipkrieg mit den USA zuspitzt",
-    "kurz_de": "Washingtons jüngster Versuch, Chinas Ambitionen im Bereich der Halbleiter einzudämmen, könnte sich spektakulär rächen, da Peking umfassende neue Exportbeschränkungen für Seltene Erden in Erwägung zieht, die die westlichen …"
-   },
-   {
-    "titel": "Wirtschaft vor acht vom 23.12.2026",
-    "link": "https://www.tagesschau.de/video/video-1706374.html",
-    "quelle": "tagesschau Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "de",
-    "zeit": "2026-12-23T19:39:24+00:00",
-    "text": "Wirtschaft vor acht vom 23.12.2026",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Wirtschaft vor acht vom 23.12.2026",
-    "titel_de": "Wirtschaft vor acht vom 23.12.2026",
-    "kurz_de": "Wirtschaft vor acht vom 23.12.2026"
-   },
-   {
-    "titel": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-    "link": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-23T19:00:13+00:00",
-    "text": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.",
-    "tags": [],
-    "wichtig": 1,
-    "kurz": "The platform, which reported more than 750,000 users, gave customers until Jan."
-   },
-   {
-    "titel": "China Makes New Inroads Into Central Asia’s Energy and Mining Sectors",
-    "link": "https://oilprice.com/Energy/Energy-General/China-Makes-New-Inroads-Into-Central-Asias-Energy-and-Mining-Sectors.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-23T19:00:00+00:00",
-    "text": "Construction of the China–Kyrgyzstan–Uzbekistan railway has reached the 20-percent completion point, Kyrgyz Deputy Minister of Transport and Communications Baktyluu Mombekov recently announced. Limited railway operations are expected to be…",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Construction of the China–Kyrgyzstan–Uzbekistan railway has reached the 20-percent completion point, Kyrgyz Deputy Minister of Transport and Communications Baktyluu Mombekov recently announced."
-   },
-   {
-    "titel": "Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-23T19:00:00+00:00",
-    "text": "Russia is on track to collect its lowest annual oil and gas revenue since 2020, despite a 50% surge in Brent crude prices this year. Even a sharp recovery in tax receipts during the final months of 2026 has failed to make up for falling pr…",
-    "tags": [
-     "Regulierung",
-     "Krieg/Konflikt",
-     "Rohstoffe"
-    ],
-    "wichtig": 3,
-    "kurz": "Russia is on track to collect its lowest annual oil and gas revenue since 2020, despite a 50% surge in Brent crude prices this year.",
-    "titel_de": "Russlands Öleinnahmen steuern trotz Preisanstiegs auf ein Sechsjahrestief zu",
-    "kurz_de": "Russland ist auf dem besten Weg, seine niedrigsten jährlichen Öl- und Gaseinnahmen seit 2020 zu erzielen, obwohl die Preise für Brent-Rohöl in diesem Jahr um 50 % gestiegen sind."
    }
   ]
  },
  "etfs": {
-  "stand": "2026-12-26T05:38:37+00:00",
+  "stand": "2026-12-26T11:57:25+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
