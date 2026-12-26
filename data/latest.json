@@ -1,48 +1,98 @@
 {
- "erzeugt": "2026-12-25T20:10:46+00:00",
+ "erzeugt": "2026-12-25T23:59:31+00:00",
  "kurse": {
-  "stand": "2026-12-25T20:10:46+00:00",
+  "stand": "2026-12-25T23:59:31+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 46158,
-    "aend24": 2.36178,
-    "aend7": 8.06,
-    "aend1y": -43.9414,
-    "marktkap": 928907055290,
-    "volumen": 27071591310
+    "preis": 46477,
+    "aend24": 1.06587,
+    "aend7": 8.357,
+    "aend1y": -43.2679,
+    "marktkap": 935320634731,
+    "volumen": 25283480627
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1471.87,
-    "aend24": 2.98332,
-    "aend7": 5.0762,
-    "aend1y": -46.7094,
-    "marktkap": 180061207544,
-    "volumen": 8531818311
+    "preis": 1481.15,
+    "aend24": 1.57787,
+    "aend7": 3.8932,
+    "aend1y": -46.1488,
+    "marktkap": 181196050898,
+    "volumen": 8377221585
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 56.91,
-    "aend24": 2.00448,
-    "aend7": 5.397,
-    "aend1y": -50.8077,
-    "marktkap": 33949459429,
-    "volumen": 1999105460
+    "preis": 57.19,
+    "aend24": 0.02686,
+    "aend7": 5.3524,
+    "aend1y": -50.26,
+    "marktkap": 34121219980,
+    "volumen": 1953758696
    }
   ]
  },
  "news": {
-  "stand": "2026-12-25T20:11:00+00:00",
+  "stand": "2026-12-25T23:59:45+00:00",
   "quelle": "Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
+   {
+    "titel": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-25T23:21:36+00:00",
+    "text": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 2,
+    "kurz": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter."
+   },
+   {
+    "titel": "World’s Largest Wind Farm Begins Operations in North Sea",
+    "link": "https://oilprice.com/Alternative-Energy/Wind-Power/Worlds-Largest-Wind-Farm-Begins-Operations-in-North-Sea.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-25T22:00:00+00:00",
+    "text": "The blades have started turning on the world’s largest wind farm, located about 74 miles off England’s Norfolk coast. First power was generated from the Hornsea 3 offshore wind farm project, which is jointly owned by Denmark’s Ørsted and A…",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The blades have started turning on the world’s largest wind farm, located about 74 miles off England’s Norfolk coast."
+   },
+   {
+    "titel": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+    "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-25T21:50:46+00:00",
+    "text": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach."
+   },
+   {
+    "titel": "US storms leave thousands without power and travel disrupted on Christmas Day",
+    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-25T21:15:05+00:00",
+    "text": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far."
+   },
    {
     "titel": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
     "link": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
@@ -111,18 +161,6 @@
     "kurz": "Bitcoin und Co. haben 2026 massiv verloren, die Nutzung von Krypto wächst trotzdem weiter.",
     "titel_de": "Krypto-Trends 2027: Was nach dem Crash-Jahr wirklich zählt",
     "kurz_de": "Bitcoin und Co. haben 2026 massiv verloren, die Nutzung von Krypto wächst trotzdem weiter."
-   },
-   {
-    "titel": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-25T17:30:13+00:00",
-    "text": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far."
    },
    {
     "titel": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
@@ -273,20 +311,6 @@
     ],
     "wichtig": 1,
     "kurz": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts."
-   },
-   {
-    "titel": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-    "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-25T13:03:48+00:00",
-    "text": "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 1,
-    "kurz": "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires."
    },
    {
     "titel": "Goldpreis-Prognose bis Ende 2027: Wie realistisch sind 7.000 Dollar?",
@@ -446,6 +470,30 @@
     "kurz": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity."
    },
    {
+    "titel": "The Nairobi roundabout home to 50 churches",
+    "link": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-25T00:09:13+00:00",
+    "text": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future."
+   },
+   {
+    "titel": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+    "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-25T00:02:53+00:00",
+    "text": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor."
+   },
+   {
     "titel": "Australian mainland set for first white Christmas in 20 years",
     "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
@@ -485,22 +533,6 @@
     "kurz": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
     "titel_de": "Wo ist der Weihnachtsmann? Trump beantwortet die Anrufe von Kindern beim NORAD-Tracker",
     "kurz_de": "Die NORAD-Tradition begann vor 71 Jahren, als ein Kind versehentlich eine militärische Hotline anrief, nachdem es eine falsch gedruckte Anzeige eines Kaufhauses für den Weihnachtsmann gesehen hatte."
-   },
-   {
-    "titel": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-    "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-24T20:56:02+00:00",
-    "text": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 2,
-    "kurz": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-    "titel_de": "„Wir sind in ständiger Gefechtsbereitschaft“: Unruhiges Weihnachtsfest in der Nähe der ukrainischen Frontlinie zu Beginn des Waffenstillstands",
-    "kurz_de": "Truppen in der Nähe von Sumy sagen der BBC, dass sie nicht zögern werden zu handeln, wenn es den Anschein hat, dass sich die russischen Streitkräfte auf einen Angriff vorbereiten."
    },
    {
     "titel": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
@@ -783,8 +815,8 @@
    {
     "titel": "US and China agree to extend trade truce by six months",
     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
     "sprache": "en",
     "zeit": "2026-12-24T14:25:11+00:00",
     "text": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
@@ -846,20 +878,6 @@
     "kurz": "Noch kein Geschenk für Heiligabend? Ein Bitcoin-Sparplan ist schnell eingerichtet – und nach dem Crash ist der Einstieg so günstig wie lange nicht.",
     "titel_de": "Last-Minute-Geschenk zu Weihnachten: Lohnt sich jetzt ein Bitcoin-Sparplan?",
     "kurz_de": "Noch kein Geschenk für Heiligabend? Ein Bitcoin-Sparplan ist schnell eingerichtet – und nach dem Crash ist der Einstieg so günstig wie lange nicht."
-   },
-   {
-    "titel": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-    "link": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-24T12:35:23+00:00",
-    "text": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 2,
-    "kurz": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late."
    },
    {
     "titel": "Russia’s largest bank Sberbank rolls out crypto trading",
@@ -1035,22 +1053,10 @@
     "kurz": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges."
    },
    {
-    "titel": "Singapore bus driver shot dead by police after dramatic expressway chase",
-    "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-24T04:06:39+00:00",
-    "text": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries."
-   },
-   {
     "titel": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
     "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
     "sprache": "en",
     "zeit": "2026-12-24T03:20:17+00:00",
     "text": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
@@ -1143,6 +1149,18 @@
     ],
     "wichtig": 1,
     "kurz": "Two months ago, the price of liquefied gas on the Asian spot market topped $30 per million British thermal units, as war-driven supply disruption weighed on market balance."
+   },
+   {
+    "titel": "The doctor taking on India's healthcare giants to save children",
+    "link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-23T22:54:43+00:00",
+    "text": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies."
    },
    {
     "titel": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
@@ -1290,44 +1308,11 @@
     ],
     "wichtig": 1,
     "kurz": "The total number of active drilling rigs for oil and gas in the United States rose in the latest reporting period, according to new data that Baker Hughes published Friday."
-   },
-   {
-    "titel": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-    "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-23T18:08:28+00:00",
-    "text": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits.",
-    "tags": [
-     "Regulierung",
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 2,
-    "kurz": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits.",
-    "titel_de": "Selenskyj unterzeichnet Gesetz zur Regulierung des ukrainischen Kryptomarktes und zur Besteuerung von Gewinnen",
-    "kurz_de": "Die neuen Vorschriften sollen im Juli 2027 in Kraft treten und sehen Genehmigungspflichten für Krypto-Unternehmen sowie eine steuerliche Regelung für die Gewinne von Anlegern vor."
-   },
-   {
-    "titel": "Bitcoin-Kursanalyse: Verhindert der US-Dollar die Kursumkehr?",
-    "link": "https://www.btc-echo.de/news/bitcoin-kursanalyse-verhindert-der-us-dollar-die-kursumkehr-242987/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-23T18:00:00+00:00",
-    "text": "Bitcoin (BTC) arbeitet weiterhin an einer Bodenbildung. Warum der US-Dollar und eine anhaltende Inflation als Bremssklotz wirken. Diese Chartmarken gilt es jetzt zu beachten. Source: BTC-ECHO BTC-ECHO",
-    "tags": [
-     "Zinsen/Wirtschaft"
-    ],
-    "wichtig": 1,
-    "kurz": "Bitcoin (BTC) arbeitet weiterhin an einer Bodenbildung.",
-    "titel_de": "Bitcoin-Kursanalyse: Verhindert der US-Dollar die Kursumkehr?",
-    "kurz_de": "Bitcoin (BTC) arbeitet weiterhin an einer Bodenbildung."
    }
   ]
  },
  "etfs": {
-  "stand": "2026-12-25T20:11:11+00:00",
+  "stand": "2026-12-25T23:59:56+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
