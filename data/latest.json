@@ -1,65 +1,139 @@
 {
- "erzeugt": "2026-12-26T17:30:08+00:00",
+ "erzeugt": "2026-12-26T21:03:09+00:00",
  "kurse": {
-  "stand": "2026-12-26T17:30:12+00:00",
+  "stand": "2026-12-26T21:03:09+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 46147,
-    "aend24": -0.02529,
-    "aend7": 4.4546,
-    "aend1y": -43.3455,
-    "marktkap": 928677714067,
-    "volumen": 16505731944
+    "preis": 46131,
+    "aend24": 0.0105,
+    "aend7": 5.3194,
+    "aend1y": -43.5182,
+    "marktkap": 928365539865,
+    "volumen": 16708748736
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1474.64,
-    "aend24": 0.5814,
-    "aend7": 0.8948,
-    "aend1y": -46.0377,
-    "marktkap": 180404890284,
-    "volumen": 5584046931
+    "preis": 1473.37,
+    "aend24": 0.25467,
+    "aend7": 2.288,
+    "aend1y": -46.0127,
+    "marktkap": 180249383474,
+    "volumen": 5484225522
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 56.23,
-    "aend24": -1.02718,
-    "aend7": -0.2985,
-    "aend1y": -50.4842,
-    "marktkap": 33549713570,
-    "volumen": 1298114362
+    "preis": 56.26,
+    "aend24": -1.05992,
+    "aend7": 0.7336,
+    "aend1y": -50.6189,
+    "marktkap": 33566817892,
+    "volumen": 1277838037
    }
   ]
  },
  "news": {
-  "stand": "2026-12-26T17:30:25+00:00",
+  "stand": "2026-12-26T21:03:22+00:00",
   "quelle": "Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
    {
-    "titel": "Why are tensions high between the US and Cuba right now?",
-    "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+    "titel": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+    "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
     "bereich": "Welt",
     "sprache": "en",
-    "zeit": "2026-12-26T17:10:46+00:00",
-    "text": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+    "zeit": "2026-12-26T20:45:16+00:00",
+    "text": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria."
+   },
+   {
+    "titel": "The Hidden Cost of the World’s Nuclear Revival",
+    "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-26T20:00:00+00:00",
+    "text": "A nuclear renaissance is taking place worldwide, as governments look to diversify their energy mixes and reduce reliance on fossil fuels to boost energy security. Nuclear energy can provide abundant clean power for several decades, with gr…",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "A nuclear renaissance is taking place worldwide, as governments look to diversify their energy mixes and reduce reliance on fossil fuels to boost energy security."
+   },
+   {
+    "titel": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+    "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-26T19:03:59+00:00",
+    "text": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
     "tags": [
-     "Prominente",
-     "Regulierung",
      "Krieg/Konflikt"
     ],
-    "wichtig": 2,
-    "kurz": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-    "titel_de": "Warum sind die Spannungen zwischen den USA und Kuba derzeit so groß?",
-    "kurz_de": "Eine Reihe von Wirtschaftssanktionen und Trumps eskalierende Drohungen mit militärischen Maßnahmen haben die Spannungen mit Kuba auf einen neuen Höhepunkt getrieben."
+    "wichtig": 1,
+    "kurz": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there."
+   },
+   {
+    "titel": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+    "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-26T18:27:47+00:00",
+    "text": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+    "tags": [
+     "Zinsen/Wirtschaft"
+    ],
+    "wichtig": 1,
+    "kurz": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years."
+   },
+   {
+    "titel": "Boxing Day sales footfall down 11% year on year",
+    "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "en",
+    "zeit": "2026-12-26T18:08:04+00:00",
+    "text": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level."
+   },
+   {
+    "titel": "US crypto regulation: The year in review and what’s at stake in 2027",
+    "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-26T18:00:00+00:00",
+    "text": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
+    "tags": [
+     "Regulierung"
+    ],
+    "wichtig": 0,
+    "kurz": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain."
+   },
+   {
+    "titel": "Solana-Prognose 2027: Wie hoch kann der SOL-Kurs steigen?",
+    "link": "https://www.btc-echo.de/news/solana-prognose-2027-wie-hoch-kann-der-sol-kurs-steigen-242757/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-26T18:00:00+00:00",
+    "text": "Solana konzentriert sich zur Zeit stark auf Quantensicherheit. Welche Höhen könnte der SOL-Kurs im Jahr 2027 erreichen? Das sagen Bitwise und Co. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Solana konzentriert sich zur Zeit stark auf Quantensicherheit.",
+    "titel_de": "Solana-Prognose 2027: Wie hoch kann der SOL-Kurs steigen?",
+    "kurz_de": "Solana konzentriert sich zur Zeit stark auf Quantensicherheit."
    },
    {
     "titel": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
@@ -72,18 +146,6 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business."
-   },
-   {
-    "titel": "Boxing Day sales off to steady start, early data suggests",
-    "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "en",
-    "zeit": "2026-12-26T16:51:44+00:00",
-    "text": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level."
    },
    {
     "titel": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
@@ -182,18 +244,18 @@
     "kurz": "From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027."
    },
    {
-    "titel": "Russia resumes strikes across Ukraine after ceasefire ends",
+    "titel": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
     "bereich": "Welt",
     "sprache": "en",
     "zeit": "2026-12-26T13:05:14+00:00",
-    "text": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+    "text": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
     "tags": [
      "Krieg/Konflikt"
     ],
     "wichtig": 2,
-    "kurz": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+    "kurz": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
     "titel_de": "Russland nimmt nach dem Ende des Waffenstillstands wieder Angriffe in der gesamten Ukraine auf",
     "kurz_de": "Bei einem Angriff in Kiew wurde eine Person getötet und 13 weitere verletzt. Auch in Saporischschja und Odessa wurden Angriffe gemeldet."
    },
@@ -388,18 +450,6 @@
     "kurz": "Schlimmer kann es für Bitcoin im kommenden Jahr eigentlich kaum werden.",
     "titel_de": "Bitcoin-Prognosen 2027 – wer liegt diesmal daneben?",
     "kurz_de": "Schlimmer kann es für Bitcoin im kommenden Jahr eigentlich kaum werden."
-   },
-   {
-    "titel": "Cockroaches, memes and cricket: What got India talking in 2026",
-    "link": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-26T02:46:24+00:00",
-    "text": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Here are some of the memes, personalities and moments that defined the Indian internet this year."
    },
    {
     "titel": "Love Is Blind South Africa fuels debate over paying bride prices",
@@ -820,18 +870,6 @@
     "kurz": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity."
    },
    {
-    "titel": "The Nairobi roundabout home to 50 churches",
-    "link": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-25T00:09:13+00:00",
-    "text": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future."
-   },
-   {
     "titel": "DR Congo floods kill at least 115 in Kinshasa",
     "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
@@ -1242,20 +1280,6 @@
     "kurz_de": "Der Spritpreisdeckel löst im kommenden Jahr \"Tankrabatt\" und 12-Uhr-Regel ab."
    },
    {
-    "titel": "Bis zu fünf Jahre Haft: Kreml geht hart gegen illegales Bitcoin Mining vor",
-    "link": "https://www.btc-echo.de/news/bis-zu-fuenf-jahre-haft-russland-geht-hart-gegen-illegales-bitcoin-mining-vor-242993/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-24T10:00:00+00:00",
-    "text": "Bitcoin Mining bleibt in Russland erlaubt, aber nur unter strenger Aufsicht. Ohne offizielle Registrierung drohen bald harte Strafen. Source: BTC-ECHO BTC-ECHO",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Bitcoin Mining bleibt in Russland erlaubt, aber nur unter strenger Aufsicht.",
-    "titel_de": "Bis zu fünf Jahre Haft: Kreml geht hart gegen illegales Bitcoin Mining vor",
-    "kurz_de": "Bitcoin Mining bleibt in Russland erlaubt, aber nur unter strenger Aufsicht."
-   },
-   {
     "titel": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
     "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "quelle": "Cointelegraph",
@@ -1268,37 +1292,11 @@
     ],
     "wichtig": 1,
     "kurz": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes."
-   },
-   {
-    "titel": "Warum Tschechien auf Weihnachtsfilme spezialisiert ist",
-    "link": "https://www.tagesschau.de/wirtschaft/weihnachtsfilme-tschechien-100.html",
-    "quelle": "tagesschau Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "de",
-    "zeit": "2026-12-24T07:31:18+00:00",
-    "text": "Jedes Jahr hat in Tschechien ein neuer Weihnachtsfilm an Heiligabend Premiere - und fährt regelmäßig Rekordquoten ein. Die Produktionen sind aufwändig und Gesprächsstoff im ganzen Land. Von Marianne Allweiss.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Jedes Jahr hat in Tschechien ein neuer Weihnachtsfilm an Heiligabend Premiere - und fährt regelmäßig Rekordquoten ein.",
-    "titel_de": "Warum Tschechien auf Weihnachtsfilme spezialisiert ist",
-    "kurz_de": "Jedes Jahr hat in Tschechien ein neuer Weihnachtsfilm an Heiligabend Premiere - und fährt regelmäßig Rekordquoten ein."
-   },
-   {
-    "titel": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
-    "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-24T04:27:05+00:00",
-    "text": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges."
    }
   ]
  },
  "etfs": {
-  "stand": "2026-12-26T17:30:36+00:00",
+  "stand": "2026-12-26T21:03:32+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
