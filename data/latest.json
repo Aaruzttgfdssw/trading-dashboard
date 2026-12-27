@@ -1,59 +1,124 @@
 {
- "erzeugt": "2026-12-27T18:55:50+00:00",
+ "erzeugt": "2026-12-27T22:47:08+00:00",
  "kurse": {
-  "stand": "2026-12-27T18:55:50+00:00",
+  "stand": "2026-12-27T22:47:08+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 46892,
-    "aend24": 1.22522,
-    "aend7": 7.2742,
-    "aend1y": -42.6843,
-    "marktkap": 943682738276,
-    "volumen": 13970655829
+    "preis": 46210,
+    "aend24": 0.53752,
+    "aend7": 6.5712,
+    "aend1y": -43.2683,
+    "marktkap": 928788715631,
+    "volumen": 15334909142
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1502.43,
-    "aend24": 1.70029,
-    "aend7": 4.1249,
-    "aend1y": -44.9915,
-    "marktkap": 183808958045,
-    "volumen": 4721139274
+    "preis": 1478.03,
+    "aend24": 0.48135,
+    "aend7": 2.5951,
+    "aend1y": -45.8658,
+    "marktkap": 180564613515,
+    "volumen": 5117595801
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 57.1,
-    "aend24": 1.35239,
-    "aend7": 1.371,
-    "aend1y": -50.4953,
-    "marktkap": 34069378018,
-    "volumen": 1030341828
+    "preis": 56.03,
+    "aend24": 0.16223,
+    "aend7": 0.3742,
+    "aend1y": -51.2206,
+    "marktkap": 33397643531,
+    "volumen": 1116916078
    }
   ]
  },
  "news": {
-  "stand": "2026-12-27T18:56:04+00:00",
+  "stand": "2026-12-27T22:47:22+00:00",
   "quelle": "Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
+   {
+    "titel": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "en",
+    "zeit": "2026-12-27T22:45:37+00:00",
+    "text": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+    "tags": [
+     "Prominente",
+     "KI/Chips"
+    ],
+    "wichtig": 2,
+    "kurz": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+    "titel_de": "Trump sagt, er werde kein Gesetz unterzeichnen, das strenge Beschränkungen für den Export von KI-Chips vorsieht",
+    "kurz_de": "Donald Trump sagte, das Gesetz werde die Beziehungen der USA zu China schädigen, er werde es jedoch trotzdem ohne seine Unterschrift vorantreiben lassen."
+   },
    {
     "titel": "Record Himalayan snow and rain raises threat of avalanches and landslides",
     "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
     "bereich": "Welt",
     "sprache": "en",
-    "zeit": "2026-12-27T18:18:37+00:00",
+    "zeit": "2026-12-27T22:37:54+00:00",
     "text": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
     "tags": [],
     "wichtig": 0,
     "kurz": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation."
+   },
+   {
+    "titel": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+    "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-27T21:55:31+00:00",
+    "text": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say."
+   },
+   {
+    "titel": "Serbia's student-led movement declares victory in presidential election",
+    "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-27T21:08:48+00:00",
+    "text": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA."
+   },
+   {
+    "titel": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+    "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "en",
+    "zeit": "2026-12-27T19:16:26+00:00",
+    "text": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland."
+   },
+   {
+    "titel": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+    "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-27T19:07:14+00:00",
+    "text": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station."
    },
    {
     "titel": "The Year in Gaming 2026: AI Changes the Game",
@@ -177,18 +242,6 @@
     "kurz_de": "Krypto-Gewinne nicht angegeben? WISO-Steuer-CEO Peter Schmitz erklärt, wann eine Selbstanzeige sinnvoll ist und warum Anleger nicht auf die Verjährung hoffen sollten."
    },
    {
-    "titel": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-    "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-27T15:37:15+00:00",
-    "text": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say."
-   },
-   {
     "titel": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
     "link": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
     "quelle": "Decrypt",
@@ -217,18 +270,6 @@
     "kurz": "Der Bitcoin-Kurs steht unter 50.000 US-Dollar, während der Goldpreis bei 3.600 US-Dollar notiert.",
     "titel_de": "“Bitcoin auf 10.000 Dollar, Goldpreis auf 2.700 Dollar”: Finanzexperte warnt",
     "kurz_de": "Der Bitcoin-Kurs steht unter 50.000 US-Dollar, während der Goldpreis bei 3.600 US-Dollar notiert."
-   },
-   {
-    "titel": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-    "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "en",
-    "zeit": "2026-12-27T14:00:47+00:00",
-    "text": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland."
    },
    {
     "titel": "The West is building walls. Build your plan B first",
@@ -532,18 +573,6 @@
     "kurz": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria."
    },
    {
-    "titel": "Watch: Landslide captured on CCTV in Indonesia",
-    "link": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-26T20:33:37+00:00",
-    "text": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles."
-   },
-   {
     "titel": "The Hidden Cost of the World’s Nuclear Revival",
     "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
     "quelle": "OilPrice",
@@ -722,22 +751,6 @@
     ],
     "wichtig": 1,
     "kurz": "From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027."
-   },
-   {
-    "titel": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-26T13:05:14+00:00",
-    "text": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 2,
-    "kurz": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-    "titel_de": "Russland nimmt nach dem Ende des Waffenstillstands wieder Angriffe in der gesamten Ukraine auf",
-    "kurz_de": "Bei einem Angriff in Kiew wurde eine Person getötet und 13 weitere verletzt. Auch in Saporischschja und Odessa wurden Angriffe gemeldet."
    },
    {
     "titel": "Ripple-Partner nutzt lieber Ethereum: Was heißt das für den XRP-Kurs?",
@@ -1288,25 +1301,11 @@
     "tags": [],
     "wichtig": 1,
     "kurz": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
-   },
-   {
-    "titel": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-    "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-24T16:26:00+00:00",
-    "text": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
-    "tags": [
-     "ETF"
-    ],
-    "wichtig": 1,
-    "kurz": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk."
    }
   ]
  },
  "etfs": {
-  "stand": "2026-12-27T18:56:15+00:00",
+  "stand": "2026-12-27T22:47:32+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
