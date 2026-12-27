@@ -1,48 +1,119 @@
 {
- "erzeugt": "2026-12-26T21:03:09+00:00",
+ "erzeugt": "2026-12-27T00:47:28+00:00",
  "kurse": {
-  "stand": "2026-12-26T21:03:09+00:00",
+  "stand": "2026-12-27T00:47:29+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 46131,
-    "aend24": 0.0105,
-    "aend7": 5.3194,
-    "aend1y": -43.5182,
-    "marktkap": 928365539865,
-    "volumen": 16708748736
+    "preis": 46090,
+    "aend24": -0.83208,
+    "aend7": 4.5583,
+    "aend1y": -43.6555,
+    "marktkap": 927486178508,
+    "volumen": 15462413437
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1473.37,
-    "aend24": 0.25467,
-    "aend7": 2.288,
-    "aend1y": -46.0127,
-    "marktkap": 180249383474,
-    "volumen": 5484225522
+    "preis": 1475.65,
+    "aend24": -0.22541,
+    "aend7": 1.0495,
+    "aend1y": -46.1395,
+    "marktkap": 180512433210,
+    "volumen": 4704031846
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 56.26,
-    "aend24": -1.05992,
-    "aend7": 0.7336,
-    "aend1y": -50.6189,
-    "marktkap": 33566817892,
-    "volumen": 1277838037
+    "preis": 55.96,
+    "aend24": -2.0066,
+    "aend7": -0.4418,
+    "aend1y": -50.9895,
+    "marktkap": 33386289398,
+    "volumen": 1087423712
    }
   ]
  },
  "news": {
-  "stand": "2026-12-26T21:03:22+00:00",
+  "stand": "2026-12-27T00:47:43+00:00",
   "quelle": "Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
+   {
+    "titel": "Scores reported injured as Pro-Netanyahu protesters clash with Israeli police",
+    "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-27T00:40:13+00:00",
+    "text": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+   },
+   {
+    "titel": "Hezbollah's top military commander targeted in air strike, Israel says",
+    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-27T00:38:41+00:00",
+    "text": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+    "tags": [
+     "Krieg/Konflikt",
+     "Zinsen/Wirtschaft"
+    ],
+    "wichtig": 2,
+    "kurz": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+    "titel_de": "Israel gibt an, dass der oberste militärische Befehlshaber der Hisbollah Ziel eines Luftangriffs war",
+    "kurz_de": "Es handelt sich um den schwersten israelischen Angriff auf die Hisbollah, seit Gadi Eisenkot Anfang dieses Monats Premierminister geworden ist."
+   },
+   {
+    "titel": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
+    "link": "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-27T00:00:00+00:00",
+    "text": "As Iraq pushes OPEC+ to raise its quota to 5.9 million barrels per day (bpd) while pursuing a long-term domestic capacity target of 10 million bpd by 2030–2032, Baghdad last week signed deals with U.S. majors ExxonMobil and Chevron to resp…",
+    "tags": [
+     "Rohstoffe"
+    ],
+    "wichtig": 1,
+    "kurz": "As Iraq pushes OPEC+ to raise its quota to 5.9 million barrels per day (bpd) while pursuing a long-term domestic capacity target of 10 million bpd by 2030–2032, Baghdad last week signed deals with U.…"
+   },
+   {
+    "titel": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+    "link": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-26T23:06:43+00:00",
+    "text": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country."
+   },
+   {
+    "titel": "Beirut suspends all flights as protests block roads again after Christmas pause",
+    "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-26T23:03:13+00:00",
+    "text": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+    "tags": [
+     "Zinsen/Wirtschaft"
+    ],
+    "wichtig": 1,
+    "kurz": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years."
+   },
    {
     "titel": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
     "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
@@ -54,6 +125,18 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria."
+   },
+   {
+    "titel": "Watch: Landslide captured on CCTV in Indonesia",
+    "link": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-26T20:33:37+00:00",
+    "text": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles."
    },
    {
     "titel": "The Hidden Cost of the World’s Nuclear Revival",
@@ -80,20 +163,6 @@
     ],
     "wichtig": 1,
     "kurz": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there."
-   },
-   {
-    "titel": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-    "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-26T18:27:47+00:00",
-    "text": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
-    "tags": [
-     "Zinsen/Wirtschaft"
-    ],
-    "wichtig": 1,
-    "kurz": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years."
    },
    {
     "titel": "Boxing Day sales footfall down 11% year on year",
@@ -882,35 +951,6 @@
     "kurz": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say."
    },
    {
-    "titel": "Where's Santa? Trump answers kids' calls to Norad tracker",
-    "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-24T22:55:49+00:00",
-    "text": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-    "tags": [
-     "Prominente",
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 2,
-    "kurz": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-    "titel_de": "Wo ist der Weihnachtsmann? Trump beantwortet die Anrufe von Kindern beim NORAD-Tracker",
-    "kurz_de": "Die NORAD-Tradition begann vor 71 Jahren, als ein Kind versehentlich eine militärische Hotline anrief, nachdem es eine falsch gedruckte Anzeige eines Kaufhauses für den Weihnachtsmann gesehen hatte."
-   },
-   {
-    "titel": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-    "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-24T20:54:43+00:00",
-    "text": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump."
-   },
-   {
     "titel": "Japan’s Nuclear Comeback Is Running Out of Time",
     "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html",
     "quelle": "OilPrice",
@@ -997,18 +1037,6 @@
     "kurz_de": "Das Jahr 2026 neigt sich dem Ende und BTC-ECHO wünscht allen Lesern ein besinnliches Weihnachtsfest."
    },
    {
-    "titel": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-    "link": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-24T17:33:06+00:00",
-    "text": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts."
-   },
-   {
     "titel": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
     "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "quelle": "Cointelegraph",
@@ -1027,8 +1055,8 @@
    {
     "titel": "Sale of Meta smart glasses banned in Netherlands",
     "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
     "sprache": "en",
     "zeit": "2026-12-24T16:40:54+00:00",
     "text": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
@@ -1063,23 +1091,6 @@
     ],
     "wichtig": 0,
     "kurz": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech."
-   },
-   {
-    "titel": "Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions",
-    "link": "https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-24T16:00:00+00:00",
-    "text": "The contracts signed last week by four Saudi Arabian companies with Hunt International Middle East in Damascus mark the onset of the next key phase in the rebuilding of Syria’s oil, gas, and power infrastructure following the removal of Ba…",
-    "tags": [
-     "Krieg/Konflikt",
-     "Rohstoffe"
-    ],
-    "wichtig": 2,
-    "kurz": "The contracts signed last week by four Saudi Arabian companies with Hunt International Middle East in Damascus mark the onset of the next key phase in the rebuilding of Syria’s oil, gas, and power in…",
-    "titel_de": "Syriens Energie-Comeback bedroht Russlands Ambitionen im Nahen Osten",
-    "kurz_de": "Die Verträge, die letzte Woche von vier saudischen Unternehmen mit Hunt International Middle East in Damaskus unterzeichnet wurden, markieren den Beginn der nächsten wichtigen Phase beim Wiederaufbau der syrischen Öl-, Gas- und Energiebranche …"
    },
    {
     "titel": "Ist der XRP Ledger jünger als gedacht? Validator untersucht die Netzwerkgeschichte",
@@ -1278,25 +1289,11 @@
     "kurz": "Der Spritpreisdeckel löst im kommenden Jahr \"Tankrabatt\" und 12-Uhr-Regel ab.",
     "titel_de": "Wirtschaftsweise Schnitzer erwartet kräftigen Anstieg bei Spritpreisen",
     "kurz_de": "Der Spritpreisdeckel löst im kommenden Jahr \"Tankrabatt\" und 12-Uhr-Regel ab."
-   },
-   {
-    "titel": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-    "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-24T09:08:08+00:00",
-    "text": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
-    "tags": [
-     "Zinsen/Wirtschaft"
-    ],
-    "wichtig": 1,
-    "kurz": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes."
    }
   ]
  },
  "etfs": {
-  "stand": "2026-12-26T21:03:32+00:00",
+  "stand": "2026-12-27T00:47:53+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
