@@ -1,50 +1,95 @@
 {
- "erzeugt": "2026-12-27T00:47:28+00:00",
+ "erzeugt": "2026-12-27T06:52:15+00:00",
  "kurse": {
-  "stand": "2026-12-27T00:47:29+00:00",
+  "stand": "2026-12-27T06:52:15+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 46090,
-    "aend24": -0.83208,
-    "aend7": 4.5583,
-    "aend1y": -43.6555,
-    "marktkap": 927486178508,
-    "volumen": 15462413437
+    "preis": 45977,
+    "aend24": 0.86864,
+    "aend7": 6.1345,
+    "aend1y": -43.7051,
+    "marktkap": 925253588885,
+    "volumen": 11869456000
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1475.65,
-    "aend24": -0.22541,
-    "aend7": 1.0495,
-    "aend1y": -46.1395,
-    "marktkap": 180512433210,
-    "volumen": 4704031846
+    "preis": 1474.4,
+    "aend24": 1.60201,
+    "aend7": 2.1783,
+    "aend1y": -46.1425,
+    "marktkap": 180379878727,
+    "volumen": 3620517878
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 55.96,
-    "aend24": -2.0066,
-    "aend7": -0.4418,
-    "aend1y": -50.9895,
-    "marktkap": 33386289398,
-    "volumen": 1087423712
+    "preis": 56.0,
+    "aend24": 0.54356,
+    "aend7": 1.0865,
+    "aend1y": -51.2769,
+    "marktkap": 33417666014,
+    "volumen": 880281387
    }
   ]
  },
  "news": {
-  "stand": "2026-12-27T00:47:43+00:00",
+  "stand": "2026-12-27T06:52:29+00:00",
   "quelle": "Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
    {
-    "titel": "Scores reported injured as Pro-Netanyahu protesters clash with Israeli police",
+    "titel": "Hezbollah's top military commander killed in Israeli air strike",
+    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-27T06:48:17+00:00",
+    "text": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+    "tags": [
+     "Krieg/Konflikt",
+     "Zinsen/Wirtschaft"
+    ],
+    "wichtig": 2,
+    "kurz": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+    "titel_de": "Israel gibt an, dass der oberste militärische Befehlshaber der Hisbollah Ziel eines Luftangriffs war",
+    "kurz_de": "Es handelt sich um den schwersten israelischen Angriff auf die Hisbollah, seit Gadi Eisenkot Anfang dieses Monats Premierminister geworden ist."
+   },
+   {
+    "titel": "People killed in crush at Cameroon stadium before Tiakola concert",
+    "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-27T05:20:03+00:00",
+    "text": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say."
+   },
+   {
+    "titel": "Krypto-News: Bitcoin-Weihnachtsrallye, Haltefrist-Rettung und Coinbase-Drama",
+    "link": "https://www.btc-echo.de/news/krypto-news-bitcoin-rallye-haltefrist-rettung-und-coinbase-hack-243087/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-27T03:00:00+00:00",
+    "text": "Der Bitcoin-Kurs steigt an Weihnachten über 50.000 US-Dollar, die Jahreshaltefrist scheint vorerst gerettet und Coinbase wird zum Opfer von Hackern – die Krypto-News der Woche. Source: BTC-ECHO BTC-ECHO",
+    "tags": [
+     "Hack/Betrug"
+    ],
+    "wichtig": 2,
+    "kurz": "Der Bitcoin-Kurs steigt an Weihnachten über 50.000 US-Dollar, die Jahreshaltefrist scheint vorerst gerettet und Coinbase wird zum Opfer von Hackern – die Krypto-News der Woche.",
+    "titel_de": "Krypto-News: Bitcoin-Weihnachtsrallye, Haltefrist-Rettung und Coinbase-Drama",
+    "kurz_de": "Der Bitcoin-Kurs steigt an Weihnachten über 50.000 US-Dollar, die Jahreshaltefrist scheint vorerst gerettet und Coinbase wird zum Opfer von Hackern – die Krypto-News der Woche."
+   },
+   {
+    "titel": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
     "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
     "bereich": "Welt",
@@ -56,23 +101,6 @@
     ],
     "wichtig": 1,
     "kurz": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
-   },
-   {
-    "titel": "Hezbollah's top military commander targeted in air strike, Israel says",
-    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-27T00:38:41+00:00",
-    "text": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-    "tags": [
-     "Krieg/Konflikt",
-     "Zinsen/Wirtschaft"
-    ],
-    "wichtig": 2,
-    "kurz": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-    "titel_de": "Israel gibt an, dass der oberste militärische Befehlshaber der Hisbollah Ziel eines Luftangriffs war",
-    "kurz_de": "Es handelt sich um den schwersten israelischen Angriff auf die Hisbollah, seit Gadi Eisenkot Anfang dieses Monats Premierminister geworden ist."
    },
    {
     "titel": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
@@ -939,18 +967,6 @@
     "kurz": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity."
    },
    {
-    "titel": "DR Congo floods kill at least 115 in Kinshasa",
-    "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-24T23:14:26+00:00",
-    "text": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say."
-   },
-   {
     "titel": "Japan’s Nuclear Comeback Is Running Out of Time",
     "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html",
     "quelle": "OilPrice",
@@ -1263,20 +1279,6 @@
     "kurz": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks."
    },
    {
-    "titel": "Quantenschutz für Bitcoin: Kleine Zahlungen könnten 7 Prozent Gebühren kosten",
-    "link": "https://www.btc-echo.de/news/quantenschutz-fuer-bitcoin-zahlungen-mit-hohen-gebuehren-243026/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-24T10:24:00+00:00",
-    "text": "Bitcoin soll quantensicher werden: Warum das für Kleinanleger teuer werden könnte und welche Gebühren eine neue Analyse errechnet. Source: BTC-ECHO BTC-ECHO",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Bitcoin soll quantensicher werden: Warum das für Kleinanleger teuer werden könnte und welche Gebühren eine neue Analyse errechnet.",
-    "titel_de": "Quantenschutz für Bitcoin: Kleine Zahlungen könnten 7 Prozent Gebühren kosten",
-    "kurz_de": "Bitcoin soll quantensicher werden: Warum das für Kleinanleger teuer werden könnte und welche Gebühren eine neue Analyse errechnet."
-   },
-   {
     "titel": "Wirtschaftsweise Schnitzer erwartet kräftigen Anstieg bei Spritpreisen",
     "link": "https://www.tagesschau.de/wirtschaft/wirtschaftsweise-schnitzer-spritpreise-100.html",
     "quelle": "tagesschau Wirtschaft",
@@ -1293,7 +1295,7 @@
   ]
  },
  "etfs": {
-  "stand": "2026-12-27T00:47:53+00:00",
+  "stand": "2026-12-27T06:52:40+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
