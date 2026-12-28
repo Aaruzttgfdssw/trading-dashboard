@@ -1,55 +1,113 @@
 {
- "erzeugt": "2026-12-27T22:47:08+00:00",
+ "erzeugt": "2026-12-28T02:40:37+00:00",
  "kurse": {
-  "stand": "2026-12-27T22:47:08+00:00",
+  "stand": "2026-12-28T02:40:37+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 46210,
-    "aend24": 0.53752,
-    "aend7": 6.5712,
-    "aend1y": -43.2683,
-    "marktkap": 928788715631,
-    "volumen": 15334909142
+    "preis": 45538,
+    "aend24": -0.57035,
+    "aend7": 6.1282,
+    "aend1y": -44.462,
+    "marktkap": 916427099453,
+    "volumen": 18047708753
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1478.03,
-    "aend24": 0.48135,
-    "aend7": 2.5951,
-    "aend1y": -45.8658,
-    "marktkap": 180564613515,
-    "volumen": 5117595801
+    "preis": 1461.18,
+    "aend24": -0.4832,
+    "aend7": 2.6753,
+    "aend1y": -46.9251,
+    "marktkap": 178766642249,
+    "volumen": 5875368238
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 56.03,
-    "aend24": 0.16223,
-    "aend7": 0.3742,
-    "aend1y": -51.2206,
-    "marktkap": 33397643531,
-    "volumen": 1116916078
+    "preis": 55.53,
+    "aend24": 0.00899,
+    "aend7": 0.9948,
+    "aend1y": -52.2798,
+    "marktkap": 33132682106,
+    "volumen": 1285143046
    }
   ]
  },
  "news": {
-  "stand": "2026-12-27T22:47:22+00:00",
+  "stand": "2026-12-28T02:40:51+00:00",
   "quelle": "Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
    {
+    "titel": "Wirtschaft rechnet mit mehr Produktion, aber mit kaum mehr Jobs",
+    "link": "https://www.tagesschau.de/wirtschaft/iw-konjunktur-zuversicht-100.html",
+    "quelle": "tagesschau Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "de",
+    "zeit": "2026-12-28T02:17:21+00:00",
+    "text": "Das Institut der deutschen Wirtschaft hat 50 Verbände zu ihren Aussichten für das kommende Jahr befragt. Die Hälfte geht von einer höheren Produktion aus. Doch nur fünf Verbände rechnen damit, dass zusätzliche Jobs entstehen.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Das Institut der deutschen Wirtschaft hat 50 Verbände zu ihren Aussichten für das kommende Jahr befragt.",
+    "titel_de": "Wirtschaft rechnet mit mehr Produktion, aber mit kaum mehr Jobs",
+    "kurz_de": "Das Institut der deutschen Wirtschaft hat 50 Verbände zu ihren Aussichten für das kommende Jahr befragt."
+   },
+   {
+    "titel": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+    "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-28T01:41:23+00:00",
+    "text": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
+    "tags": [
+     "Hack/Betrug"
+    ],
+    "wichtig": 1,
+    "kurz": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday."
+   },
+   {
+    "titel": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+    "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-28T01:13:42+00:00",
+    "text": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says."
+   },
+   {
+    "titel": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+    "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-27T23:05:52+00:00",
+    "text": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 2,
+    "kurz": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+    "titel_de": "Selenskyj begrüßt Angriff auf Russland, bei dem nur ukrainische ballistische und Marschflugkörper eingesetzt wurden",
+    "kurz_de": "Der ukrainische Staatschef erklärt, das Land habe sein Ziel erreicht, seine im Inland hergestellten ballistischen Raketen noch vor Jahresende in Betrieb zu nehmen."
+   },
+   {
     "titel": "Trump says he will not sign bill that puts tight limits on AI chip exports",
     "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
     "sprache": "en",
-    "zeit": "2026-12-27T22:45:37+00:00",
+    "zeit": "2026-12-27T22:57:46+00:00",
     "text": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
     "tags": [
      "Prominente",
@@ -71,18 +129,6 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation."
-   },
-   {
-    "titel": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-    "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-27T21:55:31+00:00",
-    "text": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say."
    },
    {
     "titel": "Serbia's student-led movement declares victory in presidential election",
@@ -561,18 +607,6 @@
     "kurz": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive."
    },
    {
-    "titel": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-    "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-26T20:45:16+00:00",
-    "text": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria."
-   },
-   {
     "titel": "The Hidden Cost of the World’s Nuclear Revival",
     "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
     "quelle": "OilPrice",
@@ -723,20 +757,6 @@
     "kurz": "Die größte russische Bank schaltet den Handel mit Bitcoin und Ethereum offiziell für ihre Kunden frei.",
     "titel_de": "Krypto-Start in Russland: Sberbank beginnt den Handel mit Bitcoin und Ethereum",
     "kurz_de": "Die größte russische Bank schaltet den Handel mit Bitcoin und Ethereum offiziell für ihre Kunden frei."
-   },
-   {
-    "titel": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-    "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-26T15:19:58+00:00",
-    "text": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 1,
-    "kurz": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
    },
    {
     "titel": "Every AI Tool You Need in 2027",
@@ -1289,23 +1309,11 @@
     "kurz": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
     "titel_de": "Butter Network fordert Nutzer auf, Token-Genehmigungen zu widerrufen, da die Verluste durch den Exploit 3 Millionen US-Dollar übersteigen",
     "kurz_de": "Durch einen Exploit eines Smart Contracts, an dem Butter Network beteiligt war, wurden schätzungsweise 3,2 Millionen US-Dollar aus Krypto-Wallets abgezogen."
-   },
-   {
-    "titel": "Sale of Meta smart glasses banned in Netherlands",
-    "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "en",
-    "zeit": "2026-12-24T16:40:54+00:00",
-    "text": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-    "tags": [],
-    "wichtig": 1,
-    "kurz": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
    }
   ]
  },
  "etfs": {
-  "stand": "2026-12-27T22:47:32+00:00",
+  "stand": "2026-12-28T02:41:05+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
