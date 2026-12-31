@@ -1,53 +1,332 @@
 {
- "erzeugt": "2026-12-31T01:57:44+00:00",
+ "erzeugt": "2026-12-31T09:08:50+00:00",
  "kurse": {
-  "stand": "2026-12-31T01:57:44+00:00",
+  "stand": "2026-12-31T09:08:51+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 48043,
-    "aend24": 5.90784,
-    "aend7": 8.4674,
-    "aend1y": -42.3005,
-    "marktkap": 966971849875,
-    "volumen": 29308663509
+    "preis": 48159,
+    "aend24": 4.74968,
+    "aend7": 6.6767,
+    "aend1y": -42.4299,
+    "marktkap": 969164139702,
+    "volumen": 29226701658
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1548.93,
-    "aend24": 6.82379,
-    "aend7": 7.2857,
-    "aend1y": -44.8963,
-    "marktkap": 189514237740,
-    "volumen": 9932119692
+    "preis": 1545.4,
+    "aend24": 3.95961,
+    "aend7": 5.31,
+    "aend1y": -45.002,
+    "marktkap": 189084292294,
+    "volumen": 9568525171
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 57.6,
-    "aend24": 2.95224,
-    "aend7": 3.887,
-    "aend1y": -50.7731,
-    "marktkap": 34380976551,
-    "volumen": 2189004952
+    "preis": 57.36,
+    "aend24": 0.3608,
+    "aend7": 1.6972,
+    "aend1y": -51.728,
+    "marktkap": 34236424442,
+    "volumen": 2278905822
    }
   ]
  },
  "news": {
-  "stand": "2026-12-31T01:57:59+00:00",
+  "stand": "2026-12-31T09:09:04+00:00",
   "quelle": "Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
    {
-    "titel": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-    "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+    "titel": "Dozens feared dead after avalanche buries Kashmir village",
+    "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-31T09:06:05+00:00",
+    "text": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed."
+   },
+   {
+    "titel": "94 Prozent Zustimmung: Starknet will künftig auf Bitcoin-Miner setzen",
+    "link": "https://www.btc-echo.de/news/94-prozent-zustimmung-starknet-will-kuenftig-auf-bitcoin-miner-setzen-243256/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-31T09:00:00+00:00",
+    "text": "Hinter dem Umbau bei Starknet steckt die Sorge vor Quantencomputern. Das neue Mainnet soll bereits im ersten Quartal 2027 starten. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Hinter dem Umbau bei Starknet steckt die Sorge vor Quantencomputern.",
+    "titel_de": "94 Prozent Zustimmung: Starknet will künftig auf Bitcoin-Miner setzen",
+    "kurz_de": "Hinter dem Umbau bei Starknet steckt die Sorge vor Quantencomputern."
+   },
+   {
+    "titel": "Household energy bills forecast to fall in spring - but by just 1%",
+    "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Wirtschaft",
     "bereich": "Wirtschaft",
+    "sprache": "en",
+    "zeit": "2026-12-31T08:58:57+00:00",
+    "text": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts."
+   },
+   {
+    "titel": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+    "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-31T08:38:29+00:00",
+    "text": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
+    "tags": [
+     "ETF"
+    ],
+    "wichtig": 2,
+    "kurz": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
+    "titel_de": "Bitcoin-ETFs verzeichnen am vorletzten Handelstag des Jahres 2026 Zuflüsse in Höhe von 53 Mio. USD",
+    "kurz_de": "Die US-Spot-Bitcoin-ETFs sind auf dem besten Weg, ihr erstes Jahr mit Nettoabflüssen seit ihrer Einführung im Jahr 2024 zu verzeichnen, wobei die Anleger in diesem Jahr bisher 7,34 Milliarden US-Dollar abgezogen haben."
+   },
+   {
+    "titel": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+    "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-31T08:35:33+00:00",
+    "text": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+    "tags": [],
+    "wichtig": 1,
+    "kurz": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
+   },
+   {
+    "titel": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
+    "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-31T08:27:19+00:00",
+    "text": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "There have been several deadly crowd-related incidents in Nigeria during the festive season."
+   },
+   {
+    "titel": "Bet365 boss gets £276m payout but profits fall",
+    "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "en",
+    "zeit": "2026-12-31T08:11:04+00:00",
+    "text": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%."
+   },
+   {
+    "titel": "U.S. Rig Count Posts First Annual Gain Since 2022",
+    "link": "https://oilprice.com/Energy/Crude-Oil/US-Rig-Count-Holds-at-614-in-Final-Baker-Hughes-Report-of-2026.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-31T07:53:00+00:00",
+    "text": "The total number of active drilling rigs for oil and gas in the United States stayed the same during the latest reporting period, according to new data that Baker Hughes published Wednesday in its final report of the year. The total rig co…",
+    "tags": [
+     "Rohstoffe"
+    ],
+    "wichtig": 1,
+    "kurz": "The total number of active drilling rigs for oil and gas in the United States stayed the same during the latest reporting period, according to new data that Baker Hughes published Wednesday in its fi…"
+   },
+   {
+    "titel": "Oil Prices Jump 4.5% as Trump Weighs New Iran Strikes",
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-31T07:47:19+00:00",
+    "text": "Oil prices climbed more than 4% on Thursday, the last trading day of 2026, after reports that President Donald Trump is considering a return to major military strikes on Iran. Brent crude rose $3.57, or 4.23%, to $87.89 a barrel, while Wes…",
+    "tags": [
+     "Prominente",
+     "Krieg/Konflikt",
+     "Rohstoffe"
+    ],
+    "wichtig": 3,
+    "kurz": "Oil prices climbed more than 4% on Thursday, the last trading day of 2026, after reports that President Donald Trump is considering a return to major military strikes on Iran.",
+    "titel_de": "Ölpreise steigen um 4,5 %, da Trump neue Angriffe auf den Iran erwägt",
+    "kurz_de": "Die Ölpreise stiegen am Donnerstag, dem letzten Handelstag des Jahres 2020, um mehr als 4 %, nachdem Berichte bekannt wurden, wonach Präsident Donald Trump erwägt, erneut größere Militärschläge gegen den Iran zu verüben."
+   },
+   {
+    "titel": "Trump signs legislation to ban Chinese cars from US market",
+    "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-31T07:20:23+00:00",
+    "text": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+    "tags": [
+     "Prominente",
+     "Regulierung"
+    ],
+    "wichtig": 3,
+    "kurz": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+    "titel_de": "Trump unterzeichnet Gesetz zur Ausgrenzung chinesischer Autos vom US-Markt",
+    "kurz_de": "Die Maßnahme, eine der größten Aktionen Washingtons in der Automobilindustrie seit Jahrzehnten, folgt auf Bedenken hinsichtlich der nationalen Sicherheit und der Arbeitsplätze."
+   },
+   {
+    "titel": "Hat Bitcoin seinen Boden gefunden? BTC-Kurs steigt über 50.000 US-Dollar",
+    "link": "https://www.btc-echo.de/news/hat-bitcoin-seinen-baerenmarktboden-bereits-gefunden-243255/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-31T07:04:15+00:00",
+    "text": "So viele offene Bitcoin-Futures gab es zuletzt im Oktober 2025. Die US-Notenbank stellt derweil weitere Zinserhöhungen in Aussicht. Source: BTC-ECHO BTC-ECHO",
+    "tags": [
+     "Zinsen/Wirtschaft"
+    ],
+    "wichtig": 1,
+    "kurz": "So viele offene Bitcoin-Futures gab es zuletzt im Oktober 2025.",
+    "titel_de": "Hat Bitcoin seinen Boden gefunden? BTC-Kurs steigt über 50.000 US-Dollar",
+    "kurz_de": "So viele offene Bitcoin-Futures gab es zuletzt im Oktober 2025."
+   },
+   {
+    "titel": "New year ceasefire between Russia and Ukraine appears to be holding",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-31T06:49:42+00:00",
+    "text": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 2,
+    "kurz": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+    "titel_de": "Zweiter 48-stündiger Waffenstillstand zwischen der Ukraine und Russland tritt in Kraft",
+    "kurz_de": "Der Waffenstillstand zum Jahreswechsel, der bis zum Abend des 1. Januars gelten soll, folgt auf tödliche Angriffe beider Seiten."
+   },
+   {
+    "titel": "Former Liberia vice-president ordered back to prison over drug charges",
+    "link": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-31T06:48:52+00:00",
+    "text": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026"
+   },
+   {
+    "titel": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+    "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-31T06:32:41+00:00",
+    "text": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
+   },
+   {
+    "titel": "Here’s what happened in crypto today",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-31T06:00:00+00:00",
+    "text": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "tags": [
+     "Regulierung"
+    ],
+    "wichtig": 1,
+    "kurz": "Need to know what happened in crypto today?"
+   },
+   {
+    "titel": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+    "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-31T05:09:07+00:00",
+    "text": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option."
+   },
+   {
+    "titel": "Nur 10 bis 15 Prozent in Bitcoin? So würde Benjamin Cowen investieren",
+    "link": "https://www.btc-echo.de/news/nur-10-bis-15-prozent-in-bitcoin-so-wuerde-benjamin-cowen-investieren-243240/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-31T03:30:00+00:00",
+    "text": "Krypto-Analyst Benjamin Cowen steckt deutlich mehr Geld in Aktien als in Krypto. Wie viel Prozent sollte Bitcoin im Portfolio ausmachen? Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Krypto-Analyst Benjamin Cowen steckt deutlich mehr Geld in Aktien als in Krypto.",
+    "titel_de": "Nur 10 bis 15 Prozent in Bitcoin? So würde Benjamin Cowen investieren",
+    "kurz_de": "Krypto-Analyst Benjamin Cowen steckt deutlich mehr Geld in Aktien als in Krypto."
+   },
+   {
+    "titel": "Quanten-Wettlauf: Wo Bitcoin, Ethereum und Solana jetzt stehen",
+    "link": "https://www.btc-echo.de/news/quanten-wettlauf-wo-bitcoin-ethereum-und-solana-jetzt-stehen-243215/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-31T03:00:00+00:00",
+    "text": "Solana will schon im Februar quantensicher werden, bei Bitcoin gibt es noch keinen Termin. Sind die großen Netzwerke ausreichend vorbereitet? Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Solana will schon im Februar quantensicher werden, bei Bitcoin gibt es noch keinen Termin.",
+    "titel_de": "Quanten-Wettlauf: Wo Bitcoin, Ethereum und Solana jetzt stehen",
+    "kurz_de": "Solana will schon im Februar quantensicher werden, bei Bitcoin gibt es noch keinen Termin."
+   },
+   {
+    "titel": "California's Rose Parade postponed for first time ever over relentless storm",
+    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-31T02:19:56+00:00",
+    "text": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history."
+   },
+   {
+    "titel": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+    "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-31T02:14:05+00:00",
+    "text": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+    "tags": [
+     "Zinsen/Wirtschaft"
+    ],
+    "wichtig": 2,
+    "kurz": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+    "titel_de": "Bitcoin erreicht kurzzeitig 51.000 $ nach Liquidation von BTC-Short-Positionen im Wert von 350 Mio. $",
+    "kurz_de": "Bitcoins frühe Rallye am Donnerstag erfolgte vor dem Hintergrund von Entwicklungen im Bereich der Quantensicherheit und der restriktiven Protokolle der US-Notenbank."
+   },
+   {
+    "titel": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+    "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
     "sprache": "en",
     "zeit": "2026-12-31T01:52:39+00:00",
     "text": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
@@ -58,18 +337,6 @@
     "kurz": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
     "titel_de": "Der australische Supermarktriese Woolworths gibt an, dass ihn der Cyberangriff 647 Mio. USD gekostet hat",
     "kurz_de": "Der Einzelhändler hat seine Website Anfang dieses Monats geschlossen, nachdem Hacker Zugriff auf seine Systeme erhalten hatten."
-   },
-   {
-    "titel": "California's Rose Parade postponed for first time ever over relentless storm",
-    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-31T01:34:18+00:00",
-    "text": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history."
    },
    {
     "titel": "Bishop says more than 30 Christians beheaded in Mozambique",
@@ -112,44 +379,18 @@
     "kurz": "As Iraq pushes OPEC+ to raise its quota to 5.9 million barrels per day (bpd) while pursuing a long-term domestic capacity target of 10 million bpd by 2030–2032, Baghdad last week signed deals with U.…"
    },
    {
-    "titel": "US agencies name cryptographic algorithms at risk from AI advances",
+    "titel": "NSA names cryptographic algorithms at risk from AI advances",
     "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "quelle": "Cointelegraph",
     "bereich": "Krypto",
     "sprache": "en",
     "zeit": "2026-12-30T23:26:58+00:00",
-    "text": "Five agencies urged faster migration away from vulnerable cryptography after mathematical discoveries by AI labs.",
+    "text": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures.",
     "tags": [
      "KI/Chips"
     ],
     "wichtig": 1,
-    "kurz": "Five agencies urged faster migration away from vulnerable cryptography after mathematical discoveries by AI labs."
-   },
-   {
-    "titel": "The 'quiet' Indian films that made a mark in 2026",
-    "link": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-30T23:17:53+00:00",
-    "text": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Indian cinema saw many smaller films win over audiences in unexpected ways this year."
-   },
-   {
-    "titel": "Here’s what happened in crypto today",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-30T22:19:54+00:00",
-    "text": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 1,
-    "kurz": "Need to know what happened in crypto today?"
+    "kurz": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures."
    },
    {
     "titel": "Trump signs law banning war, death bets on US prediction markets: Report",
@@ -184,22 +425,6 @@
     "kurz": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
     "titel_de": "Vertreter der US-Notenbank erwägen größere Zinserhöhungen, da sich die Inflationsentwicklung verlangsamt",
     "kurz_de": "Fast alle Mitglieder des Offenmarktausschusses der US-Notenbank erwarteten eine weitere Straffung der Geldpolitik, während Bitcoin nach der Veröffentlichung des Protokolls der Dezember-Sitzung bei rund 48.500 $ notierte."
-   },
-   {
-    "titel": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-30T21:03:27+00:00",
-    "text": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 2,
-    "kurz": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-    "titel_de": "Zweiter 48-stündiger Waffenstillstand zwischen der Ukraine und Russland tritt in Kraft",
-    "kurz_de": "Der Waffenstillstand zum Jahreswechsel, der bis zum Abend des 1. Januars gelten soll, folgt auf tödliche Angriffe beider Seiten."
    },
    {
     "titel": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
@@ -270,22 +495,6 @@
     "kurz": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers."
    },
    {
-    "titel": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-    "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-30T19:17:46+00:00",
-    "text": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 2,
-    "kurz": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
-    "titel_de": "Zusammenhalt im Bite Club: Die Gruppe von Überlebenden von Haiangriffen, der Sie hoffentlich nie beitreten müssen",
-    "kurz_de": "Dave Pearson gründete den ungewöhnlichen Club vor 15 Jahren, nachdem er Schwierigkeiten hatte, mit seiner Erfahrung fertigzuwerden."
-   },
-   {
     "titel": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
     "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "quelle": "Cointelegraph",
@@ -315,23 +524,6 @@
     ],
     "wichtig": 1,
     "kurz": "China has closed out 2026 by building up an organization designed to help Beijing attain global leadership in AI development."
-   },
-   {
-    "titel": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-    "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-30T18:49:24+00:00",
-    "text": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-    "tags": [
-     "Prominente",
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 3,
-    "kurz": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-    "titel_de": "Analyse: Vance und Rubio balancieren auf dem Drahtseil der Wahlen 2028 nach dem Angriff auf Kuba",
-    "kurz_de": "Die beiden potenziellen Präsidentschaftskandidaten müssen Trumps ehrgeizige Pläne zur Sicherung seines Vermächtnisses mit der Frustration der republikanischen Basis in Einklang bringen."
    },
    {
     "titel": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
@@ -884,18 +1076,6 @@
     "kurz_de": "Europas Währungshüter erwarten für 2027 einen neuen Inflationsschub."
    },
    {
-    "titel": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
-    "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-30T11:56:25+00:00",
-    "text": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "There have been several deadly crowd-related incidents in Nigeria during the festive season."
-   },
-   {
     "titel": "Corsican crime figure shot dead in French Riviera",
     "link": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
@@ -1122,21 +1302,6 @@
     "kurz": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption."
    },
    {
-    "titel": "LNG Tankers Change Course After Trump’s Strikes on Cuba",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/LNG-Tankers-Change-Course-After-Trumps-Strikes-on-Cuba.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-30T08:15:00+00:00",
-    "text": "Two liquefied natural gas carriers sailing to the Florida Straits changed course earlier this week, now en route to the Yucatan Channel, according to Kpler data cited by MarineTraffic. The re-routing took place after the United States’ att…",
-    "tags": [
-     "Prominente",
-     "Rohstoffe"
-    ],
-    "wichtig": 2,
-    "kurz": "Two liquefied natural gas carriers sailing to the Florida Straits changed course earlier this week, now en route to the Yucatan Channel, according to Kpler data cited by MarineTraffic."
-   },
-   {
     "titel": "What EU crypto users need to know about the Jan. 1 tax deadline",
     "link": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "quelle": "Cointelegraph",
@@ -1149,182 +1314,11 @@
     ],
     "wichtig": 1,
     "kurz": "EU crypto platforms face a Friday deadline to collect tax residency details from existing users, with missing information potentially blocking withdrawals."
-   },
-   {
-    "titel": "CFTC ausgebremst: US-Gericht stoppt Zulassung von Aktien-Perpetuals",
-    "link": "https://www.btc-echo.de/news/cftc-ausgebremst-warum-anleger-vorerst-keine-aktien-perpetuals-handeln-duerfen-243194/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-30T08:00:00+00:00",
-    "text": "Schlappe für die US-Terminmarktaufsicht CFTC. Im Streit um den Aktienhandel rund um die Uhr kündigt Behördenchef Michael Selig bereits Gegenwehr an. Source: BTC-ECHO BTC-ECHO",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 1,
-    "kurz": "Schlappe für die US-Terminmarktaufsicht CFTC.",
-    "titel_de": "CFTC ausgebremst: US-Gericht stoppt Zulassung von Aktien-Perpetuals",
-    "kurz_de": "Schlappe für die US-Terminmarktaufsicht CFTC."
-   },
-   {
-    "titel": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
-    "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-30T07:44:17+00:00",
-    "text": "The FTC warned that the deal could restrict competition in eight markets, including crypto trading, online payments and won-denominated stablecoin issuance.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The FTC warned that the deal could restrict competition in eight markets, including crypto trading, online payments and won-denominated stablecoin issuance."
-   },
-   {
-    "titel": "India’s Oil Refiners Could Derail the Rupee’s Recovery",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Oil-Refiners-Could-Derail-the-Rupees-Recovery.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-30T07:15:00+00:00",
-    "text": "The Indian central bank has granted state oil refiners greater access to the open foreign exchange market, covering most of their U.S. dollar needs, Reuters reported today, citing unnamed sources familiar with the matter. The move, accordi…",
-    "tags": [
-     "Rohstoffe"
-    ],
-    "wichtig": 1,
-    "kurz": "The Indian central bank has granted state oil refiners greater access to the open foreign exchange market, covering most of their U.S."
-   },
-   {
-    "titel": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-    "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-30T07:09:20+00:00",
-    "text": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
-    "tags": [
-     "KI/Chips"
-    ],
-    "wichtig": 1,
-    "kurz": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated."
-   },
-   {
-    "titel": "Wirtschaftsweiser Truger erwartet höhere Steuern",
-    "link": "https://www.tagesschau.de/wirtschaft/konjunktur/truger-steuererhoehungen-100.html",
-    "quelle": "tagesschau Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "de",
-    "zeit": "2026-12-30T07:06:44+00:00",
-    "text": "Auf den Haushalt für 2027 konnte sich die Koalition nur nach langem Ringen mühsam einigen. Doch auch im Jahr darauf müssen Milliardenlücken gestopft werden. Der Wirtschaftsweise Truger hält Steuererhöhungen deshalb für kaum vermeidbar.",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 1,
-    "kurz": "Auf den Haushalt für 2027 konnte sich die Koalition nur nach langem Ringen mühsam einigen.",
-    "titel_de": "Wirtschaftsweiser Truger erwartet höhere Steuern",
-    "kurz_de": "Auf den Haushalt für 2027 konnte sich die Koalition nur nach langem Ringen mühsam einigen."
-   },
-   {
-    "titel": "Debatte über Facharzttermine: Krankenkassen gegen \"Strafgebühren\"",
-    "link": "https://www.tagesschau.de/inland/innenpolitik/strafgebuehren-facharzttermine-krankenkassen-100.html",
-    "quelle": "tagesschau Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "de",
-    "zeit": "2026-12-30T07:05:29+00:00",
-    "text": "Wer einen Termin beim Facharzt möchte, soll erst eine Überweisung vom Hausarzt brauchen. Ohne Überweisung könnte laut Ärztevertretern eine Gebühr fällig werden. Krankenkassen und Patientenvertreter halten davon wenig.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Wer einen Termin beim Facharzt möchte, soll erst eine Überweisung vom Hausarzt brauchen.",
-    "titel_de": "Debatte über Facharzttermine: Krankenkassen gegen \"Strafgebühren\"",
-    "kurz_de": "Wer einen Termin beim Facharzt möchte, soll erst eine Überweisung vom Hausarzt brauchen."
-   },
-   {
-    "titel": "Bitcoin vor dem Fed-Protokoll: Kommt die nächste Zinserhöhung im Januar?",
-    "link": "https://www.btc-echo.de/news/bitcoin-vor-dem-fed-protokoll-kommt-die-naechste-zinserhoehung-im-januar-243198/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-30T06:56:32+00:00",
-    "text": "Während Zcash zweistellig zulegt, droht Bitcoin ein historisch schwacher Jahresabschluss. Heute Abend meldet sich noch einmal die Fed zu Wort. Source: BTC-ECHO BTC-ECHO",
-    "tags": [
-     "Zinsen/Wirtschaft"
-    ],
-    "wichtig": 2,
-    "kurz": "Während Zcash zweistellig zulegt, droht Bitcoin ein historisch schwacher Jahresabschluss.",
-    "titel_de": "Bitcoin vor dem Fed-Protokoll: Kommt die nächste Zinserhöhung im Januar?",
-    "kurz_de": "Während Zcash zweistellig zulegt, droht Bitcoin ein historisch schwacher Jahresabschluss."
-   },
-   {
-    "titel": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
-    "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-30T06:10:02+00:00",
-    "text": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 1,
-    "kurz": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland."
-   },
-   {
-    "titel": "'The space mission that's kept me awake at night'",
-    "link": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-30T06:05:25+00:00",
-    "text": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027."
-   },
-   {
-    "titel": "Tankstellen rechnen mit Preissprung nach Silvester",
-    "link": "https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html",
-    "quelle": "tagesschau Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "de",
-    "zeit": "2026-12-30T04:10:26+00:00",
-    "text": "Zum Jahreswechsel dürften Diesel und Benzin deutlich teurer werden. Wer sparen will, sollte schnell noch volltanken, rät der Tankstellenverband.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Zum Jahreswechsel dürften Diesel und Benzin deutlich teurer werden.",
-    "titel_de": "Tankstellen rechnen mit Preissprung nach Silvester",
-    "kurz_de": "Zum Jahreswechsel dürften Diesel und Benzin deutlich teurer werden."
-   },
-   {
-    "titel": "Coinbase confirms $87.5M loss from Christmas Day exploit",
-    "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-30T03:58:16+00:00",
-    "text": "Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing."
-   },
-   {
-    "titel": "Putin unterschreibt Mining-Gesetz: Ab Januar drohen bis zu fünf Jahre Haft",
-    "link": "https://www.btc-echo.de/news/putin-unterschreibt-mining-gesetz-ab-januar-drohen-bis-zu-fuenf-jahre-haft-243193/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-30T03:30:00+00:00",
-    "text": "Vergangene Woche stimmte das Parlament zu, jetzt hat auch Putin unterschrieben. Für Russlands Miner wird die Zeit knapp. Source: BTC-ECHO BTC-ECHO",
-    "tags": [
-     "Prominente",
-     "Regulierung"
-    ],
-    "wichtig": 2,
-    "kurz": "Vergangene Woche stimmte das Parlament zu, jetzt hat auch Putin unterschrieben.",
-    "titel_de": "Putin unterschreibt Mining-Gesetz: Ab Januar drohen bis zu fünf Jahre Haft",
-    "kurz_de": "Vergangene Woche stimmte das Parlament zu, jetzt hat auch Putin unterschrieben."
    }
   ]
  },
  "etfs": {
-  "stand": "2026-12-31T01:58:12+00:00",
+  "stand": "2026-12-31T09:09:15+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
