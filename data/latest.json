@@ -1,48 +1,201 @@
 {
- "erzeugt": "2026-12-31T17:11:42+00:00",
+ "erzeugt": "2026-12-31T22:40:32+00:00",
  "kurse": {
-  "stand": "2026-12-31T17:11:42+00:00",
+  "stand": "2026-12-31T22:40:32+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 46475,
-    "aend24": 1.15633,
-    "aend7": -0.6016,
-    "aend1y": -44.1814,
-    "marktkap": 935276962956,
-    "volumen": 31133881279
+    "preis": 46973,
+    "aend24": 0.12305,
+    "aend7": 1.6948,
+    "aend1y": -43.5878,
+    "marktkap": 945300557767,
+    "volumen": 29969595212
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1499.09,
-    "aend24": 1.18747,
-    "aend7": 0.4603,
-    "aend1y": -46.8678,
-    "marktkap": 183417512983,
-    "volumen": 10016932997
+    "preis": 1522.03,
+    "aend24": 1.67209,
+    "aend7": 3.2086,
+    "aend1y": -46.346,
+    "marktkap": 186224243777,
+    "volumen": 9896375166
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 56.15,
-    "aend24": 0.03298,
-    "aend7": -3.3886,
-    "aend1y": -52.7533,
-    "marktkap": 33515958797,
-    "volumen": 3140134264
+    "preis": 57.14,
+    "aend24": 0.89989,
+    "aend7": -0.5445,
+    "aend1y": -51.6369,
+    "marktkap": 34109197289,
+    "volumen": 3067504809
    }
   ]
  },
  "news": {
-  "stand": "2026-12-31T17:11:55+00:00",
+  "stand": "2026-12-31T22:40:47+00:00",
   "quelle": "Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
+   {
+    "titel": "Trump’s Proposed 50% Tariffs Threaten North America’s Auto Industry",
+    "link": "https://oilprice.com/Energy/Energy-General/Trumps-Proposed-50-Tariffs-Threaten-North-Americas-Auto-Industry.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-31T22:00:00+00:00",
+    "text": "U.S. auto industry leaders are joining their Canadian counterparts in warning that President Donald Trump’s proposed tariff increases could severely disrupt manufacturing on both sides of the border, according to CBC. Trump threatened in A…",
+    "tags": [
+     "Prominente",
+     "Zinsen/Wirtschaft"
+    ],
+    "wichtig": 3,
+    "kurz": "U.S. auto industry leaders are joining their Canadian counterparts in warning that President Donald Trump’s proposed tariff increases could severely disrupt manufacturing on both sides of the border,…",
+    "titel_de": "Trumps geplante 50 % Zölle bedrohen die nordamerikanische Automobilindustrie",
+    "kurz_de": "Die führenden Vertreter der US-amerikanischen Automobilindustrie schließen sich ihren kanadischen Kollegen an und warnen davor, dass die von Präsident Donald Trump vorgeschlagenen Zollerhöhungen die Produktion auf beiden Seiten der Grenze erheblich beeinträchtigen könnten …"
+   },
+   {
+    "titel": "Trump says US working to get stranded Americans out of Cuba",
+    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-31T21:46:27+00:00",
+    "text": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+    "tags": [
+     "Prominente",
+     "Krieg/Konflikt",
+     "Zinsen/Wirtschaft"
+    ],
+    "wichtig": 2,
+    "kurz": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+    "titel_de": "Trump sagt, die USA arbeiten daran, gestrandete Amerikaner aus Kuba zu holen",
+    "kurz_de": "Der US-Präsident sagte, er sei von israelischen Geheimdiensten darüber informiert worden, dass Kuba sein Anwesen in Florida ins Visier nehmen könnte – der ehemalige israelische Premierminister hat jedoch bestritten, davon Kenntnis zu haben."
+   },
+   {
+    "titel": "'The toughest year for Cubans' - BBC reports from Havana",
+    "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-31T21:09:02+00:00",
+    "text": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes."
+   },
+   {
+    "titel": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-31T20:15:31+00:00",
+    "text": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 2,
+    "kurz": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+    "titel_de": "Zweiter 48-stündiger Waffenstillstand zwischen der Ukraine und Russland tritt in Kraft",
+    "kurz_de": "Der Waffenstillstand zum Jahreswechsel, der bis zum Abend des 1. Januars gelten soll, folgt auf tödliche Angriffe beider Seiten."
+   },
+   {
+    "titel": "California's Rose Parade postponed for first time ever over relentless storm",
+    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-31T18:59:27+00:00",
+    "text": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning."
+   },
+   {
+    "titel": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+    "link": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+    "quelle": "Decrypt",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-31T18:01:03+00:00",
+    "text": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI."
+   },
+   {
+    "titel": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+    "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-31T18:00:00+00:00",
+    "text": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.",
+    "tags": [
+     "Prominente"
+    ],
+    "wichtig": 2,
+    "kurz": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.",
+    "titel_de": "Die Neujahrsvorsätze der Krypto-Branche: Was sich die Branchenführer für 2027 wünschen",
+    "kurz_de": "Von der Integration von Stablecoins in den Alltag bis hin zur Vorbereitung von Blockchains auf das Quantencomputing – Krypto-Führungskräfte sprechen über ihre Prioritäten für das kommende Jahr."
+   },
+   {
+    "titel": "Pleiten, Pech und Pannen: So lief 2026 für Bitcoin und Co.",
+    "link": "https://www.btc-echo.de/news/bitcoin-rueckblick-2026-243241/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2026-12-31T18:00:00+00:00",
+    "text": "Selbst hartgesottene Bitcoin-Anleger brauchten in diesem Jahr starke Nerven. Das waren die High- und Lowlights am Krypto-Markt 2026. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 1,
+    "kurz": "Selbst hartgesottene Bitcoin-Anleger brauchten in diesem Jahr starke Nerven.",
+    "titel_de": "Pleiten, Pech und Pannen: So lief 2026 für Bitcoin und Co.",
+    "kurz_de": "Selbst hartgesottene Bitcoin-Anleger brauchten in diesem Jahr starke Nerven."
+   },
+   {
+    "titel": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+    "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-31T17:53:40+00:00",
+    "text": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
+   },
+   {
+    "titel": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+    "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-31T17:32:01+00:00",
+    "text": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session."
+   },
+   {
+    "titel": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+    "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-31T17:09:13+00:00",
+    "text": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+    "tags": [],
+    "wichtig": 1,
+    "kurz": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness."
+   },
    {
     "titel": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
     "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -130,34 +283,6 @@
     "kurz": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
    },
    {
-    "titel": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-31T14:55:56+00:00",
-    "text": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 2,
-    "kurz": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-    "titel_de": "Zweiter 48-stündiger Waffenstillstand zwischen der Ukraine und Russland tritt in Kraft",
-    "kurz_de": "Der Waffenstillstand zum Jahreswechsel, der bis zum Abend des 1. Januars gelten soll, folgt auf tödliche Angriffe beider Seiten."
-   },
-   {
-    "titel": "California's Rose Parade postponed for first time ever over relentless storm",
-    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-31T14:48:18+00:00",
-    "text": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning."
-   },
-   {
     "titel": "Was das Ende des \"Tankrabatts\" für die Autofahrer bedeutet",
     "link": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html",
     "quelle": "tagesschau Wirtschaft",
@@ -210,18 +335,6 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "Experts say a crypto market structure bill could still pass in a Democrat-controlled Congress, but it'll have to start from scratch."
-   },
-   {
-    "titel": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-    "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-31T13:29:33+00:00",
-    "text": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
    },
    {
     "titel": "XRP-Kurs vor der Wende? Dieser Wal zieht Millionen von Binance ab",
@@ -501,18 +614,6 @@
     "kurz_de": "Die US-Spot-Bitcoin-ETFs sind auf dem besten Weg, ihr erstes Jahr mit Nettoabflüssen seit ihrer Einführung im Jahr 2024 zu verzeichnen, wobei die Anleger in diesem Jahr bisher 7,34 Milliarden US-Dollar abgezogen haben."
    },
    {
-    "titel": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-    "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-31T08:35:33+00:00",
-    "text": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-    "tags": [],
-    "wichtig": 1,
-    "kurz": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
-   },
-   {
     "titel": "Bet365 boss gets £276m payout but profits fall",
     "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Wirtschaft",
@@ -754,20 +855,6 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "China is expected to boost its diesel exports by at least 40% in January from December as export margins remain robust and domestic diesel stocks have started to build in recent weeks, traders and in…"
-   },
-   {
-    "titel": "Watch: On the ground in Cuba after US strikes",
-    "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-30T19:59:03+00:00",
-    "text": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 0,
-    "kurz": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility."
    },
    {
     "titel": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
@@ -1235,97 +1322,11 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "The proposed Hinoki upgrade would replace the cryptographic proofs underpinning Zcash’s Ironwood shielded pool with quantum-resistant alternatives."
-   },
-   {
-    "titel": "Altcoin ETFs ohne Nachfrage: 21Shares schließt Fonds für Ethereum und Solana",
-    "link": "https://www.btc-echo.de/news/altcoin-etfs-ohne-nachfrage-21shares-schliesst-fonds-fuer-ethereum-und-solana-243221/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-30T13:33:00+00:00",
-    "text": "Selbst der Verzicht auf Verwaltungsgebühren konnte offenbar nicht genügend Anleger überzeugen. Nun stehen gleich neun Fonds vor dem Aus. Source: BTC-ECHO BTC-ECHO",
-    "tags": [
-     "ETF"
-    ],
-    "wichtig": 2,
-    "kurz": "Selbst der Verzicht auf Verwaltungsgebühren konnte offenbar nicht genügend Anleger überzeugen.",
-    "titel_de": "Altcoin ETFs ohne Nachfrage: 21Shares schließt Fonds für Ethereum und Solana",
-    "kurz_de": "Selbst der Verzicht auf Verwaltungsgebühren konnte offenbar nicht genügend Anleger überzeugen."
-   },
-   {
-    "titel": "Europe's Gas Prices Sink to Their Lowest Level Since August",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Prices-Sink-to-Their-Lowest-Level-Since-August.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-30T13:30:00+00:00",
-    "text": "Europe’s benchmark natural gas prices on Wednesday fell to the lowest level since mid-August as forecasts of warmer weather with only a brief cold spell in the coming days combine with strong U.S. LNG inflows into European terminals to eas…",
-    "tags": [
-     "Rohstoffe"
-    ],
-    "wichtig": 1,
-    "kurz": "Europe’s benchmark natural gas prices on Wednesday fell to the lowest level since mid-August as forecasts of warmer weather with only a brief cold spell in the coming days combine with strong U.S."
-   },
-   {
-    "titel": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
-    "link": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-30T13:07:52+00:00",
-    "text": "CFTC Chairman Michael Selig said the agency plans to appeal the ruling, which affects contracts on Coinbase, Bitnomial and Kalshi.",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 2,
-    "kurz": "CFTC Chairman Michael Selig said the agency plans to appeal the ruling, which affects contracts on Coinbase, Bitnomial and Kalshi.",
-    "titel_de": "US-Richter setzt Genehmigungen für Aktien-Perps auf Coinbase und Kalshi aus",
-    "kurz_de": "Der Vorsitzende der CFTC, Michael Selig, erklärte, dass die Behörde gegen das Urteil Berufung einlegen wolle, das sich auf Kontrakte von Coinbase, Bitnomial und Kalshi auswirkt."
-   },
-   {
-    "titel": "Would Bitcoin survive a zombie apocalypse? Big Questions",
-    "link": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-30T13:03:00+00:00",
-    "text": "The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down"
-   },
-   {
-    "titel": "Hackerangriff auf Bittensor? Upbit und Bithumb stoppen Ein- und Auszahlungen",
-    "link": "https://www.btc-echo.de/news/hackerangriff-auf-bittensor-upbit-und-bithumb-stoppen-ein-und-auszahlungen-243216/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-30T13:00:00+00:00",
-    "text": "Millionenverkäufe, eine stillstehende Blockchain und gesperrte Auszahlungen. Drohen Bittensor-Anlegern weitere Kursverluste? Source: BTC-ECHO BTC-ECHO",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 2,
-    "kurz": "Millionenverkäufe, eine stillstehende Blockchain und gesperrte Auszahlungen.",
-    "titel_de": "Hackerangriff auf Bittensor? Upbit und Bithumb stoppen Ein- und Auszahlungen",
-    "kurz_de": "Millionenverkäufe, eine stillstehende Blockchain und gesperrte Auszahlungen."
-   },
-   {
-    "titel": "New Dune film to be released in China despite cancellation of premiere",
-    "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-30T12:51:21+00:00",
-    "text": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama."
    }
   ]
  },
  "etfs": {
-  "stand": "2026-12-31T17:12:06+00:00",
+  "stand": "2026-12-31T22:40:57+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
