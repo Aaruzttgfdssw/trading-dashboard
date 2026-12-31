@@ -1,48 +1,190 @@
 {
- "erzeugt": "2026-12-30T21:34:35+00:00",
+ "erzeugt": "2026-12-31T01:57:44+00:00",
  "kurse": {
-  "stand": "2026-12-30T21:34:35+00:00",
+  "stand": "2026-12-31T01:57:44+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 46102,
-    "aend24": 2.09464,
-    "aend7": 2.5691,
-    "aend1y": -45.255,
-    "marktkap": 927779677222,
-    "volumen": 21421469051
+    "preis": 48043,
+    "aend24": 5.90784,
+    "aend7": 8.4674,
+    "aend1y": -42.3005,
+    "marktkap": 966971849875,
+    "volumen": 29308663509
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1480.3,
-    "aend24": 2.40534,
-    "aend7": 2.8828,
-    "aend1y": -47.5219,
-    "marktkap": 181114125466,
-    "volumen": 7490931627
+    "preis": 1548.93,
+    "aend24": 6.82379,
+    "aend7": 7.2857,
+    "aend1y": -44.8963,
+    "marktkap": 189514237740,
+    "volumen": 9932119692
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 55.95,
-    "aend24": 0.71315,
-    "aend7": -1.0628,
-    "aend1y": -52.8346,
-    "marktkap": 33393862295,
-    "volumen": 1504258055
+    "preis": 57.6,
+    "aend24": 2.95224,
+    "aend7": 3.887,
+    "aend1y": -50.7731,
+    "marktkap": 34380976551,
+    "volumen": 2189004952
    }
   ]
  },
  "news": {
-  "stand": "2026-12-30T21:34:49+00:00",
+  "stand": "2026-12-31T01:57:59+00:00",
   "quelle": "Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
+   {
+    "titel": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+    "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "en",
+    "zeit": "2026-12-31T01:52:39+00:00",
+    "text": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 2,
+    "kurz": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+    "titel_de": "Der australische Supermarktriese Woolworths gibt an, dass ihn der Cyberangriff 647 Mio. USD gekostet hat",
+    "kurz_de": "Der Einzelhändler hat seine Website Anfang dieses Monats geschlossen, nachdem Hacker Zugriff auf seine Systeme erhalten hatten."
+   },
+   {
+    "titel": "California's Rose Parade postponed for first time ever over relentless storm",
+    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-31T01:34:18+00:00",
+    "text": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history."
+   },
+   {
+    "titel": "Bishop says more than 30 Christians beheaded in Mozambique",
+    "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-31T01:16:09+00:00",
+    "text": "The latest attacks have drawn condemnation from countries around the world.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "The latest attacks have drawn condemnation from countries around the world."
+   },
+   {
+    "titel": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+    "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "en",
+    "zeit": "2026-12-31T00:07:05+00:00",
+    "text": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Questions are being raised about Britain's energy security and the system's increasing cost."
+   },
+   {
+    "titel": "How Exxon and Chevron Could Rewrite Iraq’s Oil Future",
+    "link": "https://oilprice.com/Energy/Crude-Oil/How-Exxon-and-Chevron-Could-Rewrite-Iraqs-Oil-Future.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2026-12-31T00:00:00+00:00",
+    "text": "As Iraq pushes OPEC+ to raise its quota to 5.9 million barrels per day (bpd) while pursuing a long-term domestic capacity target of 10 million bpd by 2030–2032, Baghdad last week signed deals with U.S. majors ExxonMobil and Chevron to resp…",
+    "tags": [
+     "Rohstoffe"
+    ],
+    "wichtig": 1,
+    "kurz": "As Iraq pushes OPEC+ to raise its quota to 5.9 million barrels per day (bpd) while pursuing a long-term domestic capacity target of 10 million bpd by 2030–2032, Baghdad last week signed deals with U.…"
+   },
+   {
+    "titel": "US agencies name cryptographic algorithms at risk from AI advances",
+    "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-30T23:26:58+00:00",
+    "text": "Five agencies urged faster migration away from vulnerable cryptography after mathematical discoveries by AI labs.",
+    "tags": [
+     "KI/Chips"
+    ],
+    "wichtig": 1,
+    "kurz": "Five agencies urged faster migration away from vulnerable cryptography after mathematical discoveries by AI labs."
+   },
+   {
+    "titel": "The 'quiet' Indian films that made a mark in 2026",
+    "link": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-30T23:17:53+00:00",
+    "text": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Indian cinema saw many smaller films win over audiences in unexpected ways this year."
+   },
+   {
+    "titel": "Here’s what happened in crypto today",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-30T22:19:54+00:00",
+    "text": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "tags": [
+     "Regulierung"
+    ],
+    "wichtig": 1,
+    "kurz": "Need to know what happened in crypto today?"
+   },
+   {
+    "titel": "Trump signs law banning war, death bets on US prediction markets: Report",
+    "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-30T22:11:27+00:00",
+    "text": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law’s reach.",
+    "tags": [
+     "Prominente",
+     "Regulierung",
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 2,
+    "kurz": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law’s reach.",
+    "titel_de": "Trump unterzeichnet Gesetz, das Wetten auf Krieg und Tod auf US-Prognosemärkten verbietet: Bericht",
+    "kurz_de": "Lukrative Wetten auf Polymarket im Vorfeld der US-Militärschläge gegen Kuba haben erneut Bedenken hinsichtlich des Insiderhandels aufkommen lassen und die Grenzen der Reichweite des neuen Gesetzes aufgezeigt."
+   },
+   {
+    "titel": "Fed officials float larger rate hikes as inflation progress stalls",
+    "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2026-12-30T21:46:13+00:00",
+    "text": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
+    "tags": [
+     "Zinsen/Wirtschaft"
+    ],
+    "wichtig": 2,
+    "kurz": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
+    "titel_de": "Vertreter der US-Notenbank erwägen größere Zinserhöhungen, da sich die Inflationsentwicklung verlangsamt",
+    "kurz_de": "Fast alle Mitglieder des Offenmarktausschusses der US-Notenbank erwarteten eine weitere Straffung der Geldpolitik, während Bitcoin nach der Veröffentlichung des Protokolls der Dezember-Sitzung bei rund 48.500 $ notierte."
+   },
    {
     "titel": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
     "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
@@ -98,6 +240,20 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "China is expected to boost its diesel exports by at least 40% in January from December as export margins remain robust and domestic diesel stocks have started to build in recent weeks, traders and in…"
+   },
+   {
+    "titel": "Watch: On the ground in Cuba after US strikes",
+    "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2026-12-30T19:59:03+00:00",
+    "text": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 0,
+    "kurz": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility."
    },
    {
     "titel": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
@@ -223,22 +379,6 @@
     "kurz_de": "Der App Snapchat wird vorgeworfen, junge Nutzer süchtig zu machen."
    },
    {
-    "titel": "Ukrainians hope for respite ahead of new year ceasefire",
-    "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-30T18:33:47+00:00",
-    "text": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 2,
-    "kurz": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
-    "titel_de": "Ukrainer hoffen auf eine Atempause vor dem Waffenstillstand zum Jahreswechsel",
-    "kurz_de": "Russland und die Ukraine haben vor Inkrafttreten eines zweitägigen Waffenstillstands anlässlich des neuen Jahres tödliche Angriffe gegeneinander ausgeführt."
-   },
-   {
     "titel": "Bittensor co-founder pledges to repay users after $39M hack",
     "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "quelle": "Cointelegraph",
@@ -279,18 +419,6 @@
     "kurz": "\"Verrückte Leute\", die man melken könne \"wie Kühe\": Intern ziehen Gucci-Unternehmensspitzen über ihre reiche Kundschaft her.",
     "titel_de": "Gucci-Chefs sprechen abfällig über Kundschaft",
     "kurz_de": "\"Verrückte Leute\", die man melken könne \"wie Kühe\": Intern ziehen Gucci-Unternehmensspitzen über ihre reiche Kundschaft her."
-   },
-   {
-    "titel": "California reels from another winter storm as New Year's parade faces uncertainty",
-    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-30T18:09:22+00:00",
-    "text": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds."
    },
    {
     "titel": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
@@ -555,20 +683,6 @@
     "kurz_de": "Der japanische Finanzkonzern SBI kauft weitere Aktien der XRP-Treasury Evernorth."
    },
    {
-    "titel": "Bishop says more than 30 Christians beheaded in Mozambique",
-    "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-30T15:35:16+00:00",
-    "text": "The latest attacks have drawn condemnation from countries around the world.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 1,
-    "kurz": "The latest attacks have drawn condemnation from countries around the world."
-   },
-   {
     "titel": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
     "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
@@ -682,20 +796,6 @@
     ],
     "wichtig": 1,
     "kurz": "Europe’s benchmark natural gas prices on Wednesday fell to the lowest level since mid-August as forecasts of warmer weather with only a brief cold spell in the coming days combine with strong U.S."
-   },
-   {
-    "titel": "Here’s what happened in crypto today",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-30T13:20:30+00:00",
-    "text": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 1,
-    "kurz": "Need to know what happened in crypto today?"
    },
    {
     "titel": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
@@ -1167,22 +1267,16 @@
     "kurz": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland."
    },
    {
-    "titel": "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
+    "titel": "'The space mission that's kept me awake at night'",
+    "link": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
     "sprache": "en",
-    "zeit": "2026-12-30T06:00:00+00:00",
-    "text": "Crude oil prices ticked lower today, following the latest weekly inventory estimate by the American Petroleum Institute, which showed on Tuesday a sizable build of 8.5 million barrels, trumping continued attacks on tankers in the Persian G…",
-    "tags": [
-     "Prominente",
-     "Krieg/Konflikt",
-     "Rohstoffe"
-    ],
-    "wichtig": 3,
-    "kurz": "Crude oil prices ticked lower today, following the latest weekly inventory estimate by the American Petroleum Institute, which showed on Tuesday a sizable build of 8.5 million barrels, trumping conti…",
-    "titel_de": "Ölpreise fallen, da massive US-Rohölvorräte die Angriffe der Huthi überschatten",
-    "kurz_de": "Die Rohölpreise sind heute nach der jüngsten wöchentlichen Schätzung der Lagerbestände durch das American Petroleum Institute gesunken, die am Dienstag einen erheblichen Anstieg von 8,5 Millionen Barrel ergab, was die anhaltende …"
+    "zeit": "2026-12-30T06:05:25+00:00",
+    "text": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027."
    },
    {
     "titel": "Tankstellen rechnen mit Preissprung nach Silvester",
@@ -1226,104 +1320,11 @@
     "kurz": "Vergangene Woche stimmte das Parlament zu, jetzt hat auch Putin unterschrieben.",
     "titel_de": "Putin unterschreibt Mining-Gesetz: Ab Januar drohen bis zu fünf Jahre Haft",
     "kurz_de": "Vergangene Woche stimmte das Parlament zu, jetzt hat auch Putin unterschrieben."
-   },
-   {
-    "titel": "Bitcoin-Prognose 2027: Bodenbildung oder neuer Bullrun? Das sagen Analysten",
-    "link": "https://www.btc-echo.de/news/bitcoin-prognose-2027-bodenbildung-oder-neuer-bullrun-242973/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-30T03:00:00+00:00",
-    "text": "100.000 US-Dollar oder Absturz auf 10.000? Bei Bitcoin gehen die Prognosen für 2027 weit auseinander. Worauf es im neuen Jahr ankommt. Source: BTC-ECHO BTC-ECHO",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "100.000 US-Dollar oder Absturz auf 10.000?",
-    "titel_de": "Bitcoin-Prognose 2027: Bodenbildung oder neuer Bullrun? Das sagen Analysten",
-    "kurz_de": "100.000 US-Dollar oder Absturz auf 10.000?"
-   },
-   {
-    "titel": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
-    "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-30T01:54:18+00:00",
-    "text": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running.",
-    "tags": [
-     "KI/Chips"
-    ],
-    "wichtig": 1,
-    "kurz": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running."
-   },
-   {
-    "titel": "India's biggest corporate feuds that went public in 2026",
-    "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "en",
-    "zeit": "2026-12-30T01:40:10+00:00",
-    "text": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes."
-   },
-   {
-    "titel": "The end of the world? Why some experts are worried - and others aren't",
-    "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-30T01:03:49+00:00",
-    "text": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "2026 saw apocalyptic predictions about the end of the world."
-   },
-   {
-    "titel": "21Shares to shutter 9 US crypto ETFs in January",
-    "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-29T23:02:40+00:00",
-    "text": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.",
-    "tags": [
-     "ETF",
-     "Memecoins"
-    ],
-    "wichtig": 3,
-    "kurz": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.",
-    "titel_de": "21Shares wird im Januar 9 US-Krypto-ETFs schließen",
-    "kurz_de": "Zu den jüngsten Schließungen gehören ETFs für Ethereum- und Solana-Staking sowie ein Dogecoin-ETF, die nach einer „routinemäßigen Überprüfung“ des US-Produktportfolios des Vermögensverwalters erfolgten."
-   },
-   {
-    "titel": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-    "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-29T22:12:43+00:00",
-    "text": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin."
-   },
-   {
-    "titel": "Polygon’s $1T stablecoin year follows shift toward payments",
-    "link": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-29T22:09:54+00:00",
-    "text": "Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in emerging markets and sought new sources of revenue.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in emerging markets and sought new sources of revenue."
    }
   ]
  },
  "etfs": {
-  "stand": "2026-12-30T21:35:00+00:00",
+  "stand": "2026-12-31T01:58:12+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
@@ -1334,15 +1335,15 @@
     "region": "Welt (Industrieländer)",
     "tv": "XETR:EUNL",
     "art": "ETF",
-    "preis": 133.385,
-    "datum": "2026-12-30",
-    "aend1d": 0.5465098748680841,
-    "aend1w": 1.6344102407802374,
-    "aend1m": 3.6402486402486334,
-    "aend1y": 19.333482442406602,
-    "aend3y": 62.15049841964502,
-    "aend5y": 68.31764379274662,
-    "pa5y": 10.975198011174413,
+    "preis": 132.66,
+    "datum": "2026-12-29",
+    "aend1d": 0.25316455696202667,
+    "aend1w": 1.8307426597582,
+    "aend1m": 4.292452830188664,
+    "aend1y": 18.902930895402005,
+    "aend3y": 61.26914660831508,
+    "aend5y": 67.40277111778512,
+    "pa5y": 10.854296084503702,
     "verlauf": [
      79.25,
      77.52,
@@ -1597,8 +1598,7 @@
      127.2,
      129.68,
      126.64,
-     130.6,
-     133.38
+     130.6
     ]
    },
    {
@@ -1609,15 +1609,15 @@
     "region": "Ganze Welt inkl. Schwellenländer",
     "tv": "XETR:VWCE",
     "art": "ETF",
-    "preis": 173.14,
-    "datum": "2026-12-30",
-    "aend1d": 0.5692379182156149,
-    "aend1w": 1.6318384597323154,
-    "aend1m": 3.157769304099123,
-    "aend1y": 19.062027231467482,
-    "aend3y": 61.6921927530818,
-    "aend5y": 65.3361344537815,
-    "pa5y": 10.579228587266831,
+    "preis": 172.16,
+    "datum": "2026-12-29",
+    "aend1d": 0.31464864234937995,
+    "aend1w": 1.7373832880274165,
+    "aend1m": 4.049317055481683,
+    "aend1y": 18.747413436336057,
+    "aend3y": 60.776989166977955,
+    "aend5y": 64.40030557677616,
+    "pa5y": 10.453764995002256,
     "verlauf": [
      104.72,
      102.78,
@@ -1872,8 +1872,7 @@
      165.46,
      168.96,
      165.0,
-     169.78,
-     173.14
+     169.78
     ]
    },
    {
@@ -1884,15 +1883,15 @@
     "region": "USA",
     "tv": "XETR:SXR8",
     "art": "ETF",
-    "preis": 755.94,
-    "datum": "2026-12-30",
-    "aend1d": 0.6149177447692056,
-    "aend1w": 1.7826847987074235,
-    "aend1m": 3.735316719727755,
-    "aend1y": 20.139219986650136,
-    "aend3y": 66.49193903620827,
-    "aend5y": 74.73129463976147,
-    "pa5y": 11.808324379875156,
+    "preis": 751.32,
+    "datum": "2026-12-29",
+    "aend1d": 0.2241075716344021,
+    "aend1w": 1.8656109333478055,
+    "aend1m": 4.468978558914327,
+    "aend1y": 19.503737871798954,
+    "aend3y": 65.47440754118581,
+    "aend5y": 73.66340753068444,
+    "pa5y": 11.671323586682792,
     "verlauf": [
      432.63,
      421.35,
@@ -2147,8 +2146,7 @@
      719.18,
      730.32,
      713.62,
-     741.16,
-     755.94
+     741.16
     ]
    },
    {
@@ -2159,15 +2157,15 @@
     "region": "Schwellenländer",
     "tv": "XETR:IS3N",
     "art": "ETF",
-    "preis": 44.961,
-    "datum": "2026-12-30",
-    "aend1d": 0.6807443401930291,
-    "aend1w": 1.7700717535480637,
-    "aend1m": -0.2352053609070981,
-    "aend1y": 17.244706373213738,
-    "aend3y": 56.391526661796945,
-    "aend5y": 44.4483711366703,
-    "pa5y": 7.632277434158352,
+    "preis": 44.657,
+    "datum": "2026-12-29",
+    "aend1d": 1.081962018153404,
+    "aend1w": 1.4148158241358955,
+    "aend1m": 2.671571444993681,
+    "aend1y": 17.08090818520265,
+    "aend3y": 55.33409857734182,
+    "aend5y": 43.47169568849192,
+    "pa5y": 7.486332873163892,
     "verlauf": [
      31.13,
      31.22,
@@ -2422,8 +2420,7 @@
      43.49,
      44.88,
      43.94,
-     44.67,
-     44.96
+     44.67
     ]
    },
    {
@@ -2434,15 +2431,15 @@
     "region": "US-Technologie",
     "tv": "XETR:SXRV",
     "art": "ETF",
-    "preis": 1514.4,
-    "datum": "2026-12-30",
-    "aend1d": 0.6379585326953929,
-    "aend1w": 1.6375838926174557,
-    "aend1m": 6.080134491454192,
-    "aend1y": 21.658097686375342,
-    "aend3y": 73.80925054516243,
-    "aend5y": 83.80871464983616,
-    "pa5y": 12.946614983138227,
+    "preis": 1504.8,
+    "datum": "2026-12-29",
+    "aend1d": 0.5479085928103755,
+    "aend1w": 2.2838499184339334,
+    "aend1m": 7.71653543307087,
+    "aend1y": 21.02300144764355,
+    "aend3y": 72.70744863996327,
+    "aend5y": 82.64352469959945,
+    "pa5y": 12.80305352121982,
     "verlauf": [
      823.9,
      778.2,
@@ -2709,15 +2706,15 @@
     "region": "Gold",
     "tv": "XETR:4GLD",
     "art": "ETC",
-    "preis": 106.99,
-    "datum": "2026-12-30",
-    "aend1d": -0.455898771864538,
-    "aend1w": -1.0359818703172707,
-    "aend1m": -0.4002978961087367,
-    "aend1y": -11.115726509927725,
-    "aend3y": 78.61435726210351,
-    "aend5y": 109.14866581956795,
-    "pa5y": 15.902023887381777,
+    "preis": 107.48,
+    "datum": "2026-12-29",
+    "aend1d": -0.4999074245510049,
+    "aend1w": -0.6195099398982884,
+    "aend1m": 0.7121439280359798,
+    "aend1y": -9.40660822656777,
+    "aend3y": 79.43238731218698,
+    "aend5y": 110.10653895024927,
+    "pa5y": 16.007993112115095,
     "verlauf": [
      51.16,
      50.76,
@@ -2972,8 +2969,7 @@
      106.72,
      111.33,
      110.63,
-     108.96,
-     106.99
+     108.96
     ]
    },
    {
@@ -2984,15 +2980,15 @@
     "region": "Welt (Industrieländer)",
     "tv": "XETR:XDWD",
     "art": "ETF",
-    "preis": 146.0,
-    "datum": "2026-12-30",
-    "aend1d": 0.5301934861943192,
-    "aend1w": 1.671309192200554,
-    "aend1m": 3.6674122199737313,
-    "aend1y": 19.446944285363664,
-    "aend3y": 62.29435304579813,
-    "aend5y": 68.38511752358545,
-    "pa5y": 10.98409394161246,
+    "preis": 145.23,
+    "datum": "2026-12-29",
+    "aend1d": 0.29349815268808754,
+    "aend1w": 1.897912646904043,
+    "aend1m": 4.253257241305031,
+    "aend1y": 19.026349219358263,
+    "aend3y": 61.43841707425521,
+    "aend5y": 67.49705902705693,
+    "pa5y": 10.866780783167517,
     "verlauf": [
      86.71,
      84.84,
@@ -3247,8 +3243,7 @@
      139.31,
      141.97,
      138.57,
-     142.89,
-     146.0
+     142.89
     ]
    },
    {
@@ -3259,15 +3254,15 @@
     "region": "Ganze Welt inkl. Schwellenländer",
     "tv": "XETR:IUSQ",
     "art": "ETF",
-    "preis": 110.98,
-    "datum": "2026-12-30",
-    "aend1d": 0.6165004533091656,
-    "aend1w": 1.6672773909857108,
-    "aend1m": 3.1796206768315294,
-    "aend1y": 19.20515574650914,
-    "aend3y": 61.82560513269175,
-    "aend5y": 65.81503062901537,
-    "pa5y": 10.643213053123567,
+    "preis": 110.3,
+    "datum": "2026-12-29",
+    "aend1d": 0.30920334667152716,
+    "aend1w": 1.7903285345145736,
+    "aend1m": 3.978129713423839,
+    "aend1y": 18.8193471937951,
+    "aend3y": 60.83406240886555,
+    "aend5y": 64.7990437770805,
+    "pa5y": 10.50729223060063,
     "verlauf": [
      66.93,
      65.67,
@@ -3522,8 +3517,7 @@
      106.08,
      108.26,
      105.68,
-     108.82,
-     110.98
+     108.82
     ]
    },
    {
@@ -3534,15 +3528,15 @@
     "region": "Ganze Welt inkl. Schwellenländer",
     "tv": "XETR:VGWL",
     "art": "ETF",
-    "preis": 166.64,
-    "datum": "2026-12-30",
-    "aend1d": 0.5066344993968519,
-    "aend1w": 1.6345450109782833,
-    "aend1m": 2.788058228472723,
-    "aend1y": 17.385178923640442,
-    "aend3y": 54.52522255192878,
-    "aend5y": 52.071545902536954,
-    "pa5y": 8.745073757001641,
+    "preis": 165.8,
+    "datum": "2026-12-29",
+    "aend1d": 0.3389009924957609,
+    "aend1w": 1.7802332719459857,
+    "aend1m": 3.650912728182054,
+    "aend1y": 17.10693600791071,
+    "aend3y": 53.74629080118696,
+    "aend5y": 51.30498266106955,
+    "pa5y": 8.635219455857035,
     "verlauf": [
      109.58,
      107.64,
@@ -3797,8 +3791,7 @@
      159.96,
      163.1,
      159.36,
-     163.48,
-     166.64
+     163.48
     ]
    },
    {
@@ -3809,15 +3802,15 @@
     "region": "Deutschland",
     "tv": "XETR:EXS1",
     "art": "ETF",
-    "preis": 219.0,
-    "datum": "2026-12-30",
-    "aend1d": 0.3436426116838476,
-    "aend1w": 1.038062283737018,
-    "aend1m": 4.634495938843752,
-    "aend1y": 7.855208076828357,
-    "aend3y": 56.16086708499714,
-    "aend5y": 62.680136681028074,
-    "pa5y": 10.22164940832564,
+    "preis": 218.25,
+    "datum": "2026-12-29",
+    "aend1d": 0.11467889908256534,
+    "aend1w": 2.1052631578947434,
+    "aend1m": 4.052443384982118,
+    "aend1y": 8.20525532969758,
+    "aend3y": 55.626069594980024,
+    "aend5y": 62.12301292527114,
+    "pa5y": 10.146051498075437,
     "verlauf": [
      134.62,
      135.2,
@@ -4084,15 +4077,15 @@
     "region": "Europa",
     "tv": "XETR:EXSA",
     "art": "ETF",
-    "preis": 65.55,
-    "datum": "2026-12-30",
-    "aend1d": -0.015253203172671537,
-    "aend1w": 0.691244239631339,
-    "aend1m": 2.4378809188935646,
-    "aend1y": 11.86006825938566,
-    "aend3y": 38.51030110935023,
-    "aend5y": 35.644076564924966,
-    "pa5y": 6.2870043080617055,
+    "preis": 65.56,
+    "datum": "2026-12-29",
+    "aend1d": -0.16750418760469454,
+    "aend1w": 1.6434108527131785,
+    "aend1m": 2.517591868647373,
+    "aend1y": 12.472122147881294,
+    "aend3y": 38.531431590068664,
+    "aend5y": 35.66476978789446,
+    "pa5y": 6.290247039382635,
     "verlauf": [
      48.33,
      48.08,
@@ -4359,15 +4352,15 @@
     "region": "Technologie weltweit",
     "tv": "XETR:XDWT",
     "art": "ETF",
-    "preis": 122.52,
-    "datum": "2026-12-30",
-    "aend1d": 0.7731534791906469,
-    "aend1w": 2.202202202202197,
-    "aend1m": 4.93319630010276,
-    "aend1y": 21.6200119118523,
-    "aend3y": 88.02946593001842,
-    "aend5y": 102.78053624627606,
-    "pa5y": 15.187473709522648,
+    "preis": 121.58,
+    "datum": "2026-12-29",
+    "aend1d": 0.6123800066203167,
+    "aend1w": 2.426284751474306,
+    "aend1m": 6.480994920301275,
+    "aend1y": 20.999203821656053,
+    "aend3y": 86.58686310620014,
+    "aend5y": 101.22476001324063,
+    "pa5y": 15.010180123743933,
     "verlauf": [
      60.42,
      56.68,
@@ -4622,8 +4615,7 @@
      114.18,
      115.78,
      113.06,
-     121.26,
-     122.52
+     121.26
     ]
    },
    {
@@ -4635,11 +4627,11 @@
     "tv": "XETR:DFEN",
     "art": "ETF",
     "preis": 58.36,
-    "datum": "2026-12-30",
-    "aend1d": 0.0,
-    "aend1w": 0.5860048259220818,
-    "aend1m": 15.770680420551475,
-    "aend1y": 11.715160796324643,
+    "datum": "2026-12-29",
+    "aend1d": 0.9688581314879041,
+    "aend1w": 1.88547486033519,
+    "aend1m": 16.895343014521778,
+    "aend1y": 11.972371450498853,
     "aend3y": 155.96491228070172,
     "aend5y": null,
     "pa5y": null,
@@ -4844,15 +4836,15 @@
     "region": "Saubere Energie",
     "tv": "XETR:IQQH",
     "art": "ETF",
-    "preis": 8.071,
-    "datum": "2026-12-30",
-    "aend1d": 0.8496813694864436,
-    "aend1w": 1.9194342720040503,
-    "aend1m": 3.1174140794685057,
-    "aend1y": -0.5422057917436884,
-    "aend3y": -1.4168804201783236,
-    "aend5y": -24.144736842105274,
-    "pa5y": -5.376906152577831,
+    "preis": 8.003,
+    "datum": "2026-12-29",
+    "aend1d": 0.3133617447981907,
+    "aend1w": 0.9587485807998064,
+    "aend1m": 4.016116454380048,
+    "aend1y": -1.1975308641975269,
+    "aend3y": -2.247465494075962,
+    "aend5y": -24.78383458646617,
+    "pa5y": -5.536890418717643,
     "verlauf": [
      10.64,
      9.96,
@@ -5107,8 +5099,7 @@
      7.69,
      8.05,
      7.66,
-     7.92,
-     8.07
+     7.92
     ]
    },
    {
@@ -5119,15 +5110,15 @@
     "region": "KI (Künstliche Intelligenz)",
     "tv": "XETR:XAIX",
     "art": "ETF",
-    "preis": 214.9,
-    "datum": "2026-12-30",
-    "aend1d": 1.0818438381937856,
-    "aend1w": 2.1387832699619747,
-    "aend1m": 8.294698649465836,
-    "aend1y": 38.146052969915154,
-    "aend3y": 114.34270895671253,
-    "aend5y": 139.38955107496938,
-    "pa5y": 19.075122799388854,
+    "preis": 212.6,
+    "datum": "2026-12-29",
+    "aend1d": 0.8299739151055308,
+    "aend1w": 1.9908851043415776,
+    "aend1m": 9.927611168562557,
+    "aend1y": 37.267561983471076,
+    "aend3y": 112.0486734490325,
+    "aend5y": 136.82744792246854,
+    "pa5y": 18.819140636072973,
     "verlauf": [
      89.77,
      85.53,
@@ -5394,15 +5385,15 @@
     "region": "KI-Chips (Halbleiter)",
     "tv": "XETR:VVSM",
     "art": "ETF",
-    "preis": 80.65,
-    "datum": "2026-12-30",
-    "aend1d": 0.8629314657328857,
-    "aend1w": 1.43378191422463,
-    "aend1m": 4.849193967758714,
-    "aend1y": 51.56925389964293,
-    "aend3y": 165.4707044107966,
-    "aend5y": 203.70928262097533,
-    "pa5y": 24.879632843385036,
+    "preis": 79.96,
+    "datum": "2026-12-29",
+    "aend1d": 0.5659665450886475,
+    "aend1w": 1.6268429079816737,
+    "aend1m": 9.071068067112243,
+    "aend1y": 51.18169786349025,
+    "aend3y": 163.19947333772217,
+    "aend5y": 201.1109019017134,
+    "pa5y": 24.665216601456798,
     "verlauf": [
      26.55,
      25.28,
@@ -5657,8 +5648,7 @@
      73.31,
      76.94,
      75.24,
-     81.92,
-     80.65
+     81.92
     ]
    },
    {
@@ -5669,15 +5659,15 @@
     "region": "KI und Robotik",
     "tv": "XETR:2B76",
     "art": "ETF",
-    "preis": 17.526,
-    "datum": "2026-12-30",
-    "aend1d": 1.0610079575596787,
-    "aend1w": 2.287848721839625,
-    "aend1m": 2.52720252720251,
-    "aend1y": 25.869003160011484,
-    "aend3y": 47.55009260818319,
-    "aend5y": 37.35109717868339,
-    "pa5y": 6.553182737255381,
+    "preis": 17.342,
+    "datum": "2026-12-29",
+    "aend1d": 0.4983773759851484,
+    "aend1w": 1.3440860215053752,
+    "aend1m": 3.8567493112947604,
+    "aend1y": 25.176844232712583,
+    "aend3y": 46.001010271089406,
+    "aend5y": 35.90909090909089,
+    "pa5y": 6.32850349369567,
     "verlauf": [
      12.76,
      12.03,
