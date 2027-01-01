@@ -1,48 +1,258 @@
 {
- "erzeugt": "2027-01-01T03:16:35+00:00",
+ "erzeugt": "2027-01-01T11:39:18+00:00",
  "kurse": {
-  "stand": "2027-01-01T03:16:35+00:00",
+  "stand": "2027-01-01T11:39:19+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 46738,
-    "aend24": -2.49089,
-    "aend7": -0.5032,
-    "aend1y": -43.8756,
-    "marktkap": 940589215851,
-    "volumen": 24975866842
+    "preis": 46929,
+    "aend24": -2.64758,
+    "aend7": -1.6586,
+    "aend1y": -43.5915,
+    "marktkap": 944411549430,
+    "volumen": 20945874933
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1510.4,
-    "aend24": -2.41314,
-    "aend7": 1.5031,
-    "aend1y": -46.5679,
-    "marktkap": 184814639654,
-    "volumen": 8046182267
+    "preis": 1530.28,
+    "aend24": -1.22469,
+    "aend7": 1.3069,
+    "aend1y": -46.0794,
+    "marktkap": 187238809954,
+    "volumen": 7087729856
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 56.93,
-    "aend24": -1.46022,
-    "aend7": -2.2448,
-    "aend1y": -51.8586,
-    "marktkap": 33989784650,
-    "volumen": 2634056036
+    "preis": 57.59,
+    "aend24": -0.34693,
+    "aend7": -1.8251,
+    "aend1y": -51.2569,
+    "marktkap": 34377325403,
+    "volumen": 2337185604
    }
   ]
  },
  "news": {
-  "stand": "2027-01-01T03:16:50+00:00",
+  "stand": "2027-01-01T11:39:32+00:00",
   "quelle": "Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
+   {
+    "titel": "Nach Auslaufen des \"Tankrabatts\" - Preise für Benzin und Diesel gestiegen",
+    "link": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html",
+    "quelle": "tagesschau Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "de",
+    "zeit": "2027-01-01T11:09:35+00:00",
+    "text": "Tanken ist mit Beginn des Jahres teurer geworden. Der sogenannte Tankrabatt und die 12-Uhr-Regel sind mit dem Jahreswechsel ausgelaufen. Die Reaktion an den Tankstellen folgt prompt.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Tanken ist mit Beginn des Jahres teurer geworden.",
+    "titel_de": "Nach Auslaufen des \"Tankrabatts\" - Preise für Benzin und Diesel gestiegen",
+    "kurz_de": "Tanken ist mit Beginn des Jahres teurer geworden."
+   },
+   {
+    "titel": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+    "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2027-01-01T11:03:29+00:00",
+    "text": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
+   },
+   {
+    "titel": "Nur noch neun statt ursprünglich 73 Tage: Ethereum verkürzt geplante Staking-Sperrfrist",
+    "link": "https://www.btc-echo.de/news/nur-noch-neun-statt-urspruenglich-73-tage-ethereum-verkuerzt-geplante-staking-sperrfrist-243271/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2027-01-01T11:00:00+00:00",
+    "text": "Rund 317.000 ETH liegen noch bei Validatoren mit veralteten Auszahlungsadressen. Ohne rechtzeitige Umstellung droht Ethereum-Stakern ein dauerhafter Verlust. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Rund 317.000 ETH liegen noch bei Validatoren mit veralteten Auszahlungsadressen.",
+    "titel_de": "Nur noch neun statt ursprünglich 73 Tage: Ethereum verkürzt geplante Staking-Sperrfrist",
+    "kurz_de": "Rund 317.000 ETH liegen noch bei Validatoren mit veralteten Auszahlungsadressen."
+   },
+   {
+    "titel": "Energy bills rise for millions as price cap jumps by 26%",
+    "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "en",
+    "zeit": "2027-01-01T10:43:50+00:00",
+    "text": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment."
+   },
+   {
+    "titel": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2027-01-01T10:41:37+00:00",
+    "text": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+    "tags": [
+     "Prominente"
+    ],
+    "wichtig": 1,
+    "kurz": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+    "titel_de": "Trump sagt, die USA arbeiten daran, gestrandete Amerikaner aus Kuba zu holen",
+    "kurz_de": "Der US-Präsident sagte, er sei von israelischen Geheimdiensten darüber informiert worden, dass Kuba sein Anwesen in Florida ins Visier nehmen könnte – der ehemalige israelische Premierminister hat jedoch bestritten, davon Kenntnis zu haben."
+   },
+   {
+    "titel": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+    "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2027-01-01T10:06:43+00:00",
+    "text": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day."
+   },
+   {
+    "titel": "Bitcoin kaufen in 2027? Dazu rät ein Trading-Experte beim Vermögensaufbau",
+    "link": "https://www.btc-echo.de/news/bitcoin-in-2027-kaufen-das-raet-ein-experte-243130/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2027-01-01T10:00:00+00:00",
+    "text": "Neues Jahr, neuer Plan? Nach dem Crash wollen viele Anleger 2027 bei Bitcoin vieles anders machen. Trading-Experte Florian Sondershausen verrät, nach welchen Regeln er Vermögen aufbaut und welche Fehler am meisten Geld kosten. Source: BTC-…",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Neues Jahr, neuer Plan? Nach dem Crash wollen viele Anleger 2027 bei Bitcoin vieles anders machen.",
+    "titel_de": "Bitcoin kaufen in 2027? Dazu rät ein Trading-Experte beim Vermögensaufbau",
+    "kurz_de": "Neues Jahr, neuer Plan? Nach dem Crash wollen viele Anleger 2027 bei Bitcoin vieles anders machen."
+   },
+   {
+    "titel": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
+    "link": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
+    "quelle": "tagesschau Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "de",
+    "zeit": "2027-01-01T09:10:58+00:00",
+    "text": "Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden. Turbulenzen sind nicht ausgeschlossen. Von Claudia Wehrle.",
+    "tags": [
+     "Krieg/Konflikt",
+     "KI/Chips"
+    ],
+    "wichtig": 2,
+    "kurz": "Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden.",
+    "titel_de": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
+    "kurz_de": "Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden."
+   },
+   {
+    "titel": "120.000 US-Dollar Strafe pro Tag: Kalshi missachtet Gerichtsverfügung",
+    "link": "https://www.btc-echo.de/news/120-000-us-dollar-strafe-pro-tag-243270/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2027-01-01T09:00:00+00:00",
+    "text": "Über 14 Broker konnten Einwohner Washingtons weiter auf Kalshi wetten. Das Unternehmen sieht darin keinen Verstoß und will Berufung einlegen. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Über 14 Broker konnten Einwohner Washingtons weiter auf Kalshi wetten.",
+    "titel_de": "120.000 US-Dollar Strafe pro Tag: Kalshi missachtet Gerichtsverfügung",
+    "kurz_de": "Über 14 Broker konnten Einwohner Washingtons weiter auf Kalshi wetten."
+   },
+   {
+    "titel": "Bitcoin startet ins neue Jahr: Steigende Ölpreise trüben die Aussichten",
+    "link": "https://www.btc-echo.de/news/bitcoin-startet-ins-neue-jahr-steigende-oelpreise-trueben-die-aussichten-243269/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2027-01-01T07:10:06+00:00",
+    "text": "Berichte über neue US-Angriffe auf den Iran treiben die Inflationssorgen an. Eine weitere Zinserhöhung wird damit wahrscheinlicher. Source: BTC-ECHO BTC-ECHO",
+    "tags": [
+     "Krieg/Konflikt",
+     "Rohstoffe",
+     "Zinsen/Wirtschaft"
+    ],
+    "wichtig": 3,
+    "kurz": "Berichte über neue US-Angriffe auf den Iran treiben die Inflationssorgen an.",
+    "titel_de": "Bitcoin startet ins neue Jahr: Steigende Ölpreise trüben die Aussichten",
+    "kurz_de": "Berichte über neue US-Angriffe auf den Iran treiben die Inflationssorgen an."
+   },
+   {
+    "titel": "Wie Europas gemeinsame Währung zur Erfolgsgeschichte wurde",
+    "link": "https://www.tagesschau.de/wirtschaft/finanzen/25-jahre-euro-bargeld-100.html",
+    "quelle": "tagesschau Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "de",
+    "zeit": "2027-01-01T06:42:01+00:00",
+    "text": "In der Nacht zum 1. Januar 2002 wurde in Deutschland und elf weiteren Staaten erstmals Euro-Bargeld ausgegeben. Heute ist die Gemeinschaftswährung nicht mehr wegzudenken. Von Klaus-Rainer Jackisch.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "In der Nacht zum 1. Januar 2002 wurde in Deutschland und elf weiteren Staaten erstmals Euro-Bargeld ausgegeben.",
+    "titel_de": "Wie Europas gemeinsame Währung zur Erfolgsgeschichte wurde",
+    "kurz_de": "In der Nacht zum 1. Januar 2002 wurde in Deutschland und elf weiteren Staaten erstmals Euro-Bargeld ausgegeben."
+   },
+   {
+    "titel": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+    "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2027-01-01T06:13:43+00:00",
+    "text": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+    "tags": [
+     "Prominente",
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 2,
+    "kurz": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+    "titel_de": "„Nichts Unmittelbares“ gegen den Iran geplant, sagt Trump nach Berichten, er erwäge Angriffe",
+    "kurz_de": "Präsident Trump wirft dem Iran „unangemessenes Verhalten“ vor, nachdem Teheran erklärt hatte, es sei „kampffertig“, um jeder neuen Aggression entgegenzutreten."
+   },
+   {
+    "titel": "USA erhöhen im Handelsstreit mit Kanada die Zölle auf Autos und Autoteile",
+    "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-kanada-zoelle-autos-100.html",
+    "quelle": "tagesschau Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "de",
+    "zeit": "2027-01-01T06:02:13+00:00",
+    "text": "Im Handelsstreit mit Kanada will die US-Regierung die Einfuhrzölle auf Autos und Autoteile von bisher 25 auf 35 Prozent erhöhen. Kanadas Premier Carney spricht von einemVerstoß gegen Handelsabkommen und droht Maßnahmen an.",
+    "tags": [
+     "Zinsen/Wirtschaft"
+    ],
+    "wichtig": 2,
+    "kurz": "Im Handelsstreit mit Kanada will die US-Regierung die Einfuhrzölle auf Autos und Autoteile von bisher 25 auf 35 Prozent erhöhen.",
+    "titel_de": "USA erhöhen im Handelsstreit mit Kanada die Zölle auf Autos und Autoteile",
+    "kurz_de": "Im Handelsstreit mit Kanada will die US-Regierung die Einfuhrzölle auf Autos und Autoteile von bisher 25 auf 35 Prozent erhöhen."
+   },
+   {
+    "titel": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2027-01-01T04:10:27+00:00",
+    "text": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+    "tags": [
+     "Prominente",
+     "Krieg/Konflikt",
+     "Zinsen/Wirtschaft"
+    ],
+    "wichtig": 3,
+    "kurz": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+    "titel_de": "Trump erhöht die US-Zölle auf Autos aus Kanada und verschärft damit den Handelskrieg",
+    "kurz_de": "Experten zufolge könnten die Abgaben den nordamerikanischen Automobilsektor – den weltweit zweitgrößten nach China – durcheinanderbringen."
+   },
    {
     "titel": "Bitcoin-Haltefrist vor der Abschaffung: Das müssen Anleger für 2027 wissen",
     "link": "https://www.btc-echo.de/news/bitcoin-haltefrist-vor-der-abschaffung-das-muessen-anleger-fuer-2027-wissen-243135/",
@@ -84,18 +294,6 @@
     "kurz": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning."
    },
    {
-    "titel": "At least 60 dead after avalanche buries Kashmir village",
-    "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2027-01-01T01:43:18+00:00",
-    "text": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said."
-   },
-   {
     "titel": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
     "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
@@ -122,24 +320,6 @@
     "kurz": "With Africa’s largest proven crude reserves and vast areas still unexplored, Libya remains one of the continent’s most promising frontiers for oil and gas exploration."
    },
    {
-    "titel": "Trump raises US auto tariffs on Canada in trade war escalation",
-    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-31T23:49:15+00:00",
-    "text": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-    "tags": [
-     "Prominente",
-     "Krieg/Konflikt",
-     "Zinsen/Wirtschaft"
-    ],
-    "wichtig": 3,
-    "kurz": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-    "titel_de": "Trump erhöht die US-Zölle auf Autos aus Kanada und verschärft damit den Handelskrieg",
-    "kurz_de": "Experten zufolge könnten die Abgaben den nordamerikanischen Automobilsektor – den weltweit zweitgrößten nach China – durcheinanderbringen."
-   },
-   {
     "titel": "Trump’s Proposed 50% Tariffs Threaten North America’s Auto Industry",
     "link": "https://oilprice.com/Energy/Energy-General/Trumps-Proposed-50-Tariffs-Threaten-North-Americas-Auto-Industry.html",
     "quelle": "OilPrice",
@@ -155,24 +335,6 @@
     "kurz": "U.S. auto industry leaders are joining their Canadian counterparts in warning that President Donald Trump’s proposed tariff increases could severely disrupt manufacturing on both sides of the border,…",
     "titel_de": "Trumps geplante 50 % Zölle bedrohen die nordamerikanische Automobilindustrie",
     "kurz_de": "Die führenden Vertreter der US-amerikanischen Automobilindustrie schließen sich ihren kanadischen Kollegen an und warnen davor, dass die von Präsident Donald Trump vorgeschlagenen Zollerhöhungen die Produktion auf beiden Seiten der Grenze erheblich beeinträchtigen könnten …"
-   },
-   {
-    "titel": "Trump says US working to get stranded Americans out of Cuba",
-    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-31T21:46:27+00:00",
-    "text": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-    "tags": [
-     "Prominente",
-     "Krieg/Konflikt",
-     "Zinsen/Wirtschaft"
-    ],
-    "wichtig": 2,
-    "kurz": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-    "titel_de": "Trump sagt, die USA arbeiten daran, gestrandete Amerikaner aus Kuba zu holen",
-    "kurz_de": "Der US-Präsident sagte, er sei von israelischen Geheimdiensten darüber informiert worden, dass Kuba sein Anwesen in Florida ins Visier nehmen könnte – der ehemalige israelische Premierminister hat jedoch bestritten, davon Kenntnis zu haben."
    },
    {
     "titel": "'The toughest year for Cubans' - BBC reports from Havana",
@@ -1172,165 +1334,11 @@
     ],
     "wichtig": 1,
     "kurz": "UK jobs are being “devoured” by artificial intelligence as more sectors are being affected than previously expected, the boss of the country’s biggest recruitment firm has warned."
-   },
-   {
-    "titel": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
-    "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
-    "quelle": "Decrypt",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-30T16:36:58+00:00",
-    "text": "An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 1,
-    "kurz": "An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says."
-   },
-   {
-    "titel": "Germany Faces Daily Attacks on Its Grids",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Germany-Faces-Daily-Attacks-on-Its-Grids.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-30T16:30:00+00:00",
-    "text": "German grid operators face attempts at cyber and physical attacks on their assets every day, which has become the new normal, the top executive of the biggest grid operator in Germany told the Financial Times, amid growing threats to the p…",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 2,
-    "kurz": "German grid operators face attempts at cyber and physical attacks on their assets every day, which has become the new normal, the top executive of the biggest grid operator in Germany told the Financ…"
-   },
-   {
-    "titel": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-    "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-30T16:27:31+00:00",
-    "text": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\"."
-   },
-   {
-    "titel": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
-    "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-30T16:21:32+00:00",
-    "text": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US."
-   },
-   {
-    "titel": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-    "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-30T16:12:12+00:00",
-    "text": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-    "tags": [
-     "Regulierung",
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 2,
-    "kurz": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
-   },
-   {
-    "titel": "Bitcoin ETFs ziehen zum Jahresende nochmal an: Guter Start für 2027?",
-    "link": "https://www.btc-echo.de/news/bitcoin-etfs-ziehen-zum-jahresende-nochmal-an-guter-start-fuer-2027-243168/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-30T16:00:00+00:00",
-    "text": "Zum Jahresende fließt wieder Geld in die Bitcoin ETFs. Für 2026 steht trotzdem ein Minus, doch unter der Oberfläche sieht es besser aus, als die Bilanz vermuten lässt. Source: BTC-ECHO BTC-ECHO",
-    "tags": [
-     "ETF"
-    ],
-    "wichtig": 2,
-    "kurz": "Zum Jahresende fließt wieder Geld in die Bitcoin ETFs.",
-    "titel_de": "Bitcoin ETFs ziehen zum Jahresende nochmal an: Guter Start für 2027?",
-    "kurz_de": "Zum Jahresende fließt wieder Geld in die Bitcoin ETFs."
-   },
-   {
-    "titel": "Bitcoin price tests $49K as markets brace for Fed minutes",
-    "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-30T15:59:01+00:00",
-    "text": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027.",
-    "tags": [
-     "Zinsen/Wirtschaft"
-    ],
-    "wichtig": 2,
-    "kurz": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027."
-   },
-   {
-    "titel": "US Petroleum Inventories See Major Growth As Year Ends",
-    "link": "https://oilprice.com/Energy/Crude-Oil/US-Petroleum-Inventories-See-Major-Growth-As-Year-Ends.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-30T15:56:00+00:00",
-    "text": "Crude oil inventories in the United States saw an increase of 5 million barrels during the week ending December 25, according to new data from the U.S. Energy Information Administration (EIA) released on Wednesday. The increase brings comm…",
-    "tags": [
-     "Rohstoffe"
-    ],
-    "wichtig": 1,
-    "kurz": "Crude oil inventories in the United States saw an increase of 5 million barrels during the week ending December 25, according to new data from the U.S."
-   },
-   {
-    "titel": "XRP-Treasury Evernorth: SBI stockt weiter auf",
-    "link": "https://www.btc-echo.de/news/xrp-treasury-evernorth-sbi-stockt-weiter-auf-243243/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-30T15:43:15+00:00",
-    "text": "Der japanische Finanzkonzern SBI kauft weitere Aktien der XRP-Treasury Evernorth. Wie groß ist die Beteiligung inzwischen? Source: BTC-ECHO BTC-ECHO",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Der japanische Finanzkonzern SBI kauft weitere Aktien der XRP-Treasury Evernorth.",
-    "titel_de": "XRP-Treasury Evernorth: SBI stockt weiter auf",
-    "kurz_de": "Der japanische Finanzkonzern SBI kauft weitere Aktien der XRP-Treasury Evernorth."
-   },
-   {
-    "titel": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-    "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-30T15:32:19+00:00",
-    "text": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-    "tags": [
-     "KI/Chips"
-    ],
-    "wichtig": 1,
-    "kurz": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\"."
-   },
-   {
-    "titel": "Nigeria Boosts Oil Production as It Targets 2 Million Bpd Next Year",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Boosts-Oil-Production-as-It-Targets-2-Million-Bpd-Next-Year.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-30T15:30:00+00:00",
-    "text": "Nigeria’s crude oil and condensate production has increased by 1% over the past year, averaging 1.66 million barrels per day (bpd) year to date, the Nigerian Upstream Petroleum Regulatory Commission (NUPRC) said in its one-year performance…",
-    "tags": [
-     "Regulierung",
-     "Rohstoffe"
-    ],
-    "wichtig": 2,
-    "kurz": "Nigeria’s crude oil and condensate production has increased by 1% over the past year, averaging 1.66 million barrels per day (bpd) year to date, the Nigerian Upstream Petroleum Regulatory Commission…"
    }
   ]
  },
  "etfs": {
-  "stand": "2027-01-01T03:17:02+00:00",
+  "stand": "2027-01-01T11:39:43+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
