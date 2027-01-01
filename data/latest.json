@@ -1,55 +1,316 @@
 {
- "erzeugt": "2027-01-01T11:39:18+00:00",
+ "erzeugt": "2027-01-01T19:03:00+00:00",
  "kurse": {
-  "stand": "2027-01-01T11:39:19+00:00",
+  "stand": "2027-01-01T19:03:01+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 46929,
-    "aend24": -2.64758,
-    "aend7": -1.6586,
-    "aend1y": -43.5915,
-    "marktkap": 944411549430,
-    "volumen": 20945874933
+    "preis": 46432,
+    "aend24": -0.39009,
+    "aend7": -0.7096,
+    "aend1y": -44.4604,
+    "marktkap": 934833519714,
+    "volumen": 15525609549
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1530.28,
-    "aend24": -1.22469,
-    "aend7": 1.3069,
-    "aend1y": -46.0794,
-    "marktkap": 187238809954,
-    "volumen": 7087729856
+    "preis": 1528.83,
+    "aend24": 1.94614,
+    "aend7": 2.8179,
+    "aend1y": -45.9739,
+    "marktkap": 187154971152,
+    "volumen": 5181743950
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 57.59,
-    "aend24": -0.34693,
-    "aend7": -1.8251,
-    "aend1y": -51.2569,
-    "marktkap": 34377325403,
-    "volumen": 2337185604
+    "preis": 57.49,
+    "aend24": 2.43523,
+    "aend7": -0.2459,
+    "aend1y": -51.5044,
+    "marktkap": 34333815546,
+    "volumen": 1374091129
    }
   ]
  },
  "news": {
-  "stand": "2027-01-01T11:39:32+00:00",
+  "stand": "2027-01-01T19:03:15+00:00",
   "quelle": "Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
+   {
+    "titel": "Cuba says drones targeted in US strikes were for 'defensive' use",
+    "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2027-01-01T18:18:02+00:00",
+    "text": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use."
+   },
+   {
+    "titel": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+    "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+    "quelle": "Decrypt",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2027-01-01T18:01:03+00:00",
+    "text": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and why it may be happening now.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026."
+   },
+   {
+    "titel": "Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance",
+    "link": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Mexico-Bets-Billions-on-Renewables-After-Years-of-Oil-and-Gas-Dominance.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2027-01-01T18:00:00+00:00",
+    "text": "Mexico is getting on track to expand its renewable energy capacity, but after spending the last few years focusing mainly on oil and gas development, the Latin American country is now playing catch-up with several other states in clean ene…",
+    "tags": [
+     "Rohstoffe"
+    ],
+    "wichtig": 1,
+    "kurz": "Mexico is getting on track to expand its renewable energy capacity, but after spending the last few years focusing mainly on oil and gas development, the Latin American country is now playing catch-u…"
+   },
+   {
+    "titel": "Bitcoin und Ethereum überzeugen: Muss sich XRP noch beweisen?",
+    "link": "https://www.btc-echo.de/news/bitcoin-und-ethereum-ueberzeugen-muss-sich-xrp-noch-beweisen-243219/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2027-01-01T18:00:00+00:00",
+    "text": "Bitcoin, Ethereum, Solana und XRP im Charles-Schwab-Check. Welche Netzwerke den Strategen Jim Ferraioli überzeugen und wo er skeptisch bleibt. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Bitcoin, Ethereum, Solana und XRP im Charles-Schwab-Check.",
+    "titel_de": "Bitcoin und Ethereum überzeugen: Muss sich XRP noch beweisen?",
+    "kurz_de": "Bitcoin, Ethereum, Solana und XRP im Charles-Schwab-Check."
+   },
+   {
+    "titel": "Truck explosion in New York City injures at least three",
+    "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2027-01-01T17:52:19+00:00",
+    "text": "The blast happened in the East Village nighbourhood at midday and could be heard blocks away.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The blast happened in the East Village nighbourhood at midday and could be heard blocks away."
+   },
+   {
+    "titel": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+    "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2027-01-01T17:37:50+00:00",
+    "text": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked."
+   },
+   {
+    "titel": "Where crypto’s biggest predictions went wrong in 2026",
+    "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2027-01-01T17:13:39+00:00",
+    "text": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts.",
+    "tags": [
+     "Zinsen/Wirtschaft"
+    ],
+    "wichtig": 1,
+    "kurz": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts."
+   },
+   {
+    "titel": "Inside Havana shipyard targeted by US strikes",
+    "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2027-01-01T17:12:38+00:00",
+    "text": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+    "tags": [
+     "Regulierung",
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 2,
+    "kurz": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+    "titel_de": "Im Inneren der Werft in Havanna, die Ziel von US-Angriffen war",
+    "kurz_de": "Der BBC-Korrespondent Will Grant sieht sich einige Tage nach einem US-Angriff das zerstörte kubanische Militärgelände und die Marinewerft von innen an."
+   },
+   {
+    "titel": "Powerful storm threatens second tornado near Los Angeles",
+    "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2027-01-01T16:37:30+00:00",
+    "text": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Southern California grappling with excessive rainfall, high winds, and potential flooding."
+   },
+   {
+    "titel": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+    "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2027-01-01T16:22:45+00:00",
+    "text": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 2,
+    "kurz": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+    "titel_de": "Laut Angaben von Sanitätern und Augenzeugen töten israelische Angriffe 18 Palästinenser im Gazastreifen",
+    "kurz_de": "Seit der Amtsantritt des israelischen Premierministers Gadi Eisenkot, der gelobte, die Herrschaft der Hamas zu beenden, gab es fast täglich Angriffe."
+   },
+   {
+    "titel": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+    "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2027-01-01T16:14:13+00:00",
+    "text": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.",
+    "tags": [
+     "KI/Chips"
+    ],
+    "wichtig": 1,
+    "kurz": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging."
+   },
+   {
+    "titel": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+    "link": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+    "quelle": "Decrypt",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2027-01-01T16:01:04+00:00",
+    "text": "Bitcoin's quantum scare cost holders dearly in December. Learn what's at risk, what isn't, and how to check your own wallet for free.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Bitcoin's quantum scare cost holders dearly in December."
+   },
+   {
+    "titel": "94 Prozent Zustimmung: XRP Ledger aktiviert neues Update zum Jahreswechsel",
+    "link": "https://www.btc-echo.de/news/94-prozent-zustimmung-xrp-ledger-aktiviert-neues-update-zum-jahreswechsel-243273/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2027-01-01T16:00:00+00:00",
+    "text": "Auf dem XRP Ledger konnten sich Händler bislang Vorteile sichern, ohne dafür zu bezahlen. Schuld war ein Fehler im Code. Source: BTC-ECHO BTC-ECHO",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "Auf dem XRP Ledger konnten sich Händler bislang Vorteile sichern, ohne dafür zu bezahlen.",
+    "titel_de": "94 Prozent Zustimmung: XRP Ledger aktiviert neues Update zum Jahreswechsel",
+    "kurz_de": "Auf dem XRP Ledger konnten sich Händler bislang Vorteile sichern, ohne dafür zu bezahlen."
+   },
+   {
+    "titel": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+    "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2027-01-01T15:21:46+00:00",
+    "text": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives."
+   },
+   {
+    "titel": "Mindestlohn auf 14,60 Euro gestiegen",
+    "link": "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html",
+    "quelle": "tagesschau Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "de",
+    "zeit": "2027-01-01T14:54:06+00:00",
+    "text": "Seit Mitternacht gilt in Deutschland ein neuer Mindestlohn: Statt wie bisher bei 13,90 Euro liegt er nun bei 14,60 Euro pro Stunde. Gerade im Einzelhandel wird oft nur Mindestlohn gezahlt - von dort kommt Kritik an der Erhöhung.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Seit Mitternacht gilt in Deutschland ein neuer Mindestlohn: Statt wie bisher bei 13,90 Euro liegt er nun bei 14,60 Euro pro Stunde.",
+    "titel_de": "Mindestlohn auf 14,60 Euro gestiegen",
+    "kurz_de": "Seit Mitternacht gilt in Deutschland ein neuer Mindestlohn: Statt wie bisher bei 13,90 Euro liegt er nun bei 14,60 Euro pro Stunde."
+   },
+   {
+    "titel": "Acht Monate nach Kelp-DAO-Hack: Aave schließt Finanzlücke von 84 Millionen US-Dollar",
+    "link": "https://www.btc-echo.de/news/acht-monate-nach-kelp-dao-hack-aave-schliesst-finanzluecke-von-84-millionen-us-dollar-243272/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2027-01-01T14:30:00+00:00",
+    "text": "Aave will in den kommenden Wochen ein neues Rückkaufmodell vorstellen. Die Einnahmen des Vorjahres liefern dafür eine gute Grundlage. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Aave will in den kommenden Wochen ein neues Rückkaufmodell vorstellen.",
+    "titel_de": "Acht Monate nach Kelp-DAO-Hack: Aave schließt Finanzlücke von 84 Millionen US-Dollar",
+    "kurz_de": "Aave will in den kommenden Wochen ein neues Rückkaufmodell vorstellen."
+   },
+   {
+    "titel": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+    "link": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+    "quelle": "Decrypt",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2027-01-01T14:01:03+00:00",
+    "text": "After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback."
+   },
+   {
+    "titel": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+    "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2027-01-01T13:33:03+00:00",
+    "text": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
+    "tags": [
+     "ETF"
+    ],
+    "wichtig": 2,
+    "kurz": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
+    "titel_de": "US-Bitcoin-ETFs verzeichnen erste jährliche Nettoabflüsse, da Anleger 7,3 Mrd. USD abziehen",
+    "kurz_de": "Die US-Spot-Bitcoin-ETFs zogen in der letzten Handelswoche des Jahres 2023 155,9 Millionen US-Dollar an, womit ein Jahr zu Ende ging, in dem der Bitcoin-Kurs um mehr als 43 % gefallen war."
+   },
+   {
+    "titel": "Here’s what happened in crypto today",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2027-01-01T13:31:03+00:00",
+    "text": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "tags": [
+     "Regulierung"
+    ],
+    "wichtig": 1,
+    "kurz": "Need to know what happened in crypto today?"
+   },
    {
     "titel": "Nach Auslaufen des \"Tankrabatts\" - Preise für Benzin und Diesel gestiegen",
     "link": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html",
     "quelle": "tagesschau Wirtschaft",
     "bereich": "Wirtschaft",
     "sprache": "de",
-    "zeit": "2027-01-01T11:09:35+00:00",
+    "zeit": "2027-01-01T13:16:06+00:00",
     "text": "Tanken ist mit Beginn des Jahres teurer geworden. Der sogenannte Tankrabatt und die 12-Uhr-Regel sind mit dem Jahreswechsel ausgelaufen. Die Reaktion an den Tankstellen folgt prompt.",
     "tags": [],
     "wichtig": 0,
@@ -58,18 +319,54 @@
     "kurz_de": "Tanken ist mit Beginn des Jahres teurer geworden."
    },
    {
-    "titel": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-    "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+    "titel": "Chainlink baut seine Reserve aus: Gelingt LINK die Trendwende?",
+    "link": "https://www.btc-echo.de/news/chainlink-baut-seine-reserve-aus-gelingt-link-die-trendwende-243274/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2027-01-01T13:00:00+00:00",
+    "text": "So viele LINK wie im Dezember hat Chainlink seit dem Sommer nicht mehr in einem Monat angesammelt. Nun zeigt sich, ob der Boden erreicht ist. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "So viele LINK wie im Dezember hat Chainlink seit dem Sommer nicht mehr in einem Monat angesammelt.",
+    "titel_de": "Chainlink baut seine Reserve aus: Gelingt LINK die Trendwende?",
+    "kurz_de": "So viele LINK wie im Dezember hat Chainlink seit dem Sommer nicht mehr in einem Monat angesammelt."
+   },
+   {
+    "titel": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+    "link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2027-01-01T12:20:41+00:00",
+    "text": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone."
+   },
+   {
+    "titel": "In pictures: World rings in new year with spectacular celebrations",
+    "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
     "bereich": "Welt",
     "sprache": "en",
-    "zeit": "2027-01-01T11:03:29+00:00",
-    "text": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
+    "zeit": "2027-01-01T11:47:07+00:00",
+    "text": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures."
+   },
+   {
+    "titel": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+    "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2027-01-01T11:43:13+00:00",
+    "text": "Relay said no user funds were at risk and that it was working on a fix after identifying the source of the incident.",
+    "tags": [],
     "wichtig": 1,
-    "kurz": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
+    "kurz": "Relay said no user funds were at risk and that it was working on a fix after identifying the source of the incident."
    },
    {
     "titel": "Nur noch neun statt ursprünglich 73 Tage: Ethereum verkürzt geplante Staking-Sperrfrist",
@@ -96,34 +393,6 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment."
-   },
-   {
-    "titel": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2027-01-01T10:41:37+00:00",
-    "text": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-    "tags": [
-     "Prominente"
-    ],
-    "wichtig": 1,
-    "kurz": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-    "titel_de": "Trump sagt, die USA arbeiten daran, gestrandete Amerikaner aus Kuba zu holen",
-    "kurz_de": "Der US-Präsident sagte, er sei von israelischen Geheimdiensten darüber informiert worden, dass Kuba sein Anwesen in Florida ins Visier nehmen könnte – der ehemalige israelische Premierminister hat jedoch bestritten, davon Kenntnis zu haben."
-   },
-   {
-    "titel": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-    "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2027-01-01T10:06:43+00:00",
-    "text": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day."
    },
    {
     "titel": "Bitcoin kaufen in 2027? Dazu rät ein Trading-Experte beim Vermögensaufbau",
@@ -270,30 +539,6 @@
     "kurz_de": "Die Abschaffung der Bitcoin-Haltefrist ist vorerst vertagt."
    },
    {
-    "titel": "Tornado hits LA as powerful storm upends California New Year celebrations",
-    "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2027-01-01T02:52:11+00:00",
-    "text": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding."
-   },
-   {
-    "titel": "California's Rose Parade postponed for first time ever over relentless storm",
-    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2027-01-01T02:43:08+00:00",
-    "text": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning."
-   },
-   {
     "titel": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
     "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
@@ -335,18 +580,6 @@
     "kurz": "U.S. auto industry leaders are joining their Canadian counterparts in warning that President Donald Trump’s proposed tariff increases could severely disrupt manufacturing on both sides of the border,…",
     "titel_de": "Trumps geplante 50 % Zölle bedrohen die nordamerikanische Automobilindustrie",
     "kurz_de": "Die führenden Vertreter der US-amerikanischen Automobilindustrie schließen sich ihren kanadischen Kollegen an und warnen davor, dass die von Präsident Donald Trump vorgeschlagenen Zollerhöhungen die Produktion auf beiden Seiten der Grenze erheblich beeinträchtigen könnten …"
-   },
-   {
-    "titel": "'The toughest year for Cubans' - BBC reports from Havana",
-    "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-31T21:09:02+00:00",
-    "text": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes."
    },
    {
     "titel": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
@@ -529,20 +762,6 @@
     "kurz": "Das Ende des \"Tankrabatts\" sorgt für Staus an den Zapfsäulen.",
     "titel_de": "Was das Ende des \"Tankrabatts\" für die Autofahrer bedeutet",
     "kurz_de": "Das Ende des \"Tankrabatts\" sorgt für Staus an den Zapfsäulen."
-   },
-   {
-    "titel": "Here’s what happened in crypto today",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-31T14:10:18+00:00",
-    "text": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 1,
-    "kurz": "Need to know what happened in crypto today?"
    },
    {
     "titel": "Ethereum schlägt Solana nach 25 Monaten: Was wirklich hinter dem Wechsel steckt",
@@ -1103,242 +1322,11 @@
     ],
     "wichtig": 1,
     "kurz": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers."
-   },
-   {
-    "titel": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
-    "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-30T19:09:45+00:00",
-    "text": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.",
-    "tags": [
-     "Krieg/Konflikt",
-     "KI/Chips"
-    ],
-    "wichtig": 2,
-    "kurz": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.",
-    "titel_de": "Ethereum-Forscher behauptet, KI-Fortschritt könnte die Sicherheit von Krypto-Wallets schwächen",
-    "kurz_de": "Forscher behaupten, eine schnellere Methode zur Attacke auf zwei elliptische Kurven mit herkömmlichen Computern entwickelt zu haben, obwohl Bitcoin und Ethereum keiner unmittelbaren Bedrohung ausgesetzt sind."
-   },
-   {
-    "titel": "China Challenges U.S. AI Dominance With New Global Organization",
-    "link": "https://oilprice.com/Geopolitics/Asia/China-Challenges-US-AI-Dominance-With-New-Global-Organization.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-30T19:00:00+00:00",
-    "text": "China has closed out 2026 by building up an organization designed to help Beijing attain global leadership in AI development. The World Artificial Intelligence Cooperation Organization (WAICO), officially minted this past July, held its fi…",
-    "tags": [
-     "KI/Chips"
-    ],
-    "wichtig": 1,
-    "kurz": "China has closed out 2026 by building up an organization designed to help Beijing attain global leadership in AI development."
-   },
-   {
-    "titel": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
-    "link": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
-    "quelle": "Decrypt",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-30T18:46:04+00:00",
-    "text": "An MIT mathematician has already run eight checks on the mysterious submission, with six passing and none failing. Some clues point to Anthropic’s Claude having a hand in the proof.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "An MIT mathematician has already run eight checks on the mysterious submission, with six passing and none failing."
-   },
-   {
-    "titel": "Börsenjahr 2026: Ölpreise und KI geben die Richtung vor",
-    "link": "https://www.tagesschau.de/wirtschaft/finanzen/boerse-jahresrueckblick-2026-100.html",
-    "quelle": "tagesschau Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "de",
-    "zeit": "2026-12-30T18:37:32+00:00",
-    "text": "2026 war ein wechselhaftes Jahr an der Börse. Rekordhochs trafen auf geopolitische Schocks, Inflations- und Zinsängste. Die KI-Branche erlebte ein Wechselbad der Gefühle. Von Till Bücker.",
-    "tags": [
-     "Krieg/Konflikt",
-     "Rohstoffe",
-     "Zinsen/Wirtschaft",
-     "KI/Chips"
-    ],
-    "wichtig": 3,
-    "kurz": "2026 war ein wechselhaftes Jahr an der Börse.",
-    "titel_de": "Börsenjahr 2026: Ölpreise und KI geben die Richtung vor",
-    "kurz_de": "2026 war ein wechselhaftes Jahr an der Börse."
-   },
-   {
-    "titel": "Snap schließt Vergleich im Jugendschutz-Streit in den USA",
-    "link": "https://www.tagesschau.de/wirtschaft/unternehmen/snap-vergleich-100.html",
-    "quelle": "tagesschau Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "de",
-    "zeit": "2026-12-30T18:35:56+00:00",
-    "text": "Der App Snapchat wird vorgeworfen, junge Nutzer süchtig zu machen. Jetzt will der Betreiber Snap bis zu eine halbe Milliarde Dollar zahlen, um Klagen in den USA beizulegen. Zudem soll es neue Regeln für die Nutzung der App geben.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Der App Snapchat wird vorgeworfen, junge Nutzer süchtig zu machen.",
-    "titel_de": "Snap schließt Vergleich im Jugendschutz-Streit in den USA",
-    "kurz_de": "Der App Snapchat wird vorgeworfen, junge Nutzer süchtig zu machen."
-   },
-   {
-    "titel": "Bittensor co-founder pledges to repay users after $39M hack",
-    "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-30T18:25:50+00:00",
-    "text": "Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations.",
-    "tags": [
-     "KI/Chips"
-    ],
-    "wichtig": 1,
-    "kurz": "Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations."
-   },
-   {
-    "titel": "Wirtschaft vor acht vom 29.12.2026",
-    "link": "https://www.tagesschau.de/video/video-1708848.html",
-    "quelle": "tagesschau Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "de",
-    "zeit": "2026-12-30T18:22:01+00:00",
-    "text": "Wirtschaft vor acht vom 29.12.2026",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Wirtschaft vor acht vom 29.12.2026",
-    "titel_de": "Wirtschaft vor acht vom 29.12.2026",
-    "kurz_de": "Wirtschaft vor acht vom 29.12.2026"
-   },
-   {
-    "titel": "Gucci-Chefs sprechen abfällig über Kundschaft",
-    "link": "https://www.tagesschau.de/wirtschaft/unternehmen/gucci-lucademeo-100.html",
-    "quelle": "tagesschau Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "de",
-    "zeit": "2026-12-30T18:21:58+00:00",
-    "text": "\"Verrückte Leute\", die man melken könne \"wie Kühe\": Intern ziehen Gucci-Unternehmensspitzen über ihre reiche Kundschaft her. Ein geleaktes Video kursiert im Internet, und auch die Börse reagiert.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "\"Verrückte Leute\", die man melken könne \"wie Kühe\": Intern ziehen Gucci-Unternehmensspitzen über ihre reiche Kundschaft her.",
-    "titel_de": "Gucci-Chefs sprechen abfällig über Kundschaft",
-    "kurz_de": "\"Verrückte Leute\", die man melken könne \"wie Kühe\": Intern ziehen Gucci-Unternehmensspitzen über ihre reiche Kundschaft her."
-   },
-   {
-    "titel": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-    "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-30T18:02:06+00:00",
-    "text": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The firm said it would introduce features such as daily screen-time limits to teens in some US states."
-   },
-   {
-    "titel": "Russia's Biggest Arctic LNG Plant Slows Before EU Ban",
-    "link": "https://oilprice.com/Energy/Natural-Gas/Russias-Biggest-Arctic-LNG-Plant-Slows-Before-EU-Ban.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-30T18:00:00+00:00",
-    "text": "Russia's largest Arctic LNG plant loaded a third fewer cargoes last week than a year earlier, days before the European Union shuts it out of its biggest market. Yamal LNG loaded four cargoes in the week to December 27, down from six in the…",
-    "tags": [
-     "Regulierung",
-     "Krieg/Konflikt",
-     "Rohstoffe"
-    ],
-    "wichtig": 3,
-    "kurz": "Russia's largest Arctic LNG plant loaded a third fewer cargoes last week than a year earlier, days before the European Union shuts it out of its biggest market."
-   },
-   {
-    "titel": "Bitcoin-Prognose: Kann der Kurs seine Erholung fortsetzen?",
-    "link": "https://www.btc-echo.de/news/bitcoin-prognose-kann-der-kurs-seine-erholung-fortsetzen-243226/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-30T18:00:00+00:00",
-    "text": "Bitcoin (BTC) versucht, die Schwäche vom Monatsanfang abzuschütteln. Die nun wichtigen Kursmarken verrät die neuste charttechnische Kursanalyse. Source: BTC-ECHO BTC-ECHO",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Bitcoin (BTC) versucht, die Schwäche vom Monatsanfang abzuschütteln.",
-    "titel_de": "Bitcoin-Prognose: Kann der Kurs seine Erholung fortsetzen?",
-    "kurz_de": "Bitcoin (BTC) versucht, die Schwäche vom Monatsanfang abzuschütteln."
-   },
-   {
-    "titel": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
-    "link": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
-    "quelle": "Decrypt",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-30T17:46:32+00:00",
-    "text": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.",
-    "tags": [
-     "Prominente"
-    ],
-    "wichtig": 1,
-    "kurz": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI."
-   },
-   {
-    "titel": "Brazil's Pre-Salt Mero Oilfield Tops 800,000 Barrels a Day",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Brazils-Pre-Salt-Mero-Oilfield-Tops-800000-Barrels-a-Day.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-30T17:30:00+00:00",
-    "text": "Petrobras has raised output at Brazil's pre-salt Mero field above 800,000 barrels a day, two months after scheduled shutdowns there ended a four-month run of national production records. Mero, the country's third-largest field after Búzios…",
-    "tags": [
-     "Rohstoffe"
-    ],
-    "wichtig": 1,
-    "kurz": "Petrobras has raised output at Brazil's pre-salt Mero field above 800,000 barrels a day, two months after scheduled shutdowns there ended a four-month run of national production records."
-   },
-   {
-    "titel": "Eigenheim statt Bitcoin? Was an der Anekdote wirklich dran ist",
-    "link": "https://www.btc-echo.de/news/eigenheim-statt-bitcoin-was-an-der-anekdote-wirklich-dran-ist-243247/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-30T17:10:03+00:00",
-    "text": "Ein Student kauft 2009 für 24 US-Dollar 5.000 Bitcoin und vergisst sie. Was er damit gemacht hat und wie viel sie heute wert wären. Source: BTC-ECHO BTC-ECHO",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Ein Student kauft 2009 für 24 US-Dollar 5.000 Bitcoin und vergisst sie.",
-    "titel_de": "Eigenheim statt Bitcoin? Was an der Anekdote wirklich dran ist",
-    "kurz_de": "Ein Student kauft 2009 für 24 US-Dollar 5.000 Bitcoin und vergisst sie."
-   },
-   {
-    "titel": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
-    "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
-    "quelle": "Decrypt",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-30T17:01:02+00:00",
-    "text": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand.",
-    "tags": [
-     "ETF",
-     "Memecoins"
-    ],
-    "wichtig": 3,
-    "kurz": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand."
-   },
-   {
-    "titel": "Recruitment Giant Warns AI Is ‘Devouring’ British Jobs",
-    "link": "https://oilprice.com/Energy/Energy-General/Recruitment-Giant-Warns-AI-Is-Devouring-British-Jobs.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-30T17:00:00+00:00",
-    "text": "UK jobs are being “devoured” by artificial intelligence as more sectors are being affected than previously expected, the boss of the country’s biggest recruitment firm has warned. Speaking to the BBC’s Today Programme on Tuesday, chief exe…",
-    "tags": [
-     "KI/Chips"
-    ],
-    "wichtig": 1,
-    "kurz": "UK jobs are being “devoured” by artificial intelligence as more sectors are being affected than previously expected, the boss of the country’s biggest recruitment firm has warned."
    }
   ]
  },
  "etfs": {
-  "stand": "2027-01-01T11:39:43+00:00",
+  "stand": "2027-01-01T19:03:25+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
