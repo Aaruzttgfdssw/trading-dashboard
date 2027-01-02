@@ -1,64 +1,164 @@
 {
- "erzeugt": "2027-01-02T00:43:06+00:00",
+ "erzeugt": "2027-01-02T07:14:10+00:00",
  "kurse": {
-  "stand": "2027-01-02T00:43:06+00:00",
+  "stand": "2027-01-02T07:14:10+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 44166,
-    "aend24": -5.51322,
-    "aend7": -5.0693,
-    "aend1y": -46.505,
-    "marktkap": 888996902385,
-    "volumen": 18517010636
+    "preis": 44450,
+    "aend24": -4.96917,
+    "aend7": -4.2083,
+    "aend1y": -47.1032,
+    "marktkap": 894598350177,
+    "volumen": 20111909034
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1448.28,
-    "aend24": -4.37095,
-    "aend7": -2.3886,
-    "aend1y": -48.2662,
-    "marktkap": 177239194947,
-    "volumen": 6425524976
+    "preis": 1444.91,
+    "aend24": -4.73695,
+    "aend7": -2.2156,
+    "aend1y": -49.3969,
+    "marktkap": 176823540275,
+    "volumen": 7092726094
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 54.34,
-    "aend24": -4.24184,
-    "aend7": -4.4224,
-    "aend1y": -53.4737,
-    "marktkap": 32453809309,
-    "volumen": 1679083009
+    "preis": 54.43,
+    "aend24": -4.54381,
+    "aend7": -4.1353,
+    "aend1y": -54.8865,
+    "marktkap": 32492908570,
+    "volumen": 1848251616
    }
   ]
  },
  "news": {
-  "stand": "2027-01-02T00:43:19+00:00",
+  "stand": "2027-01-02T07:14:25+00:00",
   "quelle": "Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
    {
-    "titel": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-    "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+    "titel": "USA und Israel greifen Iran an: Bitcoin verliert seine Neujahrsgewinne",
+    "link": "https://www.btc-echo.de/news/usa-und-israel-greifen-iran-an-bitcoin-verliert-seine-neujahrsgewinne-243278/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2027-01-02T07:09:13+00:00",
+    "text": "Über Nacht wurden gehebelte Bitcoin-Wetten im Wert von Hunderten Millionen US-Dollar liquidiert. Der Ölmarkt verheißt nichts Gutes. Source: BTC-ECHO BTC-ECHO",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "Über Nacht wurden gehebelte Bitcoin-Wetten im Wert von Hunderten Millionen US-Dollar liquidiert.",
+    "titel_de": "USA und Israel greifen Iran an: Bitcoin verliert seine Neujahrsgewinne",
+    "kurz_de": "Über Nacht wurden gehebelte Bitcoin-Wetten im Wert von Hunderten Millionen US-Dollar liquidiert."
+   },
+   {
+    "titel": "Altersarmut bedroht Millionen ältere Menschen in der Türkei",
+    "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/tuerkei-altersarmut-inflation-100.html",
+    "quelle": "tagesschau Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "de",
+    "zeit": "2027-01-02T07:02:27+00:00",
+    "text": "Mehr als zwei Millionen ältere Menschen in der Türkei sind von Armut oder sozialer Ausgrenzung bedroht. Die Rente reicht oft nicht für die Grundbedürfnisse. Von Gabriele Dunkel und Yasemin Öymen.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Mehr als zwei Millionen ältere Menschen in der Türkei sind von Armut oder sozialer Ausgrenzung bedroht.",
+    "titel_de": "Altersarmut bedroht Millionen ältere Menschen in der Türkei",
+    "kurz_de": "Mehr als zwei Millionen ältere Menschen in der Türkei sind von Armut oder sozialer Ausgrenzung bedroht."
+   },
+   {
+    "titel": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+    "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
     "bereich": "Welt",
     "sprache": "en",
-    "zeit": "2027-01-01T23:42:46+00:00",
-    "text": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+    "zeit": "2027-01-02T06:53:12+00:00",
+    "text": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 0,
+    "kurz": "The US and Israel launched missile and drone strikes on Friday night against Iran."
+   },
+   {
+    "titel": "What we know about US and Israel's latest strikes on Iran",
+    "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2027-01-02T06:21:36+00:00",
+    "text": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition."
+   },
+   {
+    "titel": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+    "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2027-01-02T03:28:53+00:00",
+    "text": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
     "tags": [
      "Prominente",
      "Krieg/Konflikt"
     ],
     "wichtig": 2,
-    "kurz": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-    "titel_de": "Burnham forderte in einem Telefonat mit Trump eine Alternative zu Angriffen auf den Iran, so die Downing Street 10",
-    "kurz_de": "BBC News wurde mitgeteilt, dass britische Stützpunkte bei den US-Angriffen am Freitagabend nicht genutzt wurden."
+    "kurz": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+    "titel_de": "Analyse: Trump entfacht den Iran-Krieg erneut und bereitet sich auf den Kampf mit dem Kongress vor",
+    "kurz_de": "Der Präsident hat nur wenige Tage, bevor die Demokraten die Kontrolle über den Kongress übernehmen, größere militärische Aktionen in Kuba und im Iran eingeleitet, schreibt Anthony Zurcher."
+   },
+   {
+    "titel": "Bitcoin 2027: Droht der größte Glaubenskrieg seit den Blocksize Wars?",
+    "link": "https://www.btc-echo.de/news/bitcoin-2027-droht-der-groesste-glaubenskrieg-seit-den-blocksize-wars-243207/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2027-01-02T03:00:00+00:00",
+    "text": "Die Blocksize Wars endeten in mehreren Bitcoin-Aufspaltungen. Zehn Jahre danach steht die Community wieder vor einer wegweisenden Entscheidung. Source: BTC-ECHO BTC-ECHO",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "Die Blocksize Wars endeten in mehreren Bitcoin-Aufspaltungen.",
+    "titel_de": "Bitcoin 2027: Droht der größte Glaubenskrieg seit den Blocksize Wars?",
+    "kurz_de": "Die Blocksize Wars endeten in mehreren Bitcoin-Aufspaltungen."
+   },
+   {
+    "titel": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+    "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2027-01-02T02:33:52+00:00",
+    "text": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The performance has stirred controversy because Myanmar's government has been largely shunned for years."
+   },
+   {
+    "titel": "'Elbows up': How Carney's Canada is pushing back against Trump",
+    "link": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2027-01-02T01:47:25+00:00",
+    "text": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
+    "tags": [
+     "Prominente"
+    ],
+    "wichtig": 1,
+    "kurz": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet."
    },
    {
     "titel": "Cuba’s Critical Minerals Come Under Scrutiny After U.S. Strike",
@@ -115,18 +215,6 @@
     "tags": [],
     "wichtig": 1,
     "kurz": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history."
-   },
-   {
-    "titel": "Truck explosion in New York City injures eight people",
-    "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2027-01-01T20:38:39+00:00",
-    "text": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday."
    },
    {
     "titel": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
@@ -219,23 +307,6 @@
     ],
     "wichtig": 1,
     "kurz": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts."
-   },
-   {
-    "titel": "Inside Havana shipyard targeted by US strikes",
-    "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2027-01-01T17:12:38+00:00",
-    "text": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
-    "tags": [
-     "Regulierung",
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 2,
-    "kurz": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
-    "titel_de": "Im Inneren der Werft in Havanna, die Ziel von US-Angriffen war",
-    "kurz_de": "Der BBC-Korrespondent Will Grant sieht sich einige Tage nach einem US-Angriff das zerstörte kubanische Militärgelände und die Marinewerft von innen an."
    },
    {
     "titel": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
@@ -402,18 +473,6 @@
     "kurz": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone."
    },
    {
-    "titel": "In pictures: World rings in new year with spectacular celebrations",
-    "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2027-01-01T11:47:07+00:00",
-    "text": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures."
-   },
-   {
     "titel": "Relay halts services as 2027 kicks off with suspected $11M exploit",
     "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "quelle": "Cointelegraph",
@@ -547,8 +606,8 @@
    {
     "titel": "Trump raises US auto tariffs on Canada in trade war escalation",
     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
     "sprache": "en",
     "zeit": "2027-01-01T04:10:27+00:00",
     "text": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
@@ -1260,73 +1319,11 @@
     "tags": [],
     "wichtig": 0,
     "kurz": "Questions are being raised about Britain's energy security and the system's increasing cost."
-   },
-   {
-    "titel": "NSA names cryptographic algorithms at risk from AI advances",
-    "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-30T23:26:58+00:00",
-    "text": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures.",
-    "tags": [
-     "KI/Chips"
-    ],
-    "wichtig": 1,
-    "kurz": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures."
-   },
-   {
-    "titel": "Trump signs law banning war, death bets on US prediction markets: Report",
-    "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-30T22:11:27+00:00",
-    "text": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law’s reach.",
-    "tags": [
-     "Prominente",
-     "Regulierung",
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 2,
-    "kurz": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law’s reach.",
-    "titel_de": "Trump unterzeichnet Gesetz, das Wetten auf Krieg und Tod auf US-Prognosemärkten verbietet: Bericht",
-    "kurz_de": "Lukrative Wetten auf Polymarket im Vorfeld der US-Militärschläge gegen Kuba haben erneut Bedenken hinsichtlich des Insiderhandels aufkommen lassen und die Grenzen der Reichweite des neuen Gesetzes aufgezeigt."
-   },
-   {
-    "titel": "Fed officials float larger rate hikes as inflation progress stalls",
-    "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-30T21:46:13+00:00",
-    "text": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
-    "tags": [
-     "Zinsen/Wirtschaft"
-    ],
-    "wichtig": 2,
-    "kurz": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
-    "titel_de": "Vertreter der US-Notenbank erwägen größere Zinserhöhungen, da sich die Inflationsentwicklung verlangsamt",
-    "kurz_de": "Fast alle Mitglieder des Offenmarktausschusses der US-Notenbank erwarteten eine weitere Straffung der Geldpolitik, während Bitcoin nach der Veröffentlichung des Protokolls der Dezember-Sitzung bei rund 48.500 $ notierte."
-   },
-   {
-    "titel": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
-    "link": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
-    "quelle": "Decrypt",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-30T20:56:52+00:00",
-    "text": "Alexandr Wang called humans “so stupid” and described a future where AI replaces entrepreneurs and tech giants drain the economy. He says he was asked to be deliberately provocative",
-    "tags": [
-     "KI/Chips"
-    ],
-    "wichtig": 1,
-    "kurz": "Alexandr Wang called humans “so stupid” and described a future where AI replaces entrepreneurs and tech giants drain the economy."
    }
   ]
  },
  "etfs": {
-  "stand": "2027-01-02T00:43:30+00:00",
+  "stand": "2027-01-02T07:14:38+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
