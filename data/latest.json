@@ -1,48 +1,328 @@
 {
- "erzeugt": "2027-01-02T07:14:10+00:00",
+ "erzeugt": "2027-01-02T14:37:27+00:00",
  "kurse": {
-  "stand": "2027-01-02T07:14:10+00:00",
+  "stand": "2027-01-02T14:37:27+00:00",
   "quelle": "CoinGecko",
   "daten": [
    {
     "id": "bitcoin",
     "symbol": "BTC",
     "name": "Bitcoin",
-    "preis": 44450,
-    "aend24": -4.96917,
-    "aend7": -4.2083,
-    "aend1y": -47.1032,
-    "marktkap": 894598350177,
-    "volumen": 20111909034
+    "preis": 44355,
+    "aend24": -4.12406,
+    "aend7": -4.7905,
+    "aend1y": -47.5378,
+    "marktkap": 892625244252,
+    "volumen": 20596387612
    },
    {
     "id": "ethereum",
     "symbol": "ETH",
     "name": "Ether",
-    "preis": 1444.91,
-    "aend24": -4.73695,
-    "aend7": -2.2156,
-    "aend1y": -49.3969,
-    "marktkap": 176823540275,
-    "volumen": 7092726094
+    "preis": 1433.05,
+    "aend24": -5.6813,
+    "aend7": -3.1343,
+    "aend1y": -49.9847,
+    "marktkap": 175345486302,
+    "volumen": 7298496582
    },
    {
     "id": "solana",
     "symbol": "SOL",
     "name": "Solana",
-    "preis": 54.43,
-    "aend24": -4.54381,
-    "aend7": -4.1353,
-    "aend1y": -54.8865,
-    "marktkap": 32492908570,
-    "volumen": 1848251616
+    "preis": 54.17,
+    "aend24": -5.11725,
+    "aend7": -4.144,
+    "aend1y": -55.1838,
+    "marktkap": 32342137024,
+    "volumen": 1792974005
    }
   ]
  },
  "news": {
-  "stand": "2027-01-02T07:14:25+00:00",
+  "stand": "2027-01-02T14:37:41+00:00",
   "quelle": "Cointelegraph, Decrypt, BBC Welt, BBC Wirtschaft, OilPrice, tagesschau Wirtschaft, BTC-ECHO",
   "daten": [
+   {
+    "titel": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+    "link": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2027-01-02T14:34:29+00:00",
+    "text": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 0,
+    "kurz": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal."
+   },
+   {
+    "titel": "Bitcoin-Lightning-Anbieter Alby bestätigt Hackerangriff",
+    "link": "https://www.btc-echo.de/news/bitcoin-lightning-anbieter-alby-bestaetigt-hackerangriff-243281/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2027-01-02T14:30:00+00:00",
+    "text": "Eine einzige Adresse sammelt über Stunden Hunderte Zahlungen ein. Galaxy-Forscher Alex Thorn ist der Spur gefolgt. Source: BTC-ECHO BTC-ECHO",
+    "tags": [
+     "Krieg/Konflikt",
+     "Hack/Betrug"
+    ],
+    "wichtig": 3,
+    "kurz": "Eine einzige Adresse sammelt über Stunden Hunderte Zahlungen ein.",
+    "titel_de": "Bitcoin-Lightning-Anbieter Alby bestätigt Hackerangriff",
+    "kurz_de": "Eine einzige Adresse sammelt über Stunden Hunderte Zahlungen ein."
+   },
+   {
+    "titel": "What we know about US and Israel's latest strikes on Iran",
+    "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2027-01-02T14:05:09+00:00",
+    "text": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition."
+   },
+   {
+    "titel": "Is AI Progress Actually Slowing Down? The Year's Biggest Tech Debate, Explained",
+    "link": "https://decrypt.co/385849/ai-progress-slowing-down-biggest-tech-debate-explained",
+    "quelle": "Decrypt",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2027-01-02T14:01:03+00:00",
+    "text": "In 2026, \"AI is slowing down\" meant three different things: what the models can do, what investors will pay for them, and whether the labs should hit the brakes. Here's where each one stands.",
+    "tags": [
+     "KI/Chips"
+    ],
+    "wichtig": 0,
+    "kurz": "In 2026, \"AI is slowing down\" meant three different things: what the models can do, what investors will pay for them, and whether the labs should hit the brakes."
+   },
+   {
+    "titel": "Iran War Triggers Widespread Disruptions Across Gulf Energy Ports",
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Triggers-Widespread-Disruptions-Across-Gulf-Energy-Ports.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2027-01-02T13:57:28+00:00",
+    "text": "Oil and gas export operations across the Middle East are facing renewed disruptions as the U.S.-Israeli war with Iran escalates, triggering emergency port closures, tanker evacuations and production shutdowns across several countries. Iran…",
+    "tags": [
+     "Krieg/Konflikt",
+     "Rohstoffe"
+    ],
+    "wichtig": 2,
+    "kurz": "Oil and gas export operations across the Middle East are facing renewed disruptions as the U.S.-Israeli war with Iran escalates, triggering emergency port closures, tanker evacuations and production…",
+    "titel_de": "Der Krieg im Iran löst weit verbreitete Störungen in den Energiehäfen am Golf aus",
+    "kurz_de": "Die Öl- und Gasexporte im gesamten Nahen Osten sind erneut von Störungen betroffen, da sich der Krieg zwischen den USA und Israel mit dem Iran zuspitzt, was zu Notfallschließungen von Häfen, Evakuierungen von Tankern und Produktionsausfällen führt …"
+   },
+   {
+    "titel": "Here’s what happened in crypto today",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2027-01-02T13:53:00+00:00",
+    "text": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "tags": [
+     "Regulierung"
+    ],
+    "wichtig": 1,
+    "kurz": "Need to know what happened in crypto today?"
+   },
+   {
+    "titel": "Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction",
+    "link": "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2027-01-02T13:38:00+00:00",
+    "text": "Washington’s attorney general said the ruling shows that Kalshi must take Washington’s laws seriously.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Washington’s attorney general said the ruling shows that Kalshi must take Washington’s laws seriously."
+   },
+   {
+    "titel": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+    "link": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2027-01-02T13:33:15+00:00",
+    "text": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "The United States and Israel have reignited their war against Iran."
+   },
+   {
+    "titel": "NEAR gibt Gewinne ab: Hält die Erholung seit dem Dezember-Tief?",
+    "link": "https://www.btc-echo.de/news/near-gibt-gewinne-ab-haelt-die-erholung-seit-dem-dezember-tief-243284/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2027-01-02T13:00:00+00:00",
+    "text": "Ab März müssen NEAR-Validatoren neue Blöcke zusätzlich quantensicher signieren. Die Entwickler reagieren damit auf eine Warnung der NSA. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Ab März müssen NEAR-Validatoren neue Blöcke zusätzlich quantensicher signieren.",
+    "titel_de": "NEAR gibt Gewinne ab: Hält die Erholung seit dem Dezember-Tief?",
+    "kurz_de": "Ab März müssen NEAR-Validatoren neue Blöcke zusätzlich quantensicher signieren."
+   },
+   {
+    "titel": "Strom gegen Bitcoin: So baut Kasachstan seine Krypto-Reserve aus",
+    "link": "https://www.btc-echo.de/news/strom-gegen-bitcoin-so-baut-kasachstan-seine-krypto-reserve-aus-243282/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2027-01-02T11:00:00+00:00",
+    "text": "Vizepremier Zhaslan Madiyev meldet die ersten geschürften Coins für den Staat. Den Strom dafür liefert ein Kohlekraftwerk aus Sowjetzeiten. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Vizepremier Zhaslan Madiyev meldet die ersten geschürften Coins für den Staat.",
+    "titel_de": "Strom gegen Bitcoin: So baut Kasachstan seine Krypto-Reserve aus",
+    "kurz_de": "Vizepremier Zhaslan Madiyev meldet die ersten geschürften Coins für den Staat."
+   },
+   {
+    "titel": "Middle East conflict could tip world closer to recession, economist warns",
+    "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "en",
+    "zeit": "2027-01-02T10:51:56+00:00",
+    "text": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Mohamed El-Erian says.",
+    "tags": [
+     "Krieg/Konflikt",
+     "Zinsen/Wirtschaft"
+    ],
+    "wichtig": 2,
+    "kurz": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Mohamed El-Erian says.",
+    "titel_de": "Der Nahostkonflikt könnte die Welt der Rezession näherbringen, warnt ein Ökonom",
+    "kurz_de": "Höhere Energiekosten und Hypothekenzinsen sind „fast unvermeidlich“, wenn die jüngste Eskalation zwischen den USA, Israel und dem Iran anhält, sagt Mohamed El-Erian."
+   },
+   {
+    "titel": "XRP-Prognose 2027: Analyst verrät worauf sich Anleger einstellen müssen",
+    "link": "https://www.btc-echo.de/news/xrp-prognose-2027-das-sagt-ein-experte-243140/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2027-01-02T10:00:00+00:00",
+    "text": "Die Hoffnungen auf eine XRP-Rallye im kommenden Jahr sind groß. Wie viel Optimismus ist tatsächlich angebracht? Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Die Hoffnungen auf eine XRP-Rallye im kommenden Jahr sind groß.",
+    "titel_de": "XRP-Prognose 2027: Analyst verrät worauf sich Anleger einstellen müssen",
+    "kurz_de": "Die Hoffnungen auf eine XRP-Rallye im kommenden Jahr sind groß."
+   },
+   {
+    "titel": "Deadly Airstrikes Sweep Iraq as U.S. Embassy Comes Under Attack",
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Deadly-Airstrikes-Sweep-Iraq-as-US-Embassy-Comes-Under-Attack.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2027-01-02T09:42:39+00:00",
+    "text": "A wave of airstrikes has hit Iraq as renewed fighting between the U.S., Israel, and Iran quickly spills over into the wider Middle East. Explosions have been reported in Baghdad, Karbala, Anbar, Wasit and Saladin provinces, with several fa…",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 2,
+    "kurz": "A wave of airstrikes has hit Iraq as renewed fighting between the U.S., Israel, and Iran quickly spills over into the wider Middle East.",
+    "titel_de": "Tödliche Luftangriffe überziehen den Irak, während die US-Botschaft angegriffen wird",
+    "kurz_de": "Eine Welle von Luftangriffen hat den Irak getroffen, da sich die erneuten Kämpfe zwischen den USA, Israel und dem Iran rasch auf den gesamten Nahen Osten ausweiten."
+   },
+   {
+    "titel": "U.S. and Israel Reignite Iran War With Massive Wave of Strikes",
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/US-and-Israel-Reignite-Iran-War-With-Massive-Wave-of-Strikes.html",
+    "quelle": "OilPrice",
+    "bereich": "Rohstoffe",
+    "sprache": "en",
+    "zeit": "2027-01-02T09:09:29+00:00",
+    "text": "The United States and Israel have launched a major new offensive against Iran, ending months of military stalemate and plunging the Middle East into renewed conflict just as global energy markets were beginning to recover from the unpreced…",
+    "tags": [
+     "Krieg/Konflikt"
+    ],
+    "wichtig": 1,
+    "kurz": "The United States and Israel have launched a major new offensive against Iran, ending months of military stalemate and plunging the Middle East into renewed conflict just as global energy markets wer…"
+   },
+   {
+    "titel": "Preisdeckel statt \"Tankrabatt\" - Koalitionspolitiker dämpfen Erwartungen",
+    "link": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreisdeckel-tanken-wirkung-100.html",
+    "quelle": "tagesschau Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "de",
+    "zeit": "2027-01-02T09:05:07+00:00",
+    "text": "Der \"Tankrabatt\" ist Geschichte, stattdessen kommt am 6. Januar der Spritpreisdeckel. Aber Koalitionspolitiker warnen schon, Autofahrer sollten sich aber nicht zu viele Hoffnungen machen.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Der \"Tankrabatt\" ist Geschichte, stattdessen kommt am 6.",
+    "titel_de": "Preisdeckel statt \"Tankrabatt\" - Koalitionspolitiker dämpfen Erwartungen",
+    "kurz_de": "Der \"Tankrabatt\" ist Geschichte, stattdessen kommt am 6."
+   },
+   {
+    "titel": "Machtkampf bei Zcash: Entwickler erhebt Vorwürfe gegen Großinvestor",
+    "link": "https://www.btc-echo.de/news/machtkampf-bei-zcash-entwickler-erhebt-vorwuerfe-gegen-grossinvestor-243280/",
+    "quelle": "BTC-ECHO",
+    "bereich": "Krypto",
+    "sprache": "de",
+    "zeit": "2027-01-02T09:00:00+00:00",
+    "text": "Ein Großanleger soll ZODL mit dem Abzug der Wallet-Nutzer gedroht haben. Kurz darauf scheiterte ein Millionenantrag des Zcash-Entwicklers. Source: BTC-ECHO BTC-ECHO",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "Ein Großanleger soll ZODL mit dem Abzug der Wallet-Nutzer gedroht haben.",
+    "titel_de": "Machtkampf bei Zcash: Entwickler erhebt Vorwürfe gegen Großinvestor",
+    "kurz_de": "Ein Großanleger soll ZODL mit dem Abzug der Wallet-Nutzer gedroht haben."
+   },
+   {
+    "titel": "December crypto hack losses fall 25% to $206M, PeckShield says",
+    "link": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2027-01-02T08:51:00+00:00",
+    "text": "Security firm said Coinbase’s Christmas Day hack was December’s biggest case at about $80 million, though the company put the loss higher.",
+    "tags": [
+     "Hack/Betrug"
+    ],
+    "wichtig": 1,
+    "kurz": "Security firm said Coinbase’s Christmas Day hack was December’s biggest case at about $80 million, though the company put the loss higher."
+   },
+   {
+    "titel": "Robotersteuer: Sinnvoller Ausgleich oder Innovationsbremse?",
+    "link": "https://www.tagesschau.de/wirtschaft/unternehmen/robotersteuer-fuer-wider-100.html",
+    "quelle": "tagesschau Wirtschaft",
+    "bereich": "Wirtschaft",
+    "sprache": "de",
+    "zeit": "2027-01-02T07:59:46+00:00",
+    "text": "Bundeswirtschaftsministerin Reiche will Deutschland bis 2030 zum führenden KI-Standort machen. Während die Branche auf Wachstum hofft, debattieren Fachleute über eine mögliche Automatisierungs- und Robotersteuer. Von Laura Bisch.",
+    "tags": [
+     "Regulierung"
+    ],
+    "wichtig": 1,
+    "kurz": "Bundeswirtschaftsministerin Reiche will Deutschland bis 2030 zum führenden KI-Standort machen.",
+    "titel_de": "Robotersteuer: Sinnvoller Ausgleich oder Innovationsbremse?",
+    "kurz_de": "Bundeswirtschaftsministerin Reiche will Deutschland bis 2030 zum führenden KI-Standort machen."
+   },
+   {
+    "titel": "China proposes AI law requiring companies to keep systems under control",
+    "link": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "quelle": "Cointelegraph",
+    "bereich": "Krypto",
+    "sprache": "en",
+    "zeit": "2027-01-02T07:31:00+00:00",
+    "text": "The proposed framework combines safety duties with support for AI development.",
+    "tags": [
+     "Regulierung",
+     "KI/Chips"
+    ],
+    "wichtig": 2,
+    "kurz": "The proposed framework combines safety duties with support for AI development.",
+    "titel_de": "China schlägt ein KI-Gesetz vor, das Unternehmen dazu verpflichtet, ihre Systeme unter Kontrolle zu halten",
+    "kurz_de": "Der vorgeschlagene Rahmen verbindet Sicherheitspflichten mit der Förderung der Entwicklung von KI."
+   },
    {
     "titel": "USA und Israel greifen Iran an: Bitcoin verliert seine Neujahrsgewinne",
     "link": "https://www.btc-echo.de/news/usa-und-israel-greifen-iran-an-bitcoin-verliert-seine-neujahrsgewinne-243278/",
@@ -74,49 +354,18 @@
     "kurz_de": "Mehr als zwei Millionen ältere Menschen in der Türkei sind von Armut oder sozialer Ausgrenzung bedroht."
    },
    {
-    "titel": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
-    "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+    "titel": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+    "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
     "bereich": "Welt",
     "sprache": "en",
-    "zeit": "2027-01-02T06:53:12+00:00",
-    "text": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 0,
-    "kurz": "The US and Israel launched missile and drone strikes on Friday night against Iran."
-   },
-   {
-    "titel": "What we know about US and Israel's latest strikes on Iran",
-    "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2027-01-02T06:21:36+00:00",
-    "text": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+    "zeit": "2027-01-02T06:01:22+00:00",
+    "text": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
     "tags": [
      "Krieg/Konflikt"
     ],
     "wichtig": 1,
-    "kurz": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition."
-   },
-   {
-    "titel": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-    "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2027-01-02T03:28:53+00:00",
-    "text": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
-    "tags": [
-     "Prominente",
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 2,
-    "kurz": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
-    "titel_de": "Analyse: Trump entfacht den Iran-Krieg erneut und bereitet sich auf den Kampf mit dem Kongress vor",
-    "kurz_de": "Der Präsident hat nur wenige Tage, bevor die Demokraten die Kontrolle über den Kongress übernehmen, größere militärische Aktionen in Kuba und im Iran eingeleitet, schreibt Anthony Zurcher."
+    "kurz": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine."
    },
    {
     "titel": "Bitcoin 2027: Droht der größte Glaubenskrieg seit den Blocksize Wars?",
@@ -147,18 +396,16 @@
     "kurz": "The performance has stirred controversy because Myanmar's government has been largely shunned for years."
    },
    {
-    "titel": "'Elbows up': How Carney's Canada is pushing back against Trump",
-    "link": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
+    "titel": "How Pepsi lost its fizz in the soda wars",
+    "link": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Wirtschaft",
+    "bereich": "Wirtschaft",
     "sprache": "en",
-    "zeit": "2027-01-02T01:47:25+00:00",
-    "text": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
-    "tags": [
-     "Prominente"
-    ],
-    "wichtig": 1,
-    "kurz": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet."
+    "zeit": "2027-01-02T01:07:52+00:00",
+    "text": "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures."
    },
    {
     "titel": "Cuba’s Critical Minerals Come Under Scrutiny After U.S. Strike",
@@ -217,6 +464,18 @@
     "kurz": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history."
    },
    {
+    "titel": "Truck explosion in New York City injures eight people",
+    "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+    "quelle": "BBC Welt",
+    "bereich": "Welt",
+    "sprache": "en",
+    "zeit": "2027-01-01T20:38:39+00:00",
+    "text": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+    "tags": [],
+    "wichtig": 0,
+    "kurz": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday."
+   },
+   {
     "titel": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
     "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
@@ -229,7 +488,7 @@
     "kurz": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky."
    },
    {
-    "titel": "Cuba says drones targeted in US strikes were for 'defensive' use",
+    "titel": "Cuba says drones targeted in US strikes were for defensive use",
     "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
     "quelle": "BBC Welt",
     "bereich": "Welt",
@@ -417,20 +676,6 @@
     "kurz": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
     "titel_de": "US-Bitcoin-ETFs verzeichnen erste jährliche Nettoabflüsse, da Anleger 7,3 Mrd. USD abziehen",
     "kurz_de": "Die US-Spot-Bitcoin-ETFs zogen in der letzten Handelswoche des Jahres 2023 155,9 Millionen US-Dollar an, womit ein Jahr zu Ende ging, in dem der Bitcoin-Kurs um mehr als 43 % gefallen war."
-   },
-   {
-    "titel": "Here’s what happened in crypto today",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2027-01-01T13:31:03+00:00",
-    "text": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 1,
-    "kurz": "Need to know what happened in crypto today?"
    },
    {
     "titel": "Nach Auslaufen des \"Tankrabatts\" - Preise für Benzin und Diesel gestiegen",
@@ -1074,256 +1319,11 @@
     ],
     "wichtig": 1,
     "kurz": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein."
-   },
-   {
-    "titel": "Bitcoin-Steuer ab 2027: Kippt der Stichtag doch noch?",
-    "link": "https://www.btc-echo.de/news/das-raet-frank-schaeffler-bitcoin-anlegern-wegen-der-steuer-243184/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-31T10:00:00+00:00",
-    "text": "Ab morgen greift der Stichtag aus dem Entwurf zur Abschaffung der Bitcoin-Haltefrist, beschlossen ist aber nichts. Frank Schäffler erklärt, wo das Gesetz noch scheitern kann und warum er den Stichtag für rechtlich angreifbar hält. Source:…",
-    "tags": [
-     "Regulierung"
-    ],
-    "wichtig": 1,
-    "kurz": "Ab morgen greift der Stichtag aus dem Entwurf zur Abschaffung der Bitcoin-Haltefrist, beschlossen ist aber nichts.",
-    "titel_de": "Bitcoin-Steuer ab 2027: Kippt der Stichtag doch noch?",
-    "kurz_de": "Ab morgen greift der Stichtag aus dem Entwurf zur Abschaffung der Bitcoin-Haltefrist, beschlossen ist aber nichts."
-   },
-   {
-    "titel": "U.S. Rig Count Posts First Annual Gain Since 2022",
-    "link": "https://oilprice.com/Energy/Crude-Oil/US-Rig-Count-Holds-at-614-in-Final-Baker-Hughes-Report-of-2026.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-31T09:30:00+00:00",
-    "text": "The number of active drilling rigs for oil and gas in the United States remained the same during the latest reporting period, according to data that Baker Hughes published Wednesday in its final report of the year. The total rig count in t…",
-    "tags": [
-     "Rohstoffe"
-    ],
-    "wichtig": 1,
-    "kurz": "The number of active drilling rigs for oil and gas in the United States remained the same during the latest reporting period, according to data that Baker Hughes published Wednesday in its final repo…"
-   },
-   {
-    "titel": "Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html",
-    "quelle": "OilPrice",
-    "bereich": "Rohstoffe",
-    "sprache": "en",
-    "zeit": "2026-12-31T09:28:00+00:00",
-    "text": "Oil prices climbed more than 5% on Thursday, the last trading day of 2026, after reports that President Donald Trump is considering a return to major military strikes on Iran. Brent crude rose $4.70, or 5.57%, to $89.02 a barrel, while Wes…",
-    "tags": [
-     "Prominente",
-     "Krieg/Konflikt",
-     "Rohstoffe"
-    ],
-    "wichtig": 3,
-    "kurz": "Oil prices climbed more than 5% on Thursday, the last trading day of 2026, after reports that President Donald Trump is considering a return to major military strikes on Iran.",
-    "titel_de": "Ölpreise steigen um 4,5 %, da Trump neue Angriffe auf den Iran erwägt",
-    "kurz_de": "Die Ölpreise stiegen am Donnerstag, dem letzten Handelstag des Jahres 2020, um mehr als 4 %, nachdem Berichte bekannt wurden, wonach Präsident Donald Trump erwägt, erneut größere Militärschläge gegen den Iran zu verüben."
-   },
-   {
-    "titel": "Household energy bills forecast to fall in spring - but by just 1%",
-    "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "en",
-    "zeit": "2026-12-31T09:21:59+00:00",
-    "text": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts."
-   },
-   {
-    "titel": "94 Prozent Zustimmung: Starknet will künftig auf Bitcoin-Miner setzen",
-    "link": "https://www.btc-echo.de/news/94-prozent-zustimmung-starknet-will-kuenftig-auf-bitcoin-miner-setzen-243256/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-31T09:00:00+00:00",
-    "text": "Hinter dem Umbau bei Starknet steckt die Sorge vor Quantencomputern. Das neue Mainnet soll bereits im ersten Quartal 2027 starten. Source: BTC-ECHO BTC-ECHO",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Hinter dem Umbau bei Starknet steckt die Sorge vor Quantencomputern.",
-    "titel_de": "94 Prozent Zustimmung: Starknet will künftig auf Bitcoin-Miner setzen",
-    "kurz_de": "Hinter dem Umbau bei Starknet steckt die Sorge vor Quantencomputern."
-   },
-   {
-    "titel": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-    "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-31T08:38:29+00:00",
-    "text": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
-    "tags": [
-     "ETF"
-    ],
-    "wichtig": 2,
-    "kurz": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
-    "titel_de": "Bitcoin-ETFs verzeichnen am vorletzten Handelstag des Jahres 2026 Zuflüsse in Höhe von 53 Mio. USD",
-    "kurz_de": "Die US-Spot-Bitcoin-ETFs sind auf dem besten Weg, ihr erstes Jahr mit Nettoabflüssen seit ihrer Einführung im Jahr 2024 zu verzeichnen, wobei die Anleger in diesem Jahr bisher 7,34 Milliarden US-Dollar abgezogen haben."
-   },
-   {
-    "titel": "Bet365 boss gets £276m payout but profits fall",
-    "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "en",
-    "zeit": "2026-12-31T08:11:04+00:00",
-    "text": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%."
-   },
-   {
-    "titel": "Trump signs legislation to ban Chinese cars from US market",
-    "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-31T07:20:23+00:00",
-    "text": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-    "tags": [
-     "Prominente",
-     "Regulierung"
-    ],
-    "wichtig": 3,
-    "kurz": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-    "titel_de": "Trump unterzeichnet Gesetz zur Ausgrenzung chinesischer Autos vom US-Markt",
-    "kurz_de": "Die Maßnahme, eine der größten Aktionen Washingtons in der Automobilindustrie seit Jahrzehnten, folgt auf Bedenken hinsichtlich der nationalen Sicherheit und der Arbeitsplätze."
-   },
-   {
-    "titel": "Hat Bitcoin seinen Boden gefunden? BTC-Kurs steigt über 50.000 US-Dollar",
-    "link": "https://www.btc-echo.de/news/hat-bitcoin-seinen-baerenmarktboden-bereits-gefunden-243255/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-31T07:04:15+00:00",
-    "text": "So viele offene Bitcoin-Futures gab es zuletzt im Oktober 2025. Die US-Notenbank stellt derweil weitere Zinserhöhungen in Aussicht. Source: BTC-ECHO BTC-ECHO",
-    "tags": [
-     "Zinsen/Wirtschaft"
-    ],
-    "wichtig": 1,
-    "kurz": "So viele offene Bitcoin-Futures gab es zuletzt im Oktober 2025.",
-    "titel_de": "Hat Bitcoin seinen Boden gefunden? BTC-Kurs steigt über 50.000 US-Dollar",
-    "kurz_de": "So viele offene Bitcoin-Futures gab es zuletzt im Oktober 2025."
-   },
-   {
-    "titel": "Former Liberia vice-president ordered back to prison over drug charges",
-    "link": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-31T06:48:52+00:00",
-    "text": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026"
-   },
-   {
-    "titel": "Bitcoin dev stands by Waystone compromise despite NSA warning",
-    "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-31T05:09:07+00:00",
-    "text": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option."
-   },
-   {
-    "titel": "Nur 10 bis 15 Prozent in Bitcoin? So würde Benjamin Cowen investieren",
-    "link": "https://www.btc-echo.de/news/nur-10-bis-15-prozent-in-bitcoin-so-wuerde-benjamin-cowen-investieren-243240/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-31T03:30:00+00:00",
-    "text": "Krypto-Analyst Benjamin Cowen steckt deutlich mehr Geld in Aktien als in Krypto. Wie viel Prozent sollte Bitcoin im Portfolio ausmachen? Source: BTC-ECHO BTC-ECHO",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Krypto-Analyst Benjamin Cowen steckt deutlich mehr Geld in Aktien als in Krypto.",
-    "titel_de": "Nur 10 bis 15 Prozent in Bitcoin? So würde Benjamin Cowen investieren",
-    "kurz_de": "Krypto-Analyst Benjamin Cowen steckt deutlich mehr Geld in Aktien als in Krypto."
-   },
-   {
-    "titel": "Quanten-Wettlauf: Wo Bitcoin, Ethereum und Solana jetzt stehen",
-    "link": "https://www.btc-echo.de/news/quanten-wettlauf-wo-bitcoin-ethereum-und-solana-jetzt-stehen-243215/",
-    "quelle": "BTC-ECHO",
-    "bereich": "Krypto",
-    "sprache": "de",
-    "zeit": "2026-12-31T03:00:00+00:00",
-    "text": "Solana will schon im Februar quantensicher werden, bei Bitcoin gibt es noch keinen Termin. Sind die großen Netzwerke ausreichend vorbereitet? Source: BTC-ECHO BTC-ECHO",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Solana will schon im Februar quantensicher werden, bei Bitcoin gibt es noch keinen Termin.",
-    "titel_de": "Quanten-Wettlauf: Wo Bitcoin, Ethereum und Solana jetzt stehen",
-    "kurz_de": "Solana will schon im Februar quantensicher werden, bei Bitcoin gibt es noch keinen Termin."
-   },
-   {
-    "titel": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-    "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "quelle": "Cointelegraph",
-    "bereich": "Krypto",
-    "sprache": "en",
-    "zeit": "2026-12-31T02:14:05+00:00",
-    "text": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
-    "tags": [
-     "Zinsen/Wirtschaft"
-    ],
-    "wichtig": 2,
-    "kurz": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
-    "titel_de": "Bitcoin erreicht kurzzeitig 51.000 $ nach Liquidation von BTC-Short-Positionen im Wert von 350 Mio. $",
-    "kurz_de": "Bitcoins frühe Rallye am Donnerstag erfolgte vor dem Hintergrund von Entwicklungen im Bereich der Quantensicherheit und der restriktiven Protokolle der US-Notenbank."
-   },
-   {
-    "titel": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-    "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-31T01:52:39+00:00",
-    "text": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 2,
-    "kurz": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-    "titel_de": "Der australische Supermarktriese Woolworths gibt an, dass ihn der Cyberangriff 647 Mio. USD gekostet hat",
-    "kurz_de": "Der Einzelhändler hat seine Website Anfang dieses Monats geschlossen, nachdem Hacker Zugriff auf seine Systeme erhalten hatten."
-   },
-   {
-    "titel": "Bishop says more than 30 Christians beheaded in Mozambique",
-    "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Welt",
-    "bereich": "Welt",
-    "sprache": "en",
-    "zeit": "2026-12-31T01:16:09+00:00",
-    "text": "The latest attacks have drawn condemnation from countries around the world.",
-    "tags": [
-     "Krieg/Konflikt"
-    ],
-    "wichtig": 1,
-    "kurz": "The latest attacks have drawn condemnation from countries around the world."
-   },
-   {
-    "titel": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-    "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
-    "quelle": "BBC Wirtschaft",
-    "bereich": "Wirtschaft",
-    "sprache": "en",
-    "zeit": "2026-12-31T00:07:05+00:00",
-    "text": "Questions are being raised about Britain's energy security and the system's increasing cost.",
-    "tags": [],
-    "wichtig": 0,
-    "kurz": "Questions are being raised about Britain's energy security and the system's increasing cost."
    }
   ]
  },
  "etfs": {
-  "stand": "2027-01-02T07:14:38+00:00",
+  "stand": "2027-01-02T14:37:54+00:00",
   "quelle": "Yahoo Finance",
   "daten": [
    {
